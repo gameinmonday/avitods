@@ -1,0 +1,11 @@
+{
+  "test_rows": 979632,
+  "searches": 29368,
+  "top10_positions": 287393,
+  "fresh_augmented_shortlist_refit_exact": true,
+  "exact_packed_sha256": {
+    "tiny_shortlist": "f9a3b81cc9b1f70cb2c1f9d94f9e9ce19b5d464bf5ca60499c0497555289ce8c",
+    "simple_blend": "fdc55ea5b1f9d110570b10fcfe2406a9264ccc83d83e9c0797eca1d6a690321e",
+    "simple_blend_w0.2": "9ccf9d096f91863985444d0d94c641cda7bc8f54db5545223140893c74a280fb"
+  }
+}

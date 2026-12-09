@@ -1,0 +1,25 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "top_indices": 287393,
+  "queries_with_changed_top1_vs_v3": 1152,
+  "queries_with_changed_top10_order_vs_v3": 20797,
+  "test_fingerprint": "e67d5baccf816b64fcfcd41adbb07da8ddbd851b570cc7ddff737dcf96ea066c",
+  "csv_sha256": "b25f1ccf86969df83b4c41b478235edd68b97eb2616041b151a6d7283df861cc",
+  "csv_gz_sha256": "282a5878d067c6c75f7fd9fe40ffb40fad6315d3b607a1f400f4f91002d6dae9",
+  "packed_bytes": 262123,
+  "packed_sha256": "fdc55ea5b1f9d110570b10fcfe2406a9264ccc83d83e9c0797eca1d6a690321e",
+  "v3_packed_sha256": "50c269c46d8aaff8a4a293c1b4aa7cdae18d98ceb664757ed7953aa418e2f44f",
+  "identical_to_v3_packed": false,
+  "choice_sha256": "41b1c2907148fef105df92a0da8b0c3add057cb2189f59a4e7f3617210c79f8b",
+  "accepted": [
+    "simple_blend"
+  ],
+  "family": "simple_blend",
+  "applied_simple_share": 0.05,
+  "submission_path": "results_v7/simple_blend/submission-top10.txt",
+  "queries_with_changed_top10_set_vs_v3": 5487,
+  "top10_positions_changed_vs_v3": 63611,
+  "selected_on_day3": false,
+  "independently_verified_baseline_positions": 287393
+}

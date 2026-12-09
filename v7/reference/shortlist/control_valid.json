@@ -1,0 +1,23 @@
+{
+  "stage": "valid",
+  "control": true,
+  "prior_coef": [
+    0.3641754185925348,
+    0.10535568939402101,
+    0.185060567050758,
+    0.7757357795906665
+  ],
+  "count": 1275445,
+  "features": [],
+  "day3": 0.3049544612112739,
+  "frozen_day3": 0.3049544612112739,
+  "full_control_max_abs_error": 0.0,
+  "fold_control_max_abs_errors": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "elapsed_seconds": 24.6
+}

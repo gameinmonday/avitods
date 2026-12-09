@@ -1,0 +1,95 @@
+{
+  "day": 3,
+  "eligible_searches": 5938,
+  "eligible_candidates": 201847,
+  "tiny_weight": 0.05,
+  "v3_weight": 0.95,
+  "protocol": "Five matched day-3 folds; each query uses its held-out V3 incumbent, the fixed tiny checkpoint trained on days 0–2, and within-query separately standardized scores. All counts concern eligible searches.",
+  "tie_order": "Lexical item_id, as in the contest. Spearman uses average ranks for tied scores and excludes constant rankings.",
+  "sign_tolerance": 1e-12,
+  "ndcg": {
+    "v3": 0.30381601520137297,
+    "tiny": 0.2831688900512196,
+    "blend": 0.303582864074589
+  },
+  "paired_delta_blend_vs_v3": {
+    "n": 5938,
+    "mean": -0.0002331511267839177,
+    "ci95": [
+      -0.001186560309000482,
+      0.0007202580554326465
+    ]
+  },
+  "top1_v3_tiny_agreement": {
+    "queries": 2914,
+    "fraction": 0.49073762209498145
+  },
+  "top10_v3_tiny_mean_overlap_fraction": 0.7243179521724487,
+  "within_query_v3_tiny_spearman": {
+    "defined_queries": 5920,
+    "median": 0.8089635854341737,
+    "mean": 0.7810990880580146
+  },
+  "blend_vs_v3_changed_top1_queries": 230,
+  "blend_vs_v3_changed_top10_set_queries": 1060,
+  "blend_vs_v3_changed_top10_order_or_set_queries": 4192,
+  "blend_vs_v3_ndcg_counts": {
+    "worse": 459,
+    "unchanged": 5060,
+    "better": 419
+  },
+  "tiny_vs_v3_ndcg_counts": {
+    "worse": 1986,
+    "unchanged": 2354,
+    "better": 1598
+  },
+  "cross_tab_rows_tiny_vs_v3_columns_blend_vs_v3": {
+    "worse": {
+      "worse": 398,
+      "unchanged": 1500,
+      "better": 88
+    },
+    "unchanged": {
+      "worse": 10,
+      "unchanged": 2321,
+      "better": 23
+    },
+    "better": {
+      "worse": 51,
+      "unchanged": 1239,
+      "better": 308
+    }
+  },
+  "example_selection": "First canonical-order eligible query with a single adjacent promotion in the top eleven that improves NDCG. Prefer a promoted contact, then a crossing at the cutoff.",
+  "example": {
+    "day3_eligible_query_ordinal": 2432,
+    "query_index": 38397,
+    "fold": 1,
+    "candidates": 35,
+    "raised": {
+      "item_lexical_ordinal": 10,
+      "target": 3,
+      "v3_rank": 8,
+      "tiny_rank": 5,
+      "blend_rank": 7,
+      "v3_standardized_score": 0.8726357302510115,
+      "tiny_standardized_score": 0.9328562098241451,
+      "blend_score": 0.8756467542296681
+    },
+    "lowered": {
+      "item_lexical_ordinal": 4,
+      "target": 1,
+      "v3_rank": 7,
+      "tiny_rank": 10,
+      "blend_rank": 8,
+      "v3_standardized_score": 0.8827966355196185,
+      "tiny_standardized_score": 0.6128946496414103,
+      "blend_score": 0.869301536225708
+    },
+    "ndcg": {
+      "v3": 0.3906023615940165,
+      "tiny": 0.49351599715995914,
+      "blend": 0.39606374908189235
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "stage": "early",
+  "class_order": [
+    0,
+    1,
+    3
+  ],
+  "fold_assignment": "BLAKE2b-64 little-endian of search_id, personalized tiny-oof-v7, modulo 3",
+  "fit_window_days": [
+    0,
+    1
+  ],
+  "rows": 1346832,
+  "queries": 39306,
+  "coverage_min": 1,
+  "coverage_max": 1,
+  "rows_sha256": "01e0768498c62542187396e4d7e1464b83398c9a0936ec659c151d933c271c71",
+  "probabilities_sha256": "53eb5689096797fd0ca62ea42032fa5313084bce5fc18c4fc012f7f9151c6cb5",
+  "input_cache_id": "073a67d6457f6fd50480",
+  "folds": [
+    {
+      "fold": 0,
+      "held_rows": 450441,
+      "held_queries": 13122,
+      "gradient_rows": 810644,
+      "calibration_rows": 85747,
+      "gradient_queries": 23640,
+      "calibration_queries": 2544,
+      "gradient_days": [
+        0,
+        1
+      ],
+      "calibration_day": 1,
+      "held_overlap_gradient_queries": 0,
+      "held_overlap_calibration_queries": 0,
+      "gradient_query_ids_sha256": "bb5dd3992f8a7ef358468522881bea3d0a5ae65fe2829ae92c105838aeb4041c",
+      "calibration_query_ids_sha256": "f129acf8340448246cc3b43a2124366924b3899d4d0b4813fad41083e5d6c386",
+      "held_query_ids_sha256": "cab931ff5a20d6c1abe14167ce181287bb9c6854ab9889d26d669e6c9c133639",
+      "held_row_ids_sha256": "48e7969a4aba527dd41ff8ae87752f817ac30a770ad754e307c2a75c92dced66",
+      "checkpoint_sha256": "46e02ebd00860bd9771bbfdfe476337d03a7dc0c054fb1aa6e1535f7202fa099",
+      "prediction_sha256": "86bf70256bdc75a12318715cf97639e0074226e4271eeb461b516184027c31af",
+      "fit_and_predict_seconds": 42.44
+    },
+    {
+      "fold": 1,
+      "held_rows": 450466,
+      "held_queries": 13152,
+      "gradient_rows": 809128,
+      "calibration_rows": 87238,
+      "gradient_queries": 23618,
+      "calibration_queries": 2536,
+      "gradient_days": [
+        0,
+        1
+      ],
+      "calibration_day": 1,
+      "held_overlap_gradient_queries": 0,
+      "held_overlap_calibration_queries": 0,
+      "gradient_query_ids_sha256": "91fb5a66c17fc6b2115e2305f4611e9fdc611b93b7bfba1db033e03c453fe535",
+      "calibration_query_ids_sha256": "5af8d1f1eaae3c5e1516ef8bebd87ce3ce4eb5fccba461d40ca7a34b547ea9ae",
+      "held_query_ids_sha256": "c1f5b2a5a2a70ef65e6ad85020f996100868fec933fc342030bc3f6c13a6a56a",
+      "held_row_ids_sha256": "90cdeadaa522e2ff5968353a67bcf9ff6a13bb6808e2ac217309029117b2edfe",
+      "checkpoint_sha256": "ef009930179eb3d0dabbe6163c3176a71a939938939ab5db68751820c25e3548",
+      "prediction_sha256": "d4b5f9438964179e76310ea9d92b634ac3158f11032b715817c4918f0fdba772",
+      "fit_and_predict_seconds": 45.92
+    },
+    {
+      "fold": 2,
+      "held_rows": 445925,
+      "held_queries": 13032,
+      "gradient_rows": 814485,
+      "calibration_rows": 86422,
+      "gradient_queries": 23735,
+      "calibration_queries": 2539,
+      "gradient_days": [
+        0,
+        1
+      ],
+      "calibration_day": 1,
+      "held_overlap_gradient_queries": 0,
+      "held_overlap_calibration_queries": 0,
+      "gradient_query_ids_sha256": "d5abb71f82f1dec57c8f893972749d8cd50e7ef9b1e43a9dde2b3a6ae0f3c0ab",
+      "calibration_query_ids_sha256": "50f142bd43b59f18d2d1046f1cb443c80bbc90772ad723a0144fbc39e0c8fd26",
+      "held_query_ids_sha256": "2d786e4dac080322d3e3aede31a62afd1d807675f4745e5f2ec1636dcc19278a",
+      "held_row_ids_sha256": "e62d6b2bd642c6df3b4b027332d1a88473ffaaab8cc8cd7cb447752b9b76393e",
+      "checkpoint_sha256": "8e51e4dfaeba1e45d4ff805b401f049f64d03b32c08d9d981d55a4c0bf4390c6",
+      "prediction_sha256": "a340163ea7f6bef63ee1ed9eed5f8d21210909fb446066f8a08e4cd565fd661b",
+      "fit_and_predict_seconds": 47.73
+    }
+  ],
+  "wall_seconds": 61.2
+}

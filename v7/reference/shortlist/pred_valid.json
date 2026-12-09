@@ -1,0 +1,27 @@
+{
+  "stage": "valid",
+  "control": false,
+  "prior_coef": [
+    0.3641754185925348,
+    0.10535568939402101,
+    0.185060567050758,
+    0.7757357795906665
+  ],
+  "count": 1275445,
+  "features": [
+    "tiny_action_log_odds",
+    "tiny_contact_given_action_log_odds",
+    "tiny_contact_log_probability",
+    "tiny_log_expected_gain",
+    "tiny_action_percentile",
+    "tiny_gain_percentile",
+    "tiny_contact_percentile",
+    "tiny_gain_z",
+    "tiny_gap_to_best_gain",
+    "tiny_shortlist_percentile",
+    "tiny_gain_vs_pctr_percentile"
+  ],
+  "day3": 0.3038697573738062,
+  "frozen_day3": 0.3049544612112739,
+  "elapsed_seconds": 20.1
+}

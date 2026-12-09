@@ -1,0 +1,26 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "top_indices": 287393,
+  "queries_with_changed_top1_vs_v3": 2148,
+  "queries_with_changed_top10_order_vs_v3": 24337,
+  "test_fingerprint": "e67d5baccf816b64fcfcd41adbb07da8ddbd851b570cc7ddff737dcf96ea066c",
+  "csv_sha256": "be3cb2a7e23eb59ce2a624da6b2f7c5775d331f339fa4bcbe25419395e4b358f",
+  "csv_gz_sha256": "60978d4a02af8c4290154a2a865923cde964195833f6463f64d5276adb82e95a",
+  "packed_bytes": 262019,
+  "packed_sha256": "f9a3b81cc9b1f70cb2c1f9d94f9e9ce19b5d464bf5ca60499c0497555289ce8c",
+  "v3_packed_sha256": "50c269c46d8aaff8a4a293c1b4aa7cdae18d98ceb664757ed7953aa418e2f44f",
+  "identical_to_v3_packed": false,
+  "choice_sha256": "41b1c2907148fef105df92a0da8b0c3add057cb2189f59a4e7f3617210c79f8b",
+  "accepted": [
+    "tiny_shortlist"
+  ],
+  "family": "tiny_shortlist",
+  "applied_simple_share": null,
+  "submission_path": "results_v7/submission-top10.txt",
+  "queries_with_changed_top10_set_vs_v3": 8584,
+  "top10_positions_changed_vs_v3": 89798,
+  "selected_on_day3": true,
+  "independently_verified_baseline_positions": 287393,
+  "other_submission_path": "results_v7/simple_blend/submission-top10.txt"
+}

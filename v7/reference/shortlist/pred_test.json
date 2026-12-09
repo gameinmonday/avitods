@@ -1,0 +1,25 @@
+{
+  "stage": "test",
+  "control": false,
+  "prior_coef": [
+    0.31205053185961784,
+    0.06262197488219885,
+    0.20630930298556097,
+    0.8955677473303262
+  ],
+  "count": 979632,
+  "features": [
+    "tiny_action_log_odds",
+    "tiny_contact_given_action_log_odds",
+    "tiny_contact_log_probability",
+    "tiny_log_expected_gain",
+    "tiny_action_percentile",
+    "tiny_gain_percentile",
+    "tiny_contact_percentile",
+    "tiny_gain_z",
+    "tiny_gap_to_best_gain",
+    "tiny_shortlist_percentile",
+    "tiny_gain_vs_pctr_percentile"
+  ],
+  "elapsed_seconds": 28.3
+}
