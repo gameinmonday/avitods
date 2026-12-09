@@ -1,0 +1,19 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "top_indices": 287393,
+  "queries_with_changed_top1": 6325,
+  "queries_with_changed_top10_order": 28653,
+  "packed_bytes": 262063,
+  "packed_sha256": "59dfad7a5c31863fe16d81b813ab13b2c7d1f5dffe8783645c102bf5b9e8a7c1",
+  "manifest_hash": "94adf819736cfbfc2361388c631744a5dd0c51b513cd986af06a1e1dcfbbaf1f",
+  "weights": {
+    "old_lightgbm": 0.09089308416243855,
+    "old_neural": 0.27467876198552693,
+    "deepsets": 0.0777187614776652,
+    "pctr_teacher": 0.13799342279547042,
+    "sparse": 0.1241977133048179,
+    "vechistory": 0.1132993743372958,
+    "veclambda": 0.18121888193678515
+  }
+}

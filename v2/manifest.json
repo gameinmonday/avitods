@@ -1,0 +1,66 @@
+{
+  "anchor": [
+    {
+      "name": "old_lightgbm",
+      "valid": "cache/pred_boost_valid.npy",
+      "early": "fold2/cache/pred_boost_test.npy",
+      "test": "cache/pred_boost_test.npy"
+    },
+    {
+      "name": "old_neural",
+      "valid": "cache/pred_nn_valid.npy",
+      "early": "fold2/cache/pred_nn_test.npy",
+      "test": "cache/pred_nn_test.npy"
+    }
+  ],
+  "candidates": [
+    {
+      "name": "catboost",
+      "valid": "cache/pred_cat_valid.npy",
+      "early": "fold2/cache/pred_cat_test.npy",
+      "test": "cache/pred_cat_test.npy"
+    },
+    {
+      "name": "vechistory",
+      "valid": "v2/models/vechistory_valid.npy",
+      "test": "v2/models/vechistory_test.npy",
+      "early": "v2/models/vechistory_fold2.npy"
+    },
+    {
+      "name": "veclambda",
+      "valid": "v2/models/veclambda_valid.npy",
+      "test": "v2/models/veclambda_test.npy",
+      "early": "v2/models/veclambda_fold2.npy"
+    },
+    {
+      "name": "shallow",
+      "valid": "v2/models/shallow_valid.npy",
+      "test": "v2/models/shallow_test.npy",
+      "early": "v2/models/shallow_fold2.npy"
+    },
+    {
+      "name": "deepsets",
+      "valid": "v2/neural/pred_valid.npy",
+      "test": "v2/neural/pred_test.npy",
+      "early": "v2/neural/pred_fold2.npy"
+    },
+    {
+      "name": "pctr_teacher",
+      "valid": "v2/pctr_neural/teacher_valid.npy",
+      "test": "v2/pctr_neural/teacher_test.npy",
+      "early": "v2/pctr_neural/teacher_fold2.npy"
+    },
+    {
+      "name": "pctr_refined",
+      "valid": "v2/pctr_neural/pred_valid.npy",
+      "test": "v2/pctr_neural/pred_test.npy",
+      "early": "v2/pctr_neural/pred_fold2.npy"
+    },
+    {
+      "name": "sparse",
+      "valid": "v2/sparse_valid.npy",
+      "test": "v2/sparse_test.npy",
+      "early": "v2/sparse_early.npy"
+    }
+  ]
+}

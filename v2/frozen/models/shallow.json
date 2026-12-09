@@ -1,0 +1,1 @@
+{"day3": 0.3011373398480628, "incremental": {"0": 0.30157417985760465, "0.25": 0.30241382608372025, "0.5": 0.30394077499008115, "1": 0.3011373398480628}, "rounds": 207, "extras": ["pretrained", "history_context"], "gam": false, "leaves": 7, "ridge": 40.0, "loss": "softmax"}

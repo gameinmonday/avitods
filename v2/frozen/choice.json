@@ -1,0 +1,390 @@
+{
+  "policy": "crossfit-greedy-and-listwise-stack-v2",
+  "split_seed": 374021,
+  "step_weights": [
+    [
+      0.125,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    [
+      0.125,
+      0.25,
+      0.5
+    ]
+  ],
+  "eligible_queries": 5938,
+  "day3_old": 0.30157417985760465,
+  "day3_greedy_oof": 0.30172224869932585,
+  "oof_minus_old": {
+    "n": 5938,
+    "mean": 0.0014965725836847102,
+    "ci95": [
+      -0.0013042896974741719,
+      0.004297434864843592
+    ]
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "n_queries": 1188,
+      "weights": {
+        "old_40_60": 0.4375,
+        "shallow": 0.4375,
+        "pctr_refined": 0.125
+      },
+      "delta": 0.003992582983168042
+    },
+    {
+      "fold": 1,
+      "n_queries": 1188,
+      "weights": {
+        "old_40_60": 0.4375,
+        "veclambda": 0.4375,
+        "shallow": 0.125
+      },
+      "delta": 0.0007799568080823042
+    },
+    {
+      "fold": 2,
+      "n_queries": 1188,
+      "weights": {
+        "old_40_60": 0.4375,
+        "shallow": 0.4375,
+        "pctr_teacher": 0.125
+      },
+      "delta": -0.0018900693382384618
+    },
+    {
+      "fold": 3,
+      "n_queries": 1187,
+      "weights": {
+        "old_40_60": 0.4375,
+        "shallow": 0.4375,
+        "sparse": 0.125
+      },
+      "delta": -0.002331786300057585
+    },
+    {
+      "fold": 4,
+      "n_queries": 1187,
+      "weights": {
+        "old_40_60": 0.4375,
+        "shallow": 0.4375,
+        "sparse": 0.125
+      },
+      "delta": 0.00018760591586412939
+    }
+  ],
+  "accepted": true,
+  "full_day3_greedy": {
+    "old_40_60": 0.4375,
+    "shallow": 0.4375,
+    "sparse": 0.125
+  },
+  "weights": {
+    "old_lightgbm": 0.09089308416243855,
+    "old_neural": 0.27467876198552693,
+    "deepsets": 0.0777187614776652,
+    "pctr_teacher": 0.13799342279547042,
+    "sparse": 0.1241977133048179,
+    "vechistory": 0.1132993743372958,
+    "veclambda": 0.18121888193678515
+  },
+  "day3_selected_in_sample": 0.3042712708719186,
+  "greedy_accepted": true,
+  "greedy_oof_minus_old": {
+    "n": 5938,
+    "mean": 0.00014806884172120031,
+    "ci95": [
+      -0.0024027614093270816,
+      0.0026988990927694825
+    ]
+  },
+  "stack": {
+    "l2": 0.025,
+    "prior": {
+      "old_lightgbm": 0.4,
+      "old_neural": 0.6,
+      "catboost": 0.0,
+      "deepsets": 0.0,
+      "pctr_refined": 0.0,
+      "pctr_teacher": 0.0,
+      "shallow": 0.0,
+      "sparse": 0.0,
+      "vechistory": 0.0,
+      "veclambda": 0.0
+    },
+    "min_delta_to_greedy": 0.0005,
+    "min_fold_wins": 3,
+    "accepted": true,
+    "fold_wins_over_greedy": 3,
+    "folds": [
+      {
+        "fold": 0,
+        "coefficients": {
+          "old_lightgbm": 0.052187466369731636,
+          "old_neural": 0.1760442251243601,
+          "catboost": 0.0,
+          "deepsets": 0.05378288174423785,
+          "pctr_refined": 0.0,
+          "pctr_teacher": 0.07024050008999248,
+          "shallow": 0.0,
+          "sparse": 0.06816655680820655,
+          "vechistory": 0.08470313479051901,
+          "veclambda": 0.0850638676947256
+        },
+        "weights": {
+          "old_lightgbm": 0.08842506189572168,
+          "old_neural": 0.298284676108256,
+          "deepsets": 0.09112829148423299,
+          "pctr_teacher": 0.11901364446476323,
+          "sparse": 0.1154996098542135,
+          "vechistory": 0.14351874995329103,
+          "veclambda": 0.1441299662395216
+        },
+        "loss": 3.9529985404984713,
+        "n_queries": 1188,
+        "delta_to_old": 0.008487445962568186,
+        "delta_to_greedy": 0.004494862979400144
+      },
+      {
+        "fold": 1,
+        "coefficients": {
+          "old_lightgbm": 0.0650045719728418,
+          "old_neural": 0.16162056874050498,
+          "catboost": 0.0,
+          "deepsets": 0.034903213348620135,
+          "pctr_refined": 0.0,
+          "pctr_teacher": 0.07616585219567258,
+          "shallow": 0.0,
+          "sparse": 0.06734099129281353,
+          "vechistory": 0.058228282959675776,
+          "veclambda": 0.11125796585502806
+        },
+        "weights": {
+          "old_lightgbm": 0.11314559688608371,
+          "old_neural": 0.28131337787829325,
+          "deepsets": 0.06075180233817798,
+          "pctr_teacher": 0.13257268754291682,
+          "sparse": 0.11721231943361195,
+          "vechistory": 0.10135093011422029,
+          "veclambda": 0.19365328580669594
+        },
+        "loss": 3.968636007771617,
+        "n_queries": 1188,
+        "delta_to_old": 0.006190544303778302,
+        "delta_to_greedy": 0.005410587495695998
+      },
+      {
+        "fold": 2,
+        "coefficients": {
+          "old_lightgbm": 0.06608942628236705,
+          "old_neural": 0.16763101187656607,
+          "catboost": 0.0,
+          "deepsets": 0.035241298179019546,
+          "pctr_refined": 0.0,
+          "pctr_teacher": 0.08922123969682706,
+          "shallow": 0.0,
+          "sparse": 0.06332584728129348,
+          "vechistory": 0.05403682443910059,
+          "veclambda": 0.11546856459428165
+        },
+        "weights": {
+          "old_lightgbm": 0.1118237512760347,
+          "old_neural": 0.28363279321183066,
+          "deepsets": 0.05962851221280283,
+          "pctr_teacher": 0.15096293427893448,
+          "sparse": 0.10714775712339404,
+          "vechistory": 0.09143066834939267,
+          "veclambda": 0.1953735835476107
+        },
+        "loss": 3.9658067143175635,
+        "n_queries": 1188,
+        "delta_to_old": 0.001450491491032061,
+        "delta_to_greedy": 0.0033405608292705236
+      },
+      {
+        "fold": 3,
+        "coefficients": {
+          "old_lightgbm": 0.04660204236239774,
+          "old_neural": 0.15904569659254814,
+          "catboost": 0.0,
+          "deepsets": 0.050516060080562974,
+          "pctr_refined": 0.0,
+          "pctr_teacher": 0.07746118969378891,
+          "shallow": 0.0,
+          "sparse": 0.09282838964516661,
+          "vechistory": 0.0766439407721896,
+          "veclambda": 0.10563476499385904
+        },
+        "weights": {
+          "old_lightgbm": 0.07655591610256021,
+          "old_neural": 0.26127372079805766,
+          "deepsets": 0.08298570322917692,
+          "pctr_teacher": 0.12725005254677627,
+          "sparse": 0.15249465579957688,
+          "vechistory": 0.1259075096730041,
+          "veclambda": 0.17353244185084793
+        },
+        "loss": 3.9595760526143495,
+        "n_queries": 1187,
+        "delta_to_old": -0.0030803838070878995,
+        "delta_to_greedy": -0.0007485975070303151
+      },
+      {
+        "fold": 4,
+        "coefficients": {
+          "old_lightgbm": 0.03835687127792049,
+          "old_neural": 0.14662286516252615,
+          "catboost": 0.0,
+          "deepsets": 0.05484940621072762,
+          "pctr_refined": 0.0,
+          "pctr_teacher": 0.09408914339737882,
+          "shallow": 0.0,
+          "sparse": 0.07494878591032761,
+          "vechistory": 0.06078867379347733,
+          "veclambda": 0.11742948496304953
+        },
+        "weights": {
+          "old_lightgbm": 0.06533441699969145,
+          "old_neural": 0.2497471533798511,
+          "deepsets": 0.09342664972833585,
+          "pctr_teacher": 0.1602648788877283,
+          "sparse": 0.12766253005376557,
+          "vechistory": 0.10354318353299699,
+          "veclambda": 0.20002118741763078
+        },
+        "loss": 3.9638095865518124,
+        "n_queries": 1187,
+        "delta_to_old": -0.0055750402247957635,
+        "delta_to_greedy": -0.005762646140659892
+      }
+    ],
+    "full": {
+      "coefficients": {
+        "old_lightgbm": 0.05365642217235403,
+        "old_neural": 0.16214962613146267,
+        "catboost": 0.0,
+        "deepsets": 0.04587929560301335,
+        "pctr_refined": 0.0,
+        "pctr_teacher": 0.08146091002137754,
+        "shallow": 0.0,
+        "sparse": 0.07331696354383573,
+        "vechistory": 0.06688340611746735,
+        "veclambda": 0.10697796124317643
+      },
+      "weights": {
+        "old_lightgbm": 0.09089308416243855,
+        "old_neural": 0.27467876198552693,
+        "deepsets": 0.0777187614776652,
+        "pctr_teacher": 0.13799342279547042,
+        "sparse": 0.1241977133048179,
+        "vechistory": 0.1132993743372958,
+        "veclambda": 0.18121888193678515
+      },
+      "loss": 3.962344262507013
+    },
+    "day3_in_sample": 0.3042712708719186,
+    "day3_oof": 0.3030707524412894,
+    "oof_minus_old": {
+      "n": 5938,
+      "mean": 0.0014965725836847102,
+      "ci95": [
+        -0.0013042896974741719,
+        0.004297434864843592
+      ]
+    },
+    "oof_minus_greedy": {
+      "n": 5938,
+      "mean": 0.00134850374196351,
+      "ci95": [
+        -0.0011391705570732425,
+        0.003836178041000262
+      ]
+    }
+  },
+  "selected_policy": "softmax_stack",
+  "day3_selected_oof": 0.3030707524412894,
+  "day3_standalone": {
+    "old_lightgbm": 0.2999864918103374,
+    "old_neural": 0.29746335796438883,
+    "catboost": 0.2973655362031993,
+    "vechistory": 0.30091195200602683,
+    "veclambda": 0.29755000190640424,
+    "shallow": 0.3011373398480628,
+    "deepsets": 0.2979790551280942,
+    "pctr_teacher": 0.23765556068899082,
+    "pctr_refined": 0.2974669163437441,
+    "sparse": 0.26102525072438826
+  },
+  "manifest_hash": "94adf819736cfbfc2361388c631744a5dd0c51b513cd986af06a1e1dcfbbaf1f",
+  "manifest": {
+    "anchor": [
+      {
+        "name": "old_lightgbm",
+        "valid": "cache/pred_boost_valid.npy",
+        "early": "fold2/cache/pred_boost_test.npy",
+        "test": "cache/pred_boost_test.npy"
+      },
+      {
+        "name": "old_neural",
+        "valid": "cache/pred_nn_valid.npy",
+        "early": "fold2/cache/pred_nn_test.npy",
+        "test": "cache/pred_nn_test.npy"
+      }
+    ],
+    "candidates": [
+      {
+        "name": "catboost",
+        "valid": "cache/pred_cat_valid.npy",
+        "early": "fold2/cache/pred_cat_test.npy",
+        "test": "cache/pred_cat_test.npy"
+      },
+      {
+        "name": "vechistory",
+        "valid": "v2/models/vechistory_valid.npy",
+        "test": "v2/models/vechistory_test.npy",
+        "early": "v2/models/vechistory_fold2.npy"
+      },
+      {
+        "name": "veclambda",
+        "valid": "v2/models/veclambda_valid.npy",
+        "test": "v2/models/veclambda_test.npy",
+        "early": "v2/models/veclambda_fold2.npy"
+      },
+      {
+        "name": "shallow",
+        "valid": "v2/models/shallow_valid.npy",
+        "test": "v2/models/shallow_test.npy",
+        "early": "v2/models/shallow_fold2.npy"
+      },
+      {
+        "name": "deepsets",
+        "valid": "v2/neural/pred_valid.npy",
+        "test": "v2/neural/pred_test.npy",
+        "early": "v2/neural/pred_fold2.npy"
+      },
+      {
+        "name": "pctr_teacher",
+        "valid": "v2/pctr_neural/teacher_valid.npy",
+        "test": "v2/pctr_neural/teacher_test.npy",
+        "early": "v2/pctr_neural/teacher_fold2.npy"
+      },
+      {
+        "name": "pctr_refined",
+        "valid": "v2/pctr_neural/pred_valid.npy",
+        "test": "v2/pctr_neural/pred_test.npy",
+        "early": "v2/pctr_neural/pred_fold2.npy"
+      },
+      {
+        "name": "sparse",
+        "valid": "v2/sparse_valid.npy",
+        "test": "v2/sparse_test.npy",
+        "early": "v2/sparse_early.npy"
+      }
+    ]
+  }
+}
