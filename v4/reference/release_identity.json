@@ -1,0 +1,34 @@
+{
+  "predictions_identical_to_v3": true,
+  "prediction_file_sha256": {
+    "valid": "7ae336100d1843a30dbcc812ac464ef6458ad03f05f7098374b4b28b89fa589f",
+    "early": "e9b56f7d1e69ccb55e0a10eb710b349c1f0a356970cbd7b6dcfad7a0bbd4b086",
+    "test": "3c21abb4ad973c2e0236d8d0a2682f2e6f0699593b599037d728eb07fed970e2"
+  },
+  "days2_and4_previously_audited": true,
+  "accepted_v4": [],
+  "day2": {
+    "ndcg": 0.3108752821675127,
+    "queries": 18349,
+    "eligible": 5958,
+    "delta_to_v3": 0.0
+  },
+  "day4": {
+    "ndcg": 0.3061695936162237,
+    "queries": 19084,
+    "eligible": 6397,
+    "delta_to_v3": 0.0
+  },
+  "day3_oof": {
+    "ndcg": 0.30381601520137286,
+    "eligible": 5938
+  },
+  "test": {
+    "rows": 979632,
+    "queries": 29368,
+    "verified_positions": 287393,
+    "packed_path": "results_v3/submission-top10.txt",
+    "packed_bytes": 262063,
+    "packed_sha256": "50c269c46d8aaff8a4a293c1b4aa7cdae18d98ceb664757ed7953aa418e2f44f"
+  }
+}

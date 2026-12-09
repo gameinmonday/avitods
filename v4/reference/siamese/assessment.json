@@ -1,0 +1,74 @@
+{
+  "policy": "v4-matched-query-cv",
+  "name": "siamese",
+  "candidate": {
+    "name": "siamese",
+    "valid": "v4/metric_learning_valid.npy",
+    "early": "v4/metric_learning_early.npy",
+    "test": "v4/metric_learning_test.npy",
+    "fold_valid": null
+  },
+  "incumbent": [],
+  "accepted": false,
+  "fold_wins": 0,
+  "folds": [
+    {
+      "fold": 0,
+      "share": 0.0,
+      "training_ndcg": 0.3086387734129126,
+      "delta": 0.0
+    },
+    {
+      "fold": 1,
+      "share": 0.0,
+      "training_ndcg": 0.29991146867980356,
+      "delta": 0.0
+    },
+    {
+      "fold": 2,
+      "share": 0.0,
+      "training_ndcg": 0.30464481901889834,
+      "delta": 0.0
+    },
+    {
+      "fold": 3,
+      "share": 0.0,
+      "training_ndcg": 0.3105724114577231,
+      "delta": 0.0
+    },
+    {
+      "fold": 4,
+      "share": 0.0,
+      "training_ndcg": 0.30145752114909113,
+      "delta": 0.0
+    }
+  ],
+  "delta": {
+    "n": 5938,
+    "mean": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "full_day3_share": 0.0,
+  "full_day3_score": 0.3049544612112739,
+  "incumbent_oof": 0.30381601520137297,
+  "candidate_oof": 0.30381601520137297,
+  "delta_to_fold_fitted_v3": {
+    "n": 5938,
+    "mean": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "delta_to_v3_fit_on_all_day3": {
+    "n": 5938,
+    "mean": -0.0011384460099009865,
+    "ci95": [
+      -0.002233997355399318,
+      -4.2894664402654556e-05
+    ]
+  }
+}

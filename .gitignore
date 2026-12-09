@@ -21,3 +21,11 @@ results_v3/
 v3/selection/
 v3/baseline_*.npy
 v3/final_*.npy
+v4/selection/
+v4/metric_learning_cache/
+v4/swap/
+v4/repeat/
+v4/cat/*.cbm
+v4/cat/*.json
+v4/xgb/
+v4/knn/stats_*.json
