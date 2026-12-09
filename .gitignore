@@ -22,3 +22,8 @@ v3/selection/
 v3/baseline_*.npy
 v3/final_*.npy
 tiny_output/
+v7/oof/
+v7/feature_cache/
+v7/shortlist/
+v7/work/
+results_v7_hybrid/
