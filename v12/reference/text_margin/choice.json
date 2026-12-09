@@ -1,0 +1,12 @@
+{
+  "rule": "The original text adjustment uses +0.15*phrase. Keep only the part that requires more than a generic contiguous phrase, and reduce the residual on rows separated from both neighbors.",
+  "text_background": 0.35,
+  "maximum_text_scale": 0.15,
+  "margin_temperature": 0.4,
+  "primary_reference": "99% V3 + 1% tiny",
+  "additional_references": [
+    "V3",
+    "V9 full text correction"
+  ],
+  "evaluation": "One fixed formula. All five historical days; no selection on this table."
+}

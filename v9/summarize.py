@@ -16,6 +16,9 @@ ROWS = [
     (10, "tiny_contacts/audit.json", "Вероятность открытия в смеси 99/1", "days", "ndcg", "n"),
     (10, "reliability/report.json", "Веса по согласию моделей", "days", "candidate", "eligible"),
     (10, "expected_ndcg/evaluation.json", "Ожидаемый вклад в NDCG из микромодели", "days", "expected_ndcg", "n"),
+    (11, "short_glm/report.json", "Линейная поправка внутри топ-12", "days", "candidate", "eligible"),
+    (12, "text_margin/report.json", "Номер модели при близких скорах", "days", "candidate", "n"),
+    (12, "scope_norm/audit.json", "Нормировка скоров по топ-16", "days", "ndcg", "n"),
 ]
 
 

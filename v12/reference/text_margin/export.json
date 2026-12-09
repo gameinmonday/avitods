@@ -1,0 +1,32 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "top_indices": 287393,
+  "queries_with_changed_top1_vs_v3": 357,
+  "queries_with_changed_top10_order_vs_v3": 9791,
+  "test_fingerprint": "e67d5baccf816b64fcfcd41adbb07da8ddbd851b570cc7ddff737dcf96ea066c",
+  "csv_sha256": "d341819c4123bd1ff90408c1f7819bcc9b39e6b394eb3b07fb4ce2b68cdeb050",
+  "csv_gz_sha256": "4d28e62022e140d5a57836595995c0bf43df50addca1875462ef11fc7fee1ca1",
+  "packed_bytes": 262051,
+  "packed_sha256": "ee24918a7abd623638e01c5d8c9c1fb0d518d21dcd3b2621b57620b4be206363",
+  "v3_packed_sha256": "50c269c46d8aaff8a4a293c1b4aa7cdae18d98ceb664757ed7953aa418e2f44f",
+  "identical_to_v3_packed": false,
+  "input_scores_sha256": "9bb480a554f939c39f1ac50ed6c2452d1d3f5f0ab6a6d756e56cb03660202b9a",
+  "candidate": "v12_text_margin",
+  "queries_with_changed_top10_set_vs_v3": 2174,
+  "top10_positions_changed_vs_v3": 24524,
+  "independently_verified_baseline_positions": 287393,
+  "frozen_recipe": {
+    "rule": "The original text adjustment uses +0.15*phrase. Keep only the part that requires more than a generic contiguous phrase, and reduce the residual on rows separated from both neighbors.",
+    "text_background": 0.35,
+    "maximum_text_scale": 0.15,
+    "margin_temperature": 0.4,
+    "primary_reference": "99% V3 + 1% tiny",
+    "additional_references": [
+      "V3",
+      "V9 full text correction"
+    ],
+    "evaluation": "One fixed formula. All five historical days; no selection on this table."
+  },
+  "phrase_sha256": "cd2ef61d3998c948f6c05bed620c28329f464097335a72832fadf1ea08b153b8"
+}

@@ -1,0 +1,70 @@
+{
+  "anchor": ".99*z(V3)+.01*z(tiny)",
+  "cutoff": 12,
+  "l2": 0.15,
+  "correction_share": 0.2,
+  "train_days": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      0,
+      1,
+      2
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      4
+    ]
+  },
+  "raw_features_ordered": {
+    "X": [
+      "seen_item",
+      "user_item_hours_since_view",
+      "price_vs_user_logcat_median_7d",
+      "price_pct",
+      "item_age_days_pct",
+      "location_id_share"
+    ],
+    "text": [
+      "txt_idf_prefix_query_coverage"
+    ],
+    "pretrained": [
+      "navec_pool_cosine"
+    ],
+    "history_context": [
+      "substitute_cheaper_fraction",
+      "viewed_recency_title_similarity"
+    ]
+  },
+  "feature_scales": [
+    "seen",
+    "exp(-max(0,hours)/36)",
+    "exp(-abs(log price vs budget))",
+    "1-price_pct",
+    "1-age_pct",
+    "location_share",
+    "idf_query_word_coverage",
+    "navec_cosine",
+    "substitute_cheaper_fraction",
+    "viewed_recency_title_similarity"
+  ],
+  "missing": "Zero for unknown signal, percentile .5 for unknown price/age; center within shortlist",
+  "objective": "Conditional exponential-family loss, target mass = (open_or_contact + 2*contact)/full-slate IDCG",
+  "normalization": "Average over eligible full lists then add .5*lambda*||beta||^2",
+  "support": "Only original top12 may reorder; scores at rank 13 and below stay exact",
+  "fit": "One deterministic L-BFGS fit. No tuning. No residual for day 0.",
+  "day4": "Same fitted coefficients as day3, trained on days 0-2"
+}
