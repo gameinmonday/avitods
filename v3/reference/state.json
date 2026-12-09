@@ -1,0 +1,151 @@
+{
+  "frozen_v2_hash": "94adf819736cfbfc2361388c631744a5dd0c51b513cd986af06a1e1dcfbbaf1f",
+  "steps": [
+    {
+      "name": "history",
+      "candidate": {
+        "name": "history",
+        "valid": "v3/empirical/pred_valid.npy",
+        "early": "v3/empirical/pred_early.npy",
+        "test": "v3/empirical/pred_test.npy",
+        "fold_valid": "v3/empirical/pred_fold{fold}.npy"
+      },
+      "accepted": false,
+      "full_day3_share": 0.2,
+      "delta": {
+        "n": 5938,
+        "mean": 0.0002852473268450755,
+        "ci95": [
+          -0.0006895279977271201,
+          0.0012600226514172712
+        ]
+      },
+      "fold_wins": 4
+    },
+    {
+      "name": "word_factor",
+      "candidate": {
+        "name": "word_factor",
+        "valid": "v3/word_factor_valid.npy",
+        "early": "v3/word_factor_early.npy",
+        "test": "v3/word_factor_test.npy",
+        "fold_valid": "v3/word_factor_fold{fold}.npy"
+      },
+      "accepted": false,
+      "full_day3_share": 0.1,
+      "delta": {
+        "n": 5938,
+        "mean": -0.0001286414487125374,
+        "ci95": [
+          -0.0012393411264884954,
+          0.0009820582290634204
+        ]
+      },
+      "fold_wins": 2
+    },
+    {
+      "name": "neural_pairs",
+      "candidate": {
+        "name": "neural_pairs",
+        "valid": "v3/neural_pairs_valid.npy",
+        "early": "v3/neural_pairs_early.npy",
+        "test": "v3/neural_pairs_test.npy"
+      },
+      "accepted": false,
+      "full_day3_share": 0.2,
+      "delta": {
+        "n": 5938,
+        "mean": -9.344186959064113e-05,
+        "ci95": [
+          -0.001146673078806991,
+          0.0009597893396257088
+        ]
+      },
+      "fold_wins": 2
+    },
+    {
+      "name": "shortlist",
+      "candidate": {
+        "name": "shortlist",
+        "valid": "v3/shortlist/family_valid.npy",
+        "early": "v3/shortlist/family_early.npy",
+        "test": "v3/shortlist/family_test.npy",
+        "fold_valid": "v3/shortlist/family_fold{fold}.npy"
+      },
+      "accepted": true,
+      "full_day3_share": 0.2,
+      "delta": {
+        "n": 5938,
+        "mean": 0.0007452627600835612,
+        "ci95": [
+          -0.0004132645663277217,
+          0.001903790086494844
+        ]
+      },
+      "fold_wins": 4
+    },
+    {
+      "name": "conditional",
+      "candidate": {
+        "name": "conditional",
+        "valid": "v3/conditional/pred_valid.npy",
+        "early": "v3/conditional/pred_early.npy",
+        "test": "v3/conditional/pred_test.npy",
+        "fold_valid": "v3/conditional/pred_fold{fold}.npy"
+      },
+      "accepted": false,
+      "full_day3_share": 0.35,
+      "delta": {
+        "n": 5938,
+        "mean": -0.0004426237328749053,
+        "ci95": [
+          -0.001097367700658476,
+          0.00021212023490866549
+        ]
+      },
+      "fold_wins": 1
+    },
+    {
+      "name": "rubert",
+      "candidate": {
+        "name": "rubert",
+        "valid": "v3/rubert/candidate_pilot_valid.npy",
+        "early": "v3/rubert/candidate_early.npy",
+        "test": "v3/rubert/candidate_test.npy"
+      },
+      "accepted": false,
+      "full_day3_share": 0.0,
+      "delta": {
+        "n": 5938,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fold_wins": 0
+    },
+    {
+      "name": "rankshape",
+      "candidate": {
+        "name": "rankshape",
+        "valid": "v3/rankshape/pred_valid.npy",
+        "early": "v3/rankshape/pred_early.npy",
+        "test": "v3/rankshape/pred_test.npy",
+        "fold_valid": "v3/rankshape/fold{fold}.npy"
+      },
+      "accepted": false,
+      "full_day3_share": 0.0,
+      "delta": {
+        "n": 5938,
+        "mean": -0.0003282599656289372,
+        "ci95": [
+          -0.001042675138692202,
+          0.00038615520743432764
+        ]
+      },
+      "fold_wins": 1
+    }
+  ],
+  "consecutive_failures": 3
+}

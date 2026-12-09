@@ -1,0 +1,38 @@
+[
+  {
+    "fold": 0,
+    "variant": "hard16",
+    "weight": 0.1,
+    "training_ndcg": 0.3086387734129126
+  },
+  {
+    "fold": 1,
+    "variant": "hard16",
+    "weight": 0.1,
+    "training_ndcg": 0.29991146867980356
+  },
+  {
+    "fold": 2,
+    "variant": "hard16",
+    "weight": 0.1,
+    "training_ndcg": 0.30464481901889834
+  },
+  {
+    "fold": 3,
+    "variant": "hard16",
+    "weight": 0.1,
+    "training_ndcg": 0.3105724114577231
+  },
+  {
+    "fold": 4,
+    "variant": "hard16",
+    "weight": 0.2,
+    "training_ndcg": 0.30145752114909113
+  },
+  {
+    "fold": null,
+    "variant": "hard16",
+    "weight": 0.2,
+    "training_ndcg": 0.3049544612112739
+  }
+]
