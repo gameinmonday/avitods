@@ -1,0 +1,76 @@
+{
+  "method": "Direct lexical item_id tie breaks and original 0/1/3 gains. Paired 95% normal and 4000 query bootstrap replicates, seed 952107. Pooled means weight eligible searches equally.",
+  "v3_archive_max_abs_error": {
+    "v3": 3.3306690738754696e-16
+  },
+  "v8_report_max_abs_error": {
+    "v3": 3.3306690738754696e-16,
+    "v8": 3.3306690738754696e-16
+  },
+  "rows_by_day": {
+    "0": 696351,
+    "1": 650481,
+    "2": 618995,
+    "3": 628634,
+    "4": 646811
+  },
+  "sha256_scores": {
+    "0": "f63f6a8bc2245bdafb78badbf032ff35552a0914d5366486ee394a7d872bf0a7",
+    "1": "a3a4d17858949eebe5317a387c142f53e2d99bffdcb7e610941c337ac3d52634",
+    "2": "da6b7b4c6c4ff1d8f5a2ad7a2727558ba4b3ae6679c7a6f897163d162a4eaba2",
+    "3": "36fbe315b45d15dacffdef227c6e382456bf7cf394e88eca9efc860c20320181",
+    "4": "c5877a2a589d9b3a04a6ab14ae720a8db4a3ab7118a934ab014e54607fc6c3e8"
+  },
+  "day4": {
+    "eligible_queries": 6397,
+    "v3": 0.3061695936162237,
+    "v8": 0.30504281140719974,
+    "v8_minus_v3": -0.0011267822090240138,
+    "ci95_normal": [
+      -0.0023349348442431505,
+      8.137042619512291e-05
+    ],
+    "ci95_percentile_bootstrap": [
+      -0.0023293287068272524,
+      4.8376095316772994e-05
+    ],
+    "improved": 566,
+    "harmed": 613,
+    "unchanged": 5218
+  },
+  "all": {
+    "eligible_queries": 31292,
+    "v3": 0.3104768600509963,
+    "v8": 0.3105817227461154,
+    "v8_minus_v3": 0.00010486269511909308,
+    "ci95_normal": [
+      -0.0003901643669852225,
+      0.0005998897572234087
+    ],
+    "ci95_percentile_bootstrap": [
+      -0.00039944365580121794,
+      0.0006099927846516843
+    ],
+    "improved": 2761,
+    "harmed": 2737,
+    "unchanged": 25794
+  },
+  "days1_4": {
+    "eligible_queries": 24715,
+    "v3": 0.3090213980272114,
+    "v8": 0.3090331040043556,
+    "v8_minus_v3": 1.1705977144145197e-05,
+    "ci95_normal": [
+      -0.0005497474666074372,
+      0.0005731594208957276
+    ],
+    "ci95_percentile_bootstrap": [
+      -0.0005437056120865193,
+      0.0006007382907998291
+    ],
+    "improved": 2158,
+    "harmed": 2186,
+    "unchanged": 20371
+  },
+  "selection_sha256": "30fc2a5be83f7d3adcadd0880296f21327150f58ab0e12f58d7cc08009b76218"
+}

@@ -102,7 +102,7 @@ def candidate(tag, stage, restore_choice, teacher_only=False):
     else:
         cfg = boost_params(tag)
         opts = ["--mode", stage, "--tag", tag, "--extras", *cfg["extras"],
-                "--loss", cfg["loss"], "--leaves", cfg["leaves"], "--ridge", cfg["ridge"]]
+                "--loss", cfg.get("loss", "softmax"), "--leaves", cfg["leaves"], "--ridge", cfg["ridge"]]
         if cfg.get("gam"):
             opts.append("--gam")
         if stage == "valid":

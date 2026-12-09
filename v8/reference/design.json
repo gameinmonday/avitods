@@ -1,0 +1,12 @@
+{
+  "reference": "V3 released in ca9a16b422c682f3afd48068e1b46a4cf7306a47",
+  "primary_metric": "linear-gain NDCG@10, lexical item_id on ties, one vote per positive search",
+  "family_training_days": [0, 1, 2],
+  "preselection": "Prefer maximum pooled early score subject to improvement on at least two of three days and positive pooled gain. Resolve ties by least movement. Combine the two chosen edits as a third predefined candidate.",
+  "candidate_selection_day": 3,
+  "candidate_selection": "Highest day-3 gain among the three finalists with positive early gain, positive day-3 gain and improvement on at least three of the five day-3 folds. Otherwise freeze the best early proposal for diagnostic reporting only.",
+  "comparison_day": 4,
+  "day4_scope": "Score only the frozen finalist and the incumbent. No retuning on this day.",
+  "release": "A provisional challenger requires a passed day-3 gate plus positive day-4 and pooled days 1–4 delta. If the paired day-4 95% interval includes zero, keep V3 as the default and label the challenger experimental.",
+  "interpretation": "Replayed historical dates, not a previously unseen competition test. Day 0 uses two complementary query halves. Day 3 uses its fold-matched V3 configuration."
+}
