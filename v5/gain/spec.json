@@ -1,0 +1,9 @@
+{
+  "candidate": "calibrated_gain",
+  "variants": 1,
+  "registered_before_day3_scoring": true,
+  "target": "E[y/IDCG|x,list] with zero gain on all-negative queries",
+  "event": {"objective":"binary","trees":190,"leaves":15,"learning_rate":0.045,"min_leaf":400,"ridge":35},
+  "contact_given_event": {"objective":"binary","trees":65,"leaves":7,"learning_rate":0.045,"min_leaf":180,"ridge":20},
+  "normalized_gain_given_event_and_grade": {"objective":"cross_entropy","trees":85,"leaves":7,"learning_rate":0.05,"min_leaf":220,"ridge":18}
+}

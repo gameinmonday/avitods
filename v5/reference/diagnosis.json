@@ -1,0 +1,90 @@
+{
+  "eligible": 5938,
+  "first_stage": {
+    "queries_without_action_in_shortlist": 1451,
+    "click_only_items_total": 11418,
+    "click_only_items_outside": 4474,
+    "contact_items_total": 272,
+    "contact_items_outside": 81,
+    "oracle_ndcg_if_only_shortlist_ranked": 0.6541068124218614
+  },
+  "subgroups": {
+    "all": {
+      "queries": 5938,
+      "v3_oof": 0.30381601520137297,
+      "candidate_minus_incumbent": {
+        "calibrated_gain": -6.813665872857636e-06,
+        "honest_forest": -0.0003246601415453208,
+        "lexical_intent": -0.0006520696181676262,
+        "market_price": -5.124170506019372e-05,
+        "tail_challenger": 1.1447772995012016e-06
+      }
+    },
+    "number_in_query": {
+      "queries": 1684,
+      "v3_oof": 0.326394900211793,
+      "candidate_minus_incumbent": {
+        "calibrated_gain": -0.00036299325686476225,
+        "honest_forest": 0.00019519520651402705,
+        "lexical_intent": -0.0010399809541863916,
+        "market_price": -0.00031620704336753156,
+        "tail_challenger": 4.036631594084403e-06
+      }
+    },
+    "no_number": {
+      "queries": 4254,
+      "v3_oof": 0.2948778764243284,
+      "candidate_minus_incumbent": {
+        "calibrated_gain": 0.00013418455491472284,
+        "honest_forest": -0.0005304514923050626,
+        "lexical_intent": -0.0004985099825645228,
+        "market_price": 5.36481937901957e-05,
+        "tail_challenger": 0.0
+      }
+    },
+    "at_least_one_viewed_candidate": {
+      "queries": 614,
+      "v3_oof": 0.4251275462396476,
+      "candidate_minus_incumbent": {
+        "calibrated_gain": -0.000146905972860323,
+        "honest_forest": -0.000892973041605338,
+        "lexical_intent": -0.0011899332892464968,
+        "market_price": -0.0009492971079424556,
+        "tail_challenger": 1.1071152450224976e-05
+      }
+    },
+    "all_candidates_fresh": {
+      "queries": 5324,
+      "v3_oof": 0.28982554186224807,
+      "candidate_minus_incumbent": {
+        "calibrated_gain": 9.342734670024336e-06,
+        "honest_forest": -0.000259118420914808,
+        "lexical_intent": -0.0005900395103459833,
+        "market_price": 5.232817047881985e-05,
+        "tail_challenger": 0.0
+      }
+    },
+    "at_least_one_contact": {
+      "queries": 241,
+      "v3_oof": 0.39556870417912027,
+      "candidate_minus_incumbent": {
+        "calibrated_gain": -0.0003224759968602799,
+        "honest_forest": 0.000328995134948817,
+        "lexical_intent": -0.0007670652646188597,
+        "market_price": 0.0003960309658805398,
+        "tail_challenger": 0.0
+      }
+    },
+    "click_only": {
+      "queries": 5697,
+      "v3_oof": 0.29993460427568625,
+      "candidate_minus_incumbent": {
+        "calibrated_gain": 6.53978713187618e-06,
+        "honest_forest": -0.00035231169879213273,
+        "lexical_intent": -0.0006472049611911916,
+        "market_price": -7.016266586354948e-05,
+        "tail_challenger": 1.1932047752217193e-06
+      }
+    }
+  }
+}

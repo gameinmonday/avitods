@@ -1,0 +1,8 @@
+{
+  "source": "train.csv.gz days 0–2",
+  "split": "Two folds based on the item_id hash. All occurrences of a held-out item are excluded from fitting.",
+  "rows": 1965827,
+  "log1p_price_mae": 1.377894401550293,
+  "log1p_price_r2": 0.22361266613006592,
+  "reproduce": "OPENBLAS_NUM_THREADS=1 python v5/market/category_benchmark.py"
+}

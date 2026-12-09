@@ -29,3 +29,10 @@ v4/cat/*.cbm
 v4/cat/*.json
 v4/xgb/
 v4/knn/stats_*.json
+v5/selection/
+v5/**/*.pkl
+v5/**/*.model
+results_v5/
+v5/*/model_*.txt
+v5/*/stats_*.json
+v5/intent/names.json

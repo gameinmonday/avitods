@@ -1,0 +1,143 @@
+{
+  "policy": "v5-matched-query-cv",
+  "order": [
+    "calibrated_gain",
+    "market_price",
+    "lexical_intent",
+    "honest_forest",
+    "tail_challenger"
+  ],
+  "grid": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "min_gain": 0.0005,
+  "min_fold_wins": 3,
+  "steps": [
+    {
+      "name": "calibrated_gain",
+      "candidate": {
+        "name": "calibrated_gain",
+        "valid": "v5/gain/pred_valid.npy",
+        "early": "v5/gain/pred_early.npy",
+        "test": "v5/gain/pred_test.npy",
+        "fold_valid": null
+      },
+      "accepted": false,
+      "fold_wins": 0,
+      "delta": {
+        "n": 5938,
+        "mean": -6.813665872857804e-06,
+        "ci95": [
+          -0.00039275747413012837,
+          0.00037913014238441273
+        ]
+      },
+      "full_day3_share": 0.0
+    },
+    {
+      "name": "market_price",
+      "candidate": {
+        "name": "market_price",
+        "valid": "v5/market/pred_valid.npy",
+        "early": "v5/market/pred_early.npy",
+        "test": "v5/market/pred_test.npy",
+        "fold_valid": "v5/market/pred_fold{fold}.npy"
+      },
+      "accepted": false,
+      "fold_wins": 2,
+      "delta": {
+        "n": 5938,
+        "mean": -5.124170506019354e-05,
+        "ci95": [
+          -0.0007623550489029533,
+          0.0006598716387825663
+        ]
+      },
+      "full_day3_share": 0.35
+    },
+    {
+      "name": "lexical_intent",
+      "candidate": {
+        "name": "lexical_intent",
+        "valid": "v5/intent/pred_valid.npy",
+        "early": "v5/intent/pred_early.npy",
+        "test": "v5/intent/pred_test.npy",
+        "fold_valid": "v5/intent/pred_fold{fold}.npy"
+      },
+      "accepted": false,
+      "fold_wins": 0,
+      "delta": {
+        "n": 5938,
+        "mean": -0.0006520696181676263,
+        "ci95": [
+          -0.0012661450950462692,
+          -3.7994141288983404e-05
+        ]
+      },
+      "full_day3_share": 0.0
+    },
+    {
+      "name": "honest_forest",
+      "candidate": {
+        "name": "honest_forest",
+        "valid": "v5/forest/pred_valid.npy",
+        "early": "v5/forest/pred_early.npy",
+        "test": "v5/forest/pred_test.npy",
+        "fold_valid": null
+      },
+      "accepted": false,
+      "fold_wins": 0,
+      "delta": {
+        "n": 5938,
+        "mean": -0.0003246601415453207,
+        "ci95": [
+          -0.0009438979026823076,
+          0.0002945776195916662
+        ]
+      },
+      "full_day3_share": 0.0
+    },
+    {
+      "name": "tail_challenger",
+      "candidate": {
+        "name": "tail_challenger",
+        "valid": "v5/tail/pred_valid.npy",
+        "early": "v5/tail/pred_early.npy",
+        "test": "v5/tail/pred_test.npy",
+        "fold_valid": "v5/tail/pred_fold{fold}.npy"
+      },
+      "accepted": false,
+      "fold_wins": 2,
+      "delta": {
+        "n": 5938,
+        "mean": 1.1447772995011877e-06,
+        "ci95": [
+          -4.450463662269098e-07,
+          2.734600965229285e-06
+        ]
+      },
+      "full_day3_share": 0.5
+    }
+  ],
+  "consecutive_failures": 5,
+  "frozen": true,
+  "v3_state_sha256": "16dec75fb8938ff4e349e1ac2ae46c469ca14d50cb1aff7dbee58c6842332ddd",
+  "v3_predictions_sha256": {
+    "v3/selection/shortlist/inc_d3.npy": "b0edff74233289ae25f738977b58445f8fa711ba4a716d61fce2b31de43ce531",
+    "v3/selection/shortlist/inc_fold0.npy": "06f6831884170b316b630aa23aeb1e6c5ae2519254f5f95421ad4d49ec72c7fd",
+    "v3/selection/shortlist/inc_fold1.npy": "d6556200448da9b947d9058a099ab153662ddb0e2765da85b66e549d4c701d50",
+    "v3/selection/shortlist/inc_fold2.npy": "809e1b6db16d0c675cb719947f82ed7a657090364be247fb25b496c82d9ef97d",
+    "v3/selection/shortlist/inc_fold3.npy": "d5763d96b0b40785d966729dc7d4ef74bda1aa2d759592b85950f1f2a414d4cf",
+    "v3/selection/shortlist/inc_fold4.npy": "f1a9541d75dde8420cb6d48eb27019a141fac85822b228d0af612cfc943c6108",
+    "v3/final_valid.npy": "7ae336100d1843a30dbcc812ac464ef6458ad03f05f7098374b4b28b89fa589f",
+    "v3/final_early.npy": "e9b56f7d1e69ccb55e0a10eb710b349c1f0a356970cbd7b6dcfad7a0bbd4b086",
+    "v3/final_test.npy": "3c21abb4ad973c2e0236d8d0a2682f2e6f0699593b599037d728eb07fed970e2"
+  }
+}
