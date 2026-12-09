@@ -1,0 +1,7 @@
+{
+  "anchor": "0.99*z(V3) + 0.01*z(tiny), within search; existing matched V3 on day 3",
+  "residual": "0.35*contiguous phrase coverage + 0.65*average context-confirmed numeric term + 0.20*complete model phrase - 0.65*explicit alternate generation",
+  "weights": [0.06, 0.15],
+  "training": "No fitted text parameters or labels. Choose exactly one weight on eligible-query pooled NDCG days 0-2; ties use smaller weight.",
+  "confirmation": "Keep the early-selected weight. Positive gain over the 99/1 anchor on pooled days 0-2 and on day 3 is required for consideration. Day 4 after overall freeze only."
+}

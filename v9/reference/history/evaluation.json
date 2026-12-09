@@ -1,0 +1,248 @@
+{
+  "design": {
+    "name": "rank_percentile_innovation",
+    "scale": 0.05,
+    "half_life_days": 3.0,
+    "state": "Exact item ID, prior days only, pCTR rank percentile mean and variance with exponential age weights. Day 3 and day 4 both freeze the history after day 2. Test reads training days 0-4 only.",
+    "prior": "Day 0 rank moments, pooled within-listing variance from day-0 repeats. Count prior = within/between variance clipped to [1,20].",
+    "correction": "0.05 * effective_count/(effective_count+prior_count) * clip((current percentile - shrunken mean)/shrunken standard deviation, -2, 2)",
+    "leader": "0.99 * within-query z(V3) + 0.01 * within-query z(tiny). No correction for unseen listings.",
+    "test_export": "Only if both day 4 and pooled days 0-4 exceed the 1% tiny blend."
+  },
+  "calibration": {
+    "mean": 0.5145458319395139,
+    "variance": 0.08328444011822358,
+    "within_item_variance": 0.008304906351009823,
+    "between_item_variance": 0.07497953376721377,
+    "prior_count": 1.0,
+    "source_rows_day0": 696351,
+    "source_distinct_items": 577093,
+    "within_degrees_of_freedom": 119258
+  },
+  "coverage": {
+    "0": {
+      "history_source_days": [],
+      "rows": 696351,
+      "seen_rows": 0,
+      "seen_fraction": 0.0,
+      "mean_reliability": 0.0,
+      "correction_rms_all_rows": 0.0
+    },
+    "1": {
+      "history_source_days": [
+        0
+      ],
+      "rows": 650481,
+      "seen_rows": 35256,
+      "seen_fraction": 0.0541998920798609,
+      "mean_reliability": 0.030320552348200552,
+      "correction_rms_all_rows": 0.005642835746169045
+    },
+    "2": {
+      "history_source_days": [
+        0,
+        1
+      ],
+      "rows": 618995,
+      "seen_rows": 49754,
+      "seen_fraction": 0.08037867834150518,
+      "mean_reliability": 0.04167445124151574,
+      "correction_rms_all_rows": 0.006775226107584575
+    },
+    "3": {
+      "history_source_days": [
+        0,
+        1,
+        2
+      ],
+      "rows": 628634,
+      "seen_rows": 66342,
+      "seen_fraction": 0.10553358552035047,
+      "mean_reliability": 0.05366700449824661,
+      "correction_rms_all_rows": 0.008416549138188904
+    },
+    "4": {
+      "history_source_days": [
+        0,
+        1,
+        2
+      ],
+      "rows": 646811,
+      "seen_rows": 70639,
+      "seen_fraction": 0.10921119152271684,
+      "mean_reliability": 0.05026306257655472,
+      "correction_rms_all_rows": 0.00795070872487682
+    }
+  },
+  "days": {
+    "0": {
+      "eligible": 6577,
+      "v3": 0.3159461840464111,
+      "leader": 0.31588746342890944,
+      "candidate": 0.31588746342890944,
+      "minus_v3": {
+        "n": 6577,
+        "mean": -5.872061750176059e-05,
+        "ci95": [
+          -0.00043125953987822223,
+          0.0003138183048747011
+        ]
+      },
+      "minus_leader": {
+        "n": 6577,
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "up_vs_leader": 0,
+      "down_vs_leader": 0
+    },
+    "1": {
+      "eligible": 6422,
+      "v3": 0.3149552370694105,
+      "leader": 0.31484165082374144,
+      "candidate": 0.3149950219776325,
+      "minus_v3": {
+        "n": 6422,
+        "mean": 3.9784908222033174e-05,
+        "ci95": [
+          -0.00038250062055351073,
+          0.0004620704369975771
+        ]
+      },
+      "minus_leader": {
+        "n": 6422,
+        "mean": 0.0001533711538910897,
+        "ci95": [
+          -7.759032939906685e-05,
+          0.0003843326371812463
+        ]
+      },
+      "up_vs_leader": 37,
+      "down_vs_leader": 32
+    },
+    "2": {
+      "eligible": 5958,
+      "v3": 0.3108752821675127,
+      "leader": 0.3107695343983242,
+      "candidate": 0.310926573309184,
+      "minus_v3": {
+        "n": 5958,
+        "mean": 5.1291141671369074e-05,
+        "ci95": [
+          -0.0004490654764986808,
+          0.0005516477598414189
+        ]
+      },
+      "minus_leader": {
+        "n": 5958,
+        "mean": 0.00015703891085980284,
+        "ci95": [
+          -0.00012656440634237765,
+          0.00044064222806198335
+        ]
+      },
+      "up_vs_leader": 34,
+      "down_vs_leader": 29
+    },
+    "3": {
+      "eligible": 5938,
+      "v3": 0.30381601520137297,
+      "leader": 0.3037546349086919,
+      "candidate": 0.30417401474048794,
+      "minus_v3": {
+        "n": 5938,
+        "mean": 0.00035799953911498064,
+        "ci95": [
+          -0.00018413180686325842,
+          0.0009001308850932197
+        ]
+      },
+      "minus_leader": {
+        "n": 5938,
+        "mean": 0.0004193798317960094,
+        "ci95": [
+          3.867310938069805e-05,
+          0.0008000865542113207
+        ]
+      },
+      "up_vs_leader": 60,
+      "down_vs_leader": 53
+    },
+    "4": {
+      "eligible": 6397,
+      "v3": 0.3061695936162237,
+      "leader": 0.3063186499770074,
+      "candidate": 0.3060551958929747,
+      "minus_v3": {
+        "n": 6397,
+        "mean": -0.00011439772324905262,
+        "ci95": [
+          -0.0006480932627418452,
+          0.00041929781624374
+        ]
+      },
+      "minus_leader": {
+        "n": 6397,
+        "mean": -0.000263454084032741,
+        "ci95": [
+          -0.0005555706142476336,
+          2.86624461821516e-05
+        ]
+      },
+      "up_vs_leader": 51,
+      "down_vs_leader": 67
+    }
+  },
+  "all": {
+    "eligible": 31292,
+    "v3": 0.3104768600509963,
+    "leader": 0.31043989647507186,
+    "candidate": 0.31052699698149006,
+    "minus_v3": {
+      "n": 31292,
+      "mean": 5.0136930493781204e-05,
+      "ci95": [
+        -0.00016247062490177557,
+        0.00026274448588933796
+      ]
+    },
+    "minus_leader": {
+      "n": 31292,
+      "mean": 8.710050641820731e-05,
+      "ci95": [
+        -3.1018135234945265e-05,
+        0.0002052191480713599
+      ]
+    },
+    "up_vs_leader": 182,
+    "down_vs_leader": 181
+  },
+  "days1_4": {
+    "eligible": 24715,
+    "v3": 0.3090213980272114,
+    "leader": 0.30899022429803813,
+    "candidate": 0.3091005034421546,
+    "minus_v3": {
+      "n": 24715,
+      "mean": 7.910541494317137e-05,
+      "ci95": [
+        -0.0001711615484475942,
+        0.00032937237833393696
+      ]
+    },
+    "minus_leader": {
+      "n": 24715,
+      "mean": 0.00011027914411646947,
+      "ci95": [
+        -3.927179338165375e-05,
+        0.0002598300816145927
+      ]
+    },
+    "up_vs_leader": 182,
+    "down_vs_leader": 181
+  },
+  "test_allowed": false
+}

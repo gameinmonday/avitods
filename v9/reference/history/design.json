@@ -1,0 +1,10 @@
+{
+  "name": "rank_percentile_innovation",
+  "scale": 0.05,
+  "half_life_days": 3.0,
+  "state": "Exact item ID, prior days only, pCTR rank percentile mean and variance with exponential age weights. Day 3 and day 4 both freeze the history after day 2. Test reads training days 0-4 only.",
+  "prior": "Day 0 rank moments, pooled within-listing variance from day-0 repeats. Count prior = within/between variance clipped to [1,20].",
+  "correction": "0.05 * effective_count/(effective_count+prior_count) * clip((current percentile - shrunken mean)/shrunken standard deviation, -2, 2)",
+  "leader": "0.99 * within-query z(V3) + 0.01 * within-query z(tiny). No correction for unseen listings.",
+  "test_export": "Only if both day 4 and pooled days 0-4 exceed the 1% tiny blend."
+}

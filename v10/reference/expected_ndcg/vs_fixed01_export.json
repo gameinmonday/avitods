@@ -1,0 +1,12 @@
+{
+  "test_rows": 979632,
+  "test_queries": 29368,
+  "top_indices": 287393,
+  "packed_bytes": 262083,
+  "packed_sha256": "e86dc413799a8665e7e3d92e9ea2011586c1ce2855f56ef4d0aaccc70c728761",
+  "fixed01_packed_sha256": "c03684a4ae90b6f76c7d7a56952111160c80d0d48d613e6b017711d115838ec0",
+  "top10_queries_with_reordered_or_replaced_item": 174,
+  "top10_queries_with_set_change": 21,
+  "top1_queries_changed": 8,
+  "top10_positions_changed": 329
+}

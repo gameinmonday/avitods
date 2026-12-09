@@ -1,0 +1,13 @@
+{
+  "freeze": "Fixed before evaluating any V9 neural candidate",
+  "anchor": "0.99 * within-query z(V3) + 0.01 * within-query z(tiny)",
+  "day0": "Anchor only. Frozen; the two constituent held-out-query halves trained their base models on each other's day-0 labels.",
+  "day3": "V3 uses archived out-of-fold stacking weights/shortlist per query.",
+  "training": "For forecast day t=1..4 use only complete eligible queries from days 0..t-1. Reinitialize each time.",
+  "score": "anchor + 0.35*tanh(MLP + linear differences)",
+  "hidden": [16,8], "seed": 90219, "epochs": 5, "queries_per_batch": 160,
+  "learning_rate": 0.003, "adamw_weight_decay": 0.012, "dropout": 0.10,
+  "logit_scale": 0.65, "pair_loss_weight": 0.25, "correction_l2": 0.05, "hard_rivals": 12,
+  "objectives": ["linear gain / IDCG@10 weighted within-query cross-entropy", "pairwise logistic with normalized absolute change in NDCG of swapping positions in the fixed anchor"],
+  "metadata": "No grid search, early stopping, per-day strength tuning or day-4 checkpoint selection"
+}

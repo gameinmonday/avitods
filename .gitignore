@@ -32,3 +32,10 @@ results_v8/
 results_all_days/work/
 results_all_days/input/
 results_all_days/audit/
+results_v9/
+results_v10/
+results_v11/
+
+submission.csv
+submission.csv.gz
+submission-top10.txt

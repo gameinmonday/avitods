@@ -1,0 +1,14 @@
+{
+  "baseline": "99% V3 + 1% tiny",
+  "baseline_packed_sha256": "c03684a4ae90b6f76c7d7a56952111160c80d0d48d613e6b017711d115838ec0",
+  "candidate_packed_sha256": "87699fd82027e1220d592758c1fb87960f9cb53f4cb7f38645476ff8dcc7003e",
+  "frozen_residual_weight": 0.15,
+  "queries": 29368,
+  "rows": 979632,
+  "positions": 287393,
+  "changed_top1": 383,
+  "changed_top10_order": 9313,
+  "changed_top10_set": 2668,
+  "changed_positions": 27329,
+  "elapsed_seconds": 44.254
+}

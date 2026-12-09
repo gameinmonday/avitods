@@ -1,0 +1,75 @@
+{
+  "feature_names": [
+    "old_lightgbm",
+    "old_neural",
+    "deepsets",
+    "pctr_teacher",
+    "sparse",
+    "vechistory",
+    "veclambda",
+    "hard16",
+    "tiny_z",
+    "v3_percentile",
+    "hard16_minus_v2_z",
+    "v2_component_spread"
+  ],
+  "anchor_tiny_share": 0.01,
+  "rounds": 70,
+  "residual_share": 0.35,
+  "params": {
+    "objective": "lambdarank",
+    "metric": "None",
+    "label_gain": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "lambdarank_truncation_level": 12,
+    "lambdarank_norm": true,
+    "num_leaves": 7,
+    "learning_rate": 0.04,
+    "lambda_l2": 35,
+    "min_data_in_leaf": 450,
+    "max_bin": 127,
+    "feature_fraction": 1.0,
+    "bagging_fraction": 1.0,
+    "seed": 3491,
+    "force_col_wise": true,
+    "deterministic": true,
+    "num_threads": 1,
+    "verbosity": -1
+  },
+  "train_days": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      0,
+      1,
+      2
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      4
+    ]
+  },
+  "choice": "One fixed configuration, no early stopping or validation tuning",
+  "formula": "(1 - .01)*z(V3) + .01*z(tiny) + .35*raw 70-tree LambdaRank residual",
+  "day0": "Only the fixed anchor; no meta-model trained on the outer query halves",
+  "day3": "Original seven components and matched fold-specific hard16 and V2/V3 anchor",
+  "day4": "Reuse the exact model trained for day 3; frozen days 0-2 only",
+  "contacts": "Secondary descriptive metric on all eligible queries with at least one target=3"
+}
