@@ -1,0 +1,93 @@
+{
+  "name": "history",
+  "candidate": {
+    "name": "history",
+    "valid": "v3/empirical/pred_valid.npy",
+    "early": "v3/empirical/pred_early.npy",
+    "test": "v3/empirical/pred_test.npy",
+    "fold_valid": "v3/empirical/pred_fold{fold}.npy"
+  },
+  "incumbent": [],
+  "alpha_grid": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "min_delta": 0.0005,
+  "min_fold_wins": 3,
+  "folds": [
+    {
+      "fold": 0,
+      "share": 0.1,
+      "training_ndcg": 0.30848606780055665,
+      "delta": 0.0011638168362796697
+    },
+    {
+      "fold": 1,
+      "share": 0.1,
+      "training_ndcg": 0.3004239166423493,
+      "delta": -0.0005589524196867357
+    },
+    {
+      "fold": 2,
+      "share": 0.2,
+      "training_ndcg": 0.30479810018124803,
+      "delta": 0.0003315791604170457
+    },
+    {
+      "fold": 3,
+      "share": 0.2,
+      "training_ndcg": 0.3101272387381448,
+      "delta": 0.00019742475282341336
+    },
+    {
+      "fold": 4,
+      "share": 0.2,
+      "training_ndcg": 0.30174379637183757,
+      "delta": 0.0002923003165263776
+    }
+  ],
+  "fold_wins": 4,
+  "full_day3_share": 0.2,
+  "full_day3_score": 0.3046853353497367,
+  "new_oof": 0.30335599976813443,
+  "incumbent_oof": 0.3030707524412894,
+  "delta": {
+    "n": 5938,
+    "mean": 0.0002852473268450755,
+    "ci95": [
+      -0.0006895279977271201,
+      0.0012600226514172712
+    ]
+  },
+  "delta_to_full_fit_incumbent": {
+    "n": 5938,
+    "mean": -0.0009152711037841241,
+    "ci95": [
+      -0.0020772060843390135,
+      0.0002466638767707652
+    ]
+  },
+  "delta_to_frozen_v2": {
+    "n": 5938,
+    "mean": -0.0009152711037841241,
+    "ci95": [
+      -0.0020772060843390135,
+      0.0002466638767707652
+    ]
+  },
+  "delta_to_fold_fitted_v2": {
+    "n": 5938,
+    "mean": 0.0002852473268450755,
+    "ci95": [
+      -0.0006895279977271201,
+      0.0012600226514172712
+    ]
+  },
+  "accepted": false
+}

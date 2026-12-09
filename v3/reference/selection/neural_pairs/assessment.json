@@ -1,0 +1,92 @@
+{
+  "name": "neural_pairs",
+  "candidate": {
+    "name": "neural_pairs",
+    "valid": "v3/neural_pairs_valid.npy",
+    "early": "v3/neural_pairs_early.npy",
+    "test": "v3/neural_pairs_test.npy"
+  },
+  "incumbent": [],
+  "alpha_grid": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "min_delta": 0.0005,
+  "min_fold_wins": 3,
+  "folds": [
+    {
+      "fold": 0,
+      "share": 0.2,
+      "training_ndcg": 0.3089097966633476,
+      "delta": 8.764489561194958e-05
+    },
+    {
+      "fold": 1,
+      "share": 0.1,
+      "training_ndcg": 0.30023789293774267,
+      "delta": -0.00018842073994521989
+    },
+    {
+      "fold": 2,
+      "share": 0.1,
+      "training_ndcg": 0.30495612713371417,
+      "delta": -0.0008539137802886758
+    },
+    {
+      "fold": 3,
+      "share": 0.0,
+      "training_ndcg": 0.30997660455969345,
+      "delta": 0.0
+    },
+    {
+      "fold": 4,
+      "share": 0.1,
+      "training_ndcg": 0.3017792452871642,
+      "delta": 0.0004880484013661705
+    }
+  ],
+  "fold_wins": 2,
+  "full_day3_share": 0.2,
+  "full_day3_score": 0.3048274419794193,
+  "new_oof": 0.30297731057169874,
+  "incumbent_oof": 0.3030707524412894,
+  "delta": {
+    "n": 5938,
+    "mean": -9.344186959064113e-05,
+    "ci95": [
+      -0.001146673078806991,
+      0.0009597893396257088
+    ]
+  },
+  "delta_to_full_fit_incumbent": {
+    "n": 5938,
+    "mean": -0.001293960300219841,
+    "ci95": [
+      -0.0025044737930879643,
+      -8.344680735171764e-05
+    ]
+  },
+  "delta_to_frozen_v2": {
+    "n": 5938,
+    "mean": -0.001293960300219841,
+    "ci95": [
+      -0.0025044737930879643,
+      -8.344680735171764e-05
+    ]
+  },
+  "delta_to_fold_fitted_v2": {
+    "n": 5938,
+    "mean": -9.344186959064113e-05,
+    "ci95": [
+      -0.001146673078806991,
+      0.0009597893396257088
+    ]
+  },
+  "accepted": false
+}
