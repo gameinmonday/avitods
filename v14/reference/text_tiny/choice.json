@@ -1,0 +1,10 @@
+{
+  "rule": "Scale only a positive V12 text bonus by 0.6 to 1.0 using the z-score of tiny. Keep all explicit penalties.",
+  "factor": "0.8 + 0.2 * clip(z_tiny, -1, 1)",
+  "comparisons": [
+    "V3",
+    "99/1",
+    "V12"
+  ],
+  "evaluation": "One frozen diagnostic on the same historic days used in predecessor experiments."
+}

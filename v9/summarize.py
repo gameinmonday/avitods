@@ -19,6 +19,8 @@ ROWS = [
     (11, "short_glm/report.json", "Линейная поправка внутри топ-12", "days", "candidate", "eligible"),
     (12, "text_margin/report.json", "Номер модели при близких скорах", "days", "candidate", "n"),
     (12, "scope_norm/audit.json", "Нормировка скоров по топ-16", "days", "ndcg", "n"),
+    (13, "accessory_gate/report.json", "Штраф за аксессуар в начале заголовка", "days", "candidate", "n"),
+    (14, "text_tiny/report.json", "Текстовая поправка с согласием микромодели", "days", "candidate", "n"),
 ]
 
 
