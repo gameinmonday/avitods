@@ -1,0 +1,34 @@
+{
+  "evaluation_day": 4,
+  "checkpoint_training_days": [
+    0,
+    1,
+    2
+  ],
+  "descriptive_check": true,
+  "previously_audited_day": true,
+  "retuned_on_evaluation_day": false,
+  "queries": 19084,
+  "positive_queries": 6397,
+  "ndcg": {
+    "tiny_decision": 0.2838016618267008,
+    "pctr": 0.2635636164993221,
+    "v3": 0.3061695936162237
+  },
+  "tiny_minus_pctr": {
+    "n": 6397,
+    "mean": 0.02023804532737873,
+    "ci95": [
+      0.014393355911462673,
+      0.02608273474329479
+    ]
+  },
+  "tiny_minus_v3": {
+    "n": 6397,
+    "mean": -0.02236793178952292,
+    "ci95": [
+      -0.0272214678284579,
+      -0.01751439575058794
+    ]
+  }
+}

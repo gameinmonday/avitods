@@ -1,0 +1,142 @@
+{
+  "format": "typed-tiny-ranker/1",
+  "classes": [
+    0,
+    1,
+    3
+  ],
+  "features": [
+    "pctr_z",
+    "pctr_log_odds",
+    "pctr_percentile",
+    "pctr_gap_to_best",
+    "pctr_fraction_best",
+    "mean_pctr",
+    "std_pctr",
+    "log_price",
+    "price_percentile",
+    "price_z",
+    "price_log_gap",
+    "price_spread",
+    "price_vs_top_pctr",
+    "log_age",
+    "age_percentile",
+    "age_z",
+    "age_spread",
+    "query_size_log",
+    "location_share",
+    "dominant_location_share",
+    "location_pctr_gap",
+    "location_known",
+    "category_known",
+    "user_known",
+    "user_history_present",
+    "views_log",
+    "item_views_log",
+    "seen_item",
+    "item_view_share",
+    "category_views_log",
+    "category_view_share",
+    "item_recency",
+    "category_recency",
+    "recent_item_vs_category",
+    "seen_item_query_share",
+    "user_median_price_log",
+    "budget_present",
+    "price_vs_budget",
+    "abs_price_vs_budget",
+    "budget_distance_percentile",
+    "query_length",
+    "title_length",
+    "query_coverage",
+    "title_precision",
+    "ordered_coverage",
+    "all_query_terms",
+    "first_match_strength",
+    "trigram",
+    "coverage_percentile",
+    "trigram_percentile",
+    "trigram_gap_to_best",
+    "lexical_minus_pctr_percentile",
+    "price_vs_best_match",
+    "mean_query_coverage",
+    "title_precision_percentile"
+  ],
+  "calibration": {
+    "open_slope": 0.9471175301269428,
+    "open_intercept": -0.23508460482833987,
+    "contact_slope": 1.024803310111493,
+    "contact_intercept": 0.02340995540809067
+  },
+  "settings": {
+    "seed": 20262,
+    "epochs": 3,
+    "batch_rows": 4096,
+    "lr": 0.0012,
+    "threads": 2
+  },
+  "tokenizer": {
+    "word_buckets": 4096,
+    "char_buckets": 2048,
+    "max_query_tokens": 6,
+    "max_title_tokens": 11
+  },
+  "parameters": 77835,
+  "diagnostics": {
+    "seed": 20262,
+    "epochs": 3,
+    "lr": 0.0012,
+    "batch_rows": 4096,
+    "fit_rows": 3112349,
+    "fit_queries": 91223,
+    "cal_rows": 128923,
+    "cal_queries": 3817,
+    "cal_day": 4,
+    "cal_class_counts": [
+      126415,
+      2447,
+      61
+    ],
+    "class_counts": [
+      3052211,
+      58631,
+      1507
+    ],
+    "class_prior": [
+      0.980677616809683,
+      0.018838182992974118,
+      0.0004842001973429072
+    ],
+    "epoch_stats": [
+      {
+        "epoch": 1,
+        "batches": 764,
+        "seconds": 28.958,
+        "nll_scaled": 4.871742235740442,
+        "listwise_loss": 3.9785770780128957,
+        "aux_huber": 0.4121616730047146
+      },
+      {
+        "epoch": 2,
+        "batches": 764,
+        "seconds": 26.39,
+        "nll_scaled": 4.788229386219804,
+        "listwise_loss": 3.956726684620243,
+        "aux_huber": 0.4109167720712916
+      },
+      {
+        "epoch": 3,
+        "batches": 764,
+        "seconds": 24.336,
+        "nll_scaled": 4.713290670155231,
+        "listwise_loss": 3.9298305046495967,
+        "aux_huber": 0.4105950518662393
+      }
+    ],
+    "seconds": 81.565
+  },
+  "rows_scored": 979632,
+  "checkpoint_bytes": 321362,
+  "predict_seconds": 2.410244282000349,
+  "wall_seconds": 84.0104952340007
+}

@@ -36,3 +36,7 @@ results_v5/
 v5/*/model_*.txt
 v5/*/stats_*.json
 v5/intent/names.json
+v6/tiny/
+v6/selection/
+results_v6/
+tiny_output/

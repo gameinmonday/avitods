@@ -1,0 +1,71 @@
+{
+  "measured_at_utc": "2026-12-09T13:49:27.681689+00:00",
+  "cpu": {
+    "model": "AMD EPYC 9V74 80-Core Processor",
+    "architecture": "x86_64",
+    "logical_cpus_available_to_process": 5,
+    "cgroup_cpu_max": "400000 100000",
+    "torch_intraop_threads": 1,
+    "torch_interop_threads": 1,
+    "python": "3.12.14",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "data": {
+    "filename": "test.csv.gz",
+    "bytes": 59062323,
+    "rows": 979632,
+    "searches": 29368
+  },
+  "model": {
+    "filename": "tiny.pt",
+    "checkpoint_bytes": 321362,
+    "checkpoint_sha256": "d512fa26a216515e534ec318c9e4ee83985fb469e035295bb399f47698cc64d0",
+    "parameters": 77835,
+    "state_tensor_bytes": 311340,
+    "checkpoint_load_ms_after_python_imports": 13.785056
+  },
+  "single_search": {
+    "scope": "One complete raw search as an in-memory pandas DataFrame, through feature preparation, probability prediction and scoring. CSV parsing, network, model loading and request parsing are outside this interval.",
+    "sample_method": "Uniform random sample of distinct complete queries without replacement; warmup uses separate queries.",
+    "seed": 4809,
+    "warmup_searches": 64,
+    "measured_searches": 512,
+    "measured_candidates": 16967,
+    "candidate_count_median": 35.0,
+    "candidate_count_p95": 35.0,
+    "end_to_end": {
+      "median_ms": 5.8319075,
+      "p95_ms": 8.27096955,
+      "mean_ms": 7.06256734765625
+    },
+    "feature_preparation": {
+      "median_ms": 4.559804,
+      "p95_ms": 6.4307969,
+      "mean_ms": 5.664953123046875
+    },
+    "prediction_api_and_score_after_preparation": {
+      "median_ms": 1.2606410000000001,
+      "p95_ms": 2.006963,
+      "mean_ms": 1.397614224609375
+    }
+  },
+  "csv_batch": {
+    "scope": "New Python CLI subprocess for each pass; model load, input CSV read/decompression, encoding, neural inference and writing the complete score CSV included. Input file was already read for sampling, so OS file cache may be warm. Validation below is timed separately.",
+    "full_pass_seconds": [
+      26.317843509999875,
+      25.42145128300035,
+      26.894250208999438
+    ],
+    "median_seconds": 26.317843509999875,
+    "rows_per_second_at_median": 37223.110610402924,
+    "searches_per_second_at_median": 1115.8969004751916
+  },
+  "verification": {
+    "rows_with_finite_cli_scores": 979632,
+    "sampled_scores_compared": 16967,
+    "max_absolute_score_error": 1.1920928955078125e-07
+  },
+  "reproduce": "python v6/benchmark.py --model PATH_TO_tiny.pt --data PATH_TO_test.csv.gz --queries 512 --warmup 64 --batch-repeats 3 --seed 4809"
+}

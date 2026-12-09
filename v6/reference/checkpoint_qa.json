@@ -1,0 +1,10 @@
+{
+  "test_rows": 979632,
+  "test_queries": 29368,
+  "max_abs_error_after_checkpoint_reload_and_csv": 0.0,
+  "sample_order_exact": true,
+  "independent_official_packer_match": true,
+  "packed_sha256": "fc2c8605f1df41086c8102f1cb3f114934f3ec97d3f759b8df0f0d72daa44b42",
+  "checkpoint_sha256": "d512fa26a216515e534ec318c9e4ee83985fb469e035295bb399f47698cc64d0",
+  "checkpoint_bytes": 321362
+}

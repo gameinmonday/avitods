@@ -1,0 +1,24 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "top_indices": 287393,
+  "identical_to_v3_packed": true,
+  "test_fingerprint": "e67d5baccf816b64fcfcd41adbb07da8ddbd851b570cc7ddff737dcf96ea066c",
+  "packed_bytes": 262063,
+  "packed_sha256": "50c269c46d8aaff8a4a293c1b4aa7cdae18d98ceb664757ed7953aa418e2f44f",
+  "submission_path": "results_v3/submission-top10.txt",
+  "prediction_file_sha256": {
+    "valid": {
+      "final": "7ae336100d1843a30dbcc812ac464ef6458ad03f05f7098374b4b28b89fa589f",
+      "v3": "7ae336100d1843a30dbcc812ac464ef6458ad03f05f7098374b4b28b89fa589f"
+    },
+    "early": {
+      "final": "e9b56f7d1e69ccb55e0a10eb710b349c1f0a356970cbd7b6dcfad7a0bbd4b086",
+      "v3": "e9b56f7d1e69ccb55e0a10eb710b349c1f0a356970cbd7b6dcfad7a0bbd4b086"
+    },
+    "test": {
+      "final": "3c21abb4ad973c2e0236d8d0a2682f2e6f0699593b599037d728eb07fed970e2",
+      "v3": "3c21abb4ad973c2e0236d8d0a2682f2e6f0699593b599037d728eb07fed970e2"
+    }
+  }
+}
