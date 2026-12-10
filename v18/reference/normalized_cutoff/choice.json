@@ -1,0 +1,12 @@
+{
+  "v15_cap": 0.25,
+  "maximum_gap": 0.17,
+  "votes_required": 6,
+  "required_utility_ratio": 1.08,
+  "source_ranks": [
+    11,
+    12
+  ],
+  "rule": "When V15 does not already exchange rank 10, additionally require at least six model votes and higher expected IDCG-normalized tiny utility. Choose the highest utility ratio.",
+  "scope": "One predeclared historical diagnostic. No fit or threshold selection."
+}

@@ -1,0 +1,50 @@
+{
+  "0": {
+    "rows": 696351,
+    "queries": 20258,
+    "changes_top1": 0,
+    "changes_top10_order": 0,
+    "changed_candidate_scores": 0,
+    "unchanged_outside_top12": true
+  },
+  "1": {
+    "rows": 650481,
+    "queries": 19048,
+    "changes_top1": 5,
+    "changes_top10_order": 207,
+    "changed_candidate_scores": 10064,
+    "unchanged_outside_top12": true
+  },
+  "2": {
+    "rows": 618995,
+    "queries": 18349,
+    "changes_top1": 10,
+    "changes_top10_order": 108,
+    "changed_candidate_scores": 8268,
+    "unchanged_outside_top12": true
+  },
+  "3": {
+    "rows": 628634,
+    "queries": 18301,
+    "changes_top1": 5,
+    "changes_top10_order": 162,
+    "changed_candidate_scores": 10368,
+    "unchanged_outside_top12": true
+  },
+  "4": {
+    "rows": 646811,
+    "queries": 19084,
+    "changes_top1": 5,
+    "changes_top10_order": 220,
+    "changed_candidate_scores": 12531,
+    "unchanged_outside_top12": true
+  },
+  "test": {
+    "rows": 979632,
+    "queries": 29368,
+    "changes_top1": 3,
+    "changes_top10_order": 139,
+    "changed_candidate_scores": 15514,
+    "unchanged_outside_top12": true
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "boundary_cap": 0.25,
+  "maximum_top_pair_gap": 0.12,
+  "minimum_votes": 5,
+  "minimum_contact_ratio": 1.5,
+  "minimum_action_ratio": 0.9,
+  "policy": "Swap positions 1 and 2 only if they have unique V12 scores and all criteria pass. Positions 10\u201312 follow frozen V15.",
+  "protocol": "One fixed follow-up to V15. All historical days shown. Prior trials used these dates."
+}

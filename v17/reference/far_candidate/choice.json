@@ -1,0 +1,17 @@
+{
+  "v15_cap": 0.25,
+  "only_if_v15_already_swapped": false,
+  "source_ranks": [
+    13,
+    14,
+    15,
+    16
+  ],
+  "target_rank": 10,
+  "pctr_std_mean_max": 0.26,
+  "maximum_v12_gap": 0.35,
+  "votes_required": 6,
+  "minimum_contact_ratio": 1.15,
+  "also_require_higher_tiny_action_probability": true,
+  "selection": "One preset diagnostic on historical days. Rank 10 only. Highest votes, then the earliest source rank."
+}

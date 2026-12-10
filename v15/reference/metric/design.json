@@ -1,0 +1,32 @@
+{
+  "caps": [
+    0.05,
+    0.12,
+    0.25
+  ],
+  "anchor": "V12 text margin",
+  "positions": [
+    10,
+    11,
+    12
+  ],
+  "votes_required": 5,
+  "component_count": 8,
+  "independent_tiny_requirements": [
+    "P1+P3 higher",
+    "P3 higher"
+  ],
+  "priority": [
+    "highest votes",
+    "earliest original position"
+  ],
+  "early_days": [
+    0,
+    1,
+    2
+  ],
+  "confirmation_day": 3,
+  "acceptance": "positive pooled D0\u20132 and at least 2/3 winning days vs V12; positive D3 vs V12 and 99/1 and at least 3/5 winning D3 folds vs V12",
+  "tie_rule": "smaller numerical gap cap preferred",
+  "scope": "retrospective repeated holdouts"
+}

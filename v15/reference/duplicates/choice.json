@@ -1,0 +1,8 @@
+{
+  "rule": "Lower a listing if a higher-ranked listing in the same search has the same normalized full title and location, and its price is within 5%.",
+  "max_log_price_ratio": 0.04879016416943204,
+  "penalty": 0.075,
+  "maximum_anchor_rank": 15,
+  "minimum_title_tokens": 2,
+  "protocol": "One fixed formula on the same five historical days. No training or label use in prediction."
+}

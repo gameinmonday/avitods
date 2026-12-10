@@ -1,0 +1,7 @@
+{
+  "anchor": "Released V12 text-margin score, with paired 99/1 as additional reference.",
+  "signal": "Latest strictly earlier day showing this exact item_id. All prices for that item on that date must agree, be finite and positive; current price must be finite and positive.",
+  "observation_cutoffs": "Days 0,1,2 read earlier days only. Both days 3 and 4 freeze the price archive at the end of day 2. Competition test (days 8-12) uses training days 0-4 only; test observations never enter the archive. No action label inputs.",
+  "formula": "If 0.50 <= current/previous <= 0.98 add 0.40 * min(log(previous/current),0.30) * 2^(-(day_gap-1)/7). Otherwise add zero. Price rises receive no penalty.",
+  "export": "Positive mean vs V12 on day 3, day 4 and all eligible queries, at least three wins over days 1-4, forward (1-4) paired 95% normal CI lower bound >0 and day 4 above 99/1."
+}

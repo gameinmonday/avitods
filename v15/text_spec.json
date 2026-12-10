@@ -1,0 +1,10 @@
+{
+  "name": "Qualified device configuration",
+  "baseline": "frozen V12 text_margin",
+  "rule": "Require an unambiguous exact product family and base model code in both query and title. For each query-stated field (series-specific model suffix, flash capacity for mobile devices, explicit VRAM for GPUs), reward a matching explicit value and penalize a different explicit value. Unstated or ambiguous fields have zero contribution. Average over all query-stated fields. No adjustment for the model code by itself.",
+  "families": ["iphone", "galaxy", "redmi", "xiaomi", "pixel", "geforce_rtx", "geforce_gtx", "radeon_rx", "ryzen"],
+  "match": 0.06,
+  "conflict": -0.08,
+  "variants": 1,
+  "evaluation": "Compare to frozen V12 and 99/1 on days 0-2, days 3-4 and each day. No selection or parameter changes based on any day. Test is eligible only for a positive pooled delta vs V12 on both periods, plus positive day-3 and day-4 deltas and a positive lower bound of the five-day paired 95% interval relative to V12."
+}

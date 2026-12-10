@@ -21,6 +21,16 @@ ROWS = [
     (12, "scope_norm/audit.json", "Нормировка скоров по топ-16", "days", "ndcg", "n"),
     (13, "accessory_gate/report.json", "Штраф за аксессуар в начале заголовка", "days", "candidate", "n"),
     (14, "text_tiny/report.json", "Текстовая поправка с согласием микромодели", "days", "candidate", "n"),
+    (15, "duplicates/report.json", "Штраф за почти одинаковые объявления", "days", "candidate", "n"),
+    (15, "history/report.json", "Подтверждённое снижение цены", "days", "candidate", "eligible"),
+    (15, "text/report.json", "Уточнение версии устройства и памяти", "by_day", "candidate", "eligible"),
+    (15, "boost/report.json", "Парная поправка для устройств", "days", "candidate", "n"),
+    (15, "neural_swap/report.json", "Нейронная перестановка на позициях 8–12", "days", "candidate", "eligible"),
+    (15, "metric/report.json", "Один обмен на границе топ-10", "days", "ndcg", "n"),
+    (16, "contact_top1/report.json", "Поправка по контактам на первом месте", "days", "candidate", "n"),
+    (16, "rare_term/report.json", "Редкое слово внутри выдачи", "days", "candidate", "n"),
+    (17, "far_candidate/report.json", "Дополнительные претенденты с позиций 13–16", "days", "candidate", "n"),
+    (18, "normalized_cutoff/report.json", "Ожидаемый вклад при расхождении вероятностей", "days", "candidate", "n"),
 ]
 
 
