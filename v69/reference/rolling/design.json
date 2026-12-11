@@ -1,0 +1,362 @@
+{
+  "seeds": [
+    69301,
+    69307,
+    69313,
+    69317,
+    69323,
+    69331,
+    69337,
+    69341
+  ],
+  "retention": 0.31,
+  "calendar": {
+    "0": {
+      "v45": [
+        [],
+        []
+      ],
+      "published_v59": [
+        [],
+        []
+      ],
+      "thin_published": [
+        [],
+        []
+      ],
+      "thin_all_previous": [
+        [],
+        []
+      ],
+      "all_previous_full": [
+        [],
+        []
+      ],
+      "yesterday_sparse": [
+        [],
+        []
+      ],
+      "old_dense": [
+        [],
+        []
+      ],
+      "old_dense_plus_sparse_yesterday": [
+        [],
+        []
+      ],
+      "far_dense": [
+        [],
+        []
+      ],
+      "far_dense_plus_sparse_yesterday": [
+        [],
+        []
+      ],
+      "published_plus_sparse_yesterday": [
+        [],
+        []
+      ]
+    },
+    "1": {
+      "v45": [
+        [],
+        []
+      ],
+      "published_v59": [
+        [
+          0
+        ],
+        []
+      ],
+      "thin_published": [
+        [],
+        [
+          0
+        ]
+      ],
+      "thin_all_previous": [
+        [],
+        [
+          0
+        ]
+      ],
+      "all_previous_full": [
+        [
+          0
+        ],
+        []
+      ],
+      "yesterday_sparse": [
+        [],
+        [
+          0
+        ]
+      ],
+      "old_dense": [
+        [],
+        []
+      ],
+      "old_dense_plus_sparse_yesterday": [
+        [],
+        [
+          0
+        ]
+      ],
+      "far_dense": [
+        [],
+        []
+      ],
+      "far_dense_plus_sparse_yesterday": [
+        [],
+        [
+          0
+        ]
+      ],
+      "published_plus_sparse_yesterday": [
+        [
+          0
+        ],
+        []
+      ]
+    },
+    "2": {
+      "v45": [
+        [],
+        []
+      ],
+      "published_v59": [
+        [
+          0,
+          1
+        ],
+        []
+      ],
+      "thin_published": [
+        [],
+        [
+          0,
+          1
+        ]
+      ],
+      "thin_all_previous": [
+        [],
+        [
+          0,
+          1
+        ]
+      ],
+      "all_previous_full": [
+        [
+          0,
+          1
+        ],
+        []
+      ],
+      "yesterday_sparse": [
+        [],
+        [
+          1
+        ]
+      ],
+      "old_dense": [
+        [
+          0
+        ],
+        []
+      ],
+      "old_dense_plus_sparse_yesterday": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "far_dense": [
+        [],
+        []
+      ],
+      "far_dense_plus_sparse_yesterday": [
+        [],
+        [
+          1
+        ]
+      ],
+      "published_plus_sparse_yesterday": [
+        [
+          0,
+          1
+        ],
+        []
+      ]
+    },
+    "3": {
+      "v45": [
+        [],
+        []
+      ],
+      "published_v59": [
+        [
+          0,
+          1,
+          2
+        ],
+        []
+      ],
+      "thin_published": [
+        [],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "thin_all_previous": [
+        [],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "all_previous_full": [
+        [
+          0,
+          1,
+          2
+        ],
+        []
+      ],
+      "yesterday_sparse": [
+        [],
+        [
+          2
+        ]
+      ],
+      "old_dense": [
+        [
+          0,
+          1
+        ],
+        []
+      ],
+      "old_dense_plus_sparse_yesterday": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "far_dense": [
+        [],
+        []
+      ],
+      "far_dense_plus_sparse_yesterday": [
+        [],
+        [
+          2
+        ]
+      ],
+      "published_plus_sparse_yesterday": [
+        [
+          0,
+          1,
+          2
+        ],
+        []
+      ]
+    },
+    "4": {
+      "v45": [
+        [],
+        []
+      ],
+      "published_v59": [
+        [
+          0,
+          1,
+          2
+        ],
+        []
+      ],
+      "thin_published": [
+        [],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "thin_all_previous": [
+        [],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "all_previous_full": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        []
+      ],
+      "yesterday_sparse": [
+        [],
+        [
+          3
+        ]
+      ],
+      "old_dense": [
+        [
+          0,
+          1,
+          2
+        ],
+        []
+      ],
+      "old_dense_plus_sparse_yesterday": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "far_dense": [
+        [
+          0
+        ],
+        []
+      ],
+      "far_dense_plus_sparse_yesterday": [
+        [
+          0
+        ],
+        [
+          3
+        ]
+      ],
+      "published_plus_sparse_yesterday": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ]
+      ]
+    }
+  },
+  "interpretation": "Only archive support in the V59 affordable bonus changes. The entire V45 base (including its own archived components), current seen flag, prices and test-like odds are frozen. Never reads future days. Evaluation dates cannot reproduce the real temporal gap or competition labels. Real observed earlier test days are already sparse and are not thinned again in the coverage-only calculation.",
+  "inference": "Keep or drop an entire search. Pair every scenario on the same mask. Average NDCG over masks per eligible query first; one query contributes one observation. Report query-paired and day/component-clustered 95% CIs, plus frozen V11 weights. Same-day source and target are disjoint. No parameter choices from this study."
+}

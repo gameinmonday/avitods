@@ -1,0 +1,32 @@
+{
+  "half0": {
+    "seed": 67031,
+    "train": 349943,
+    "held_out": 346408,
+    "params": 77835
+  },
+  "half1": {
+    "seed": 67031,
+    "train": 346408,
+    "held_out": 349943,
+    "params": 77835
+  },
+  "day1": {
+    "seed": 67031,
+    "train": 696351,
+    "held_out": 650481,
+    "params": 77835
+  },
+  "day2": {
+    "seed": 67031,
+    "train": 1346832,
+    "held_out": 618995,
+    "params": 77835
+  },
+  "late": {
+    "seed": 67031,
+    "train": 1965827,
+    "held_out": 1275445,
+    "params": 77835
+  }
+}

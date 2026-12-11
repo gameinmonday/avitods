@@ -1,0 +1,17 @@
+{
+  "primary": "without_pctr_teacher",
+  "components": [
+    "old_lightgbm",
+    "old_neural",
+    "deepsets",
+    "pctr_teacher",
+    "sparse",
+    "vechistory",
+    "veclambda",
+    "hard16"
+  ],
+  "motivation": "V66 yielded different absolute strengths of components. Test dependence on their direct contribution in V59, especially the weak standalone teacher. Keep the originally trained 8 ballots at the V15 cutoff for comparability.",
+  "rule": "For each of seven networks/tree/linear models remove its contribution then proportionally rescale the remaining six. Use original V3 late-stage share. Eighth ablation sets that share to zero. Recompute 99/1, V12 and V15 from changed mixture. Freeze V59 residual and downstream models. No refitting.",
+  "gate": "Diagnostic influence and dependence only; do not promote a post hoc deletion based on one period.",
+  "sha256": "fc995854e31360489fb3e6f8c2a83297aca2c5fe7e8c61229616902b28c10b8a"
+}

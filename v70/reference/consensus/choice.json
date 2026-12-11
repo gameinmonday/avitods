@@ -1,0 +1,7 @@
+{
+  "primary": "log_pool",
+  "motivation": "V67 agreement and averaging outperformed V59, while unanimity did not. Test whether the geometric mean of engagement and contact rates reduces influence from a single overconfident network. No retraining or change in mixture.",
+  "controls": "Median of each of the two probabilities. Lower confidence-bound estimate using arithmetic mean minus one standard deviation of forecasts per item, separately for each head. All other exchange rules fixed.",
+  "gate": "Positive early, D3 and D4, >=3 parts of D3, raw and V11-weighted final/overall versus V67 mean_cutoff.",
+  "sha256": "6137c4b3ef4ee5b1f5faaca3aca5c3c0c4467d713478adfd02ec209fd871cb4c"
+}

@@ -1,0 +1,15 @@
+{
+  "queries": 19084,
+  "correlations": [
+    0.8016315931095158,
+    0.7719135462699772
+  ],
+  "adjusted_queries": {
+    "majority": 1006,
+    "mean": 18870,
+    "unanimous": 1183,
+    "mean_cutoff": 1162,
+    "second_seed": 18876,
+    "third_seed": 18874
+  }
+}

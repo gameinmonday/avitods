@@ -1,0 +1,25 @@
+{
+  "primary": "majority",
+  "checks": [
+    "mean",
+    "unanimous",
+    "mean_cutoff",
+    "second_seed",
+    "third_seed"
+  ],
+  "procedure": "Keep V59 higher-level residuals fixed, recompute V12 and V15 after intervention, as in V51. V15 requires at least 5 model votes, score gap <=.25, no ties and an improvement on both action and contact for a tiny-network vote. Main replaces that last vote by a 2/3 majority. Mean uses averaged class probabilities both in 1% mix and cutoff. Unanimous requires agreement of all three networks at cutoff only. Additional controls at fixed blend and single new seeds.",
+  "date_splits": "D0 uses the two complementary official early folds, D1 uses D0, D2 uses D0-1, D3/4 use D0-2. Each new seed also changes the internal calibration fold. Confirm old scores bit for bit before tabulation.",
+  "training_seeds": [
+    20262,
+    67031,
+    67049
+  ],
+  "gate": "Positive early and overall, D3 >=3 folds and D4 positive, total and late shifted positive vs V59.",
+  "sha256": "2d22c80e47e1e258eed25430973c59ded3204ea101635353cf9072dfa11f2fc5",
+  "selected": "mean_cutoff",
+  "train_sha256": "5af71be7c7c8192bcc76b2d076eb4494e5ef5d84771211b9f41d24438292e1ea",
+  "weights": {
+    "67031": "752a169ae635517a29c943406f3b80cec290dfa43996b408b9ece6122b84ae38",
+    "67049": "0ec2c53648caa20a01aa02ec92aae4becacb49fdcb814cc94bb5143b6310ba3f"
+  }
+}

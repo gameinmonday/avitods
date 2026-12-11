@@ -1,6 +1,6 @@
 # Ранжирование объявлений для поиска
 
-Для сборки [V59 с учётом цены](v59/README.md) установите зависимости из раздела о V3 ниже и выполните `python -m v45.reproduce --version 59 --data-dir data --work-dir ../v59-clean`. [Сравнение по пяти дням](v66/reference/comparison.csv) · [Проверка на неполной истории](v59/reference/stress/README.md) · [Предыдущая V45](v45/README.md)
+Для сборки [V67 с тремя микромоделями](v67/README.md) установите зависимости из раздела о V3 ниже и выполните `python -m v45.reproduce --version 67 --data-dir data --work-dir ../v67-clean`. [Сравнение по пяти дням](v70/reference/comparison.csv) · [Проверка на неполной истории](v67/reference/stress/README.md) · [V59](v59/README.md) · [V45](v45/README.md)
 
 ## Базовый ансамбль V3
 
