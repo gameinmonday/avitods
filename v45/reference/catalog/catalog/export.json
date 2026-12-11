@@ -1,0 +1,35 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "top_indices": 287393,
+  "queries_with_changed_top1_vs_v15": 773,
+  "queries_with_changed_top10_order_vs_v15": 11901,
+  "test_fingerprint": "e67d5baccf816b64fcfcd41adbb07da8ddbd851b570cc7ddff737dcf96ea066c",
+  "csv_sha256": "c3566ba1aef22e452743d817801e900ca59173be897c28b33d6993b0f1a382b6",
+  "csv_gz_sha256": "1e9f2682eacf613c299eeeb792257b3e97f5d8dfe032076adaa86076878109dd",
+  "packed_bytes": 262251,
+  "packed_sha256": "50fdd17512ee8bd0282fd4df990fb9e91264741a5da12114f3eb164ff3cf080a",
+  "v15_packed_sha256": "2a303b51da154dcca94b37bc4a93e14094e16881c75c2db1431546224cf276ac",
+  "identical_to_v15_packed": false,
+  "choice_sha256": "13fa99e89cc29161bb11df94ca3022efcc2728d11af29a62bf7e60f4699f5f19",
+  "accepted": [
+    "catalog"
+  ],
+  "vs_v15": {
+    "changed_top1": 773,
+    "changed_top9_positions": 35758,
+    "changed_top10_order": 11901,
+    "changed_top10_set": 4735,
+    "changed_positions": 42027
+  },
+  "vs_blend99": {
+    "changed_top1": 884,
+    "changed_top9_positions": 41385,
+    "changed_top10_order": 15528,
+    "changed_top10_set": 8186,
+    "changed_positions": 51098
+  },
+  "source": "frozen V40 test scores plus label-free historical inventory features from earlier train dates",
+  "n_changed_scores": 979632,
+  "n_queries_changed": 29368
+}

@@ -1,0 +1,30 @@
+{
+  "qualified": false,
+  "coverage": {
+    "0": {
+      "eligible": 6577,
+      "active_serial": 0,
+      "metric_changed": 0
+    },
+    "1": {
+      "eligible": 6422,
+      "active_serial": 442,
+      "metric_changed": 9
+    },
+    "2": {
+      "eligible": 5958,
+      "active_serial": 557,
+      "metric_changed": 9
+    },
+    "3": {
+      "eligible": 5938,
+      "active_serial": 568,
+      "metric_changed": 8
+    },
+    "4": {
+      "eligible": 6397,
+      "active_serial": 668,
+      "metric_changed": 4
+    }
+  }
+}

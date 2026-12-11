@@ -1,0 +1,37 @@
+{
+  "input_files": [
+    "cache/g_test.npy",
+    "cache/item_test.npy",
+    "cache/pred_boost_test.npy",
+    "cache/pred_nn_test.npy",
+    "results_v9/text/phrase_test.npy",
+    "v2/models/vechistory_test.npy",
+    "v2/models/veclambda_test.npy",
+    "v2/neural/pred_test.npy",
+    "v2/pctr_neural/teacher_test.npy",
+    "v2/sparse_test.npy",
+    "v3/final_test.npy",
+    "v3/shortlist/family_test.npy",
+    "v6/tiny/pred_test.npy",
+    "v6/tiny/probs_test.npy",
+    "cache/day_train.npy",
+    "cache/g_train.npy",
+    "cache/X_train.npy",
+    "cache/day_test.npy",
+    "cache/X_test.npy",
+    "v3/baseline_test.npy",
+    "data/test.csv.gz",
+    "cache/names.json",
+    "cache/relative_test.npy",
+    "cache/text_test.npy",
+    "cache/context_test.npy",
+    "v2/cache/history_context_test.npy"
+  ],
+  "train_csv_columns": [
+    "item_id",
+    "title"
+  ],
+  "replay_without_labels_or_empirical_hash_cache": {
+    "catalog": "50fdd17512ee8bd0282fd4df990fb9e91264741a5da12114f3eb164ff3cf080a"
+  }
+}

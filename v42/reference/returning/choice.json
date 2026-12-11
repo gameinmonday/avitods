@@ -1,0 +1,8 @@
+{
+  "primary": "returning",
+  "motivation": "D0-2 calibrated mass on viewed items: 0.94 of 0.6-softmax expected gain when seen once vs 1.16 after two and 1.37 after four to five views. The slate may include multiple viewed items. A single view in a comparison set carries less information than a return to one specific listing.",
+  "rule": "Model additional visits beyond the first. Dampen bonus if there is just one viewed listing; discount singly seen alternatives only when a repeatedly viewed item is present.",
+  "controls": "Increase for all revisited listings and relative change only among viewed candidates.",
+  "gate": "Require D3 and D4 gains, at least three positive D3 folds, pooled and weighted late and early improvements.",
+  "sha256": "ca2ab0719eb10a17d0d0ab5ffc4aecfbc1d14e48999c4497aaadd8ea26e9cdde"
+}

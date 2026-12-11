@@ -1,0 +1,35 @@
+{
+  "primary": "catalog",
+  "motivation": "A common natural product name can be shared by a wide range of individual offers. Reused long titles pointing to a repeated identical price, and extreme cheap bait relative to other copies, may be stronger indications of a catalogue.",
+  "history_days": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      0,
+      1,
+      2
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "units": "Distinct other item IDs in the same category from earlier dates. First day unchanged. Store no identifiers in the report.",
+  "variants": "Unchanged advertised price versus mean historical log price and number of exact price matches. Use shorter penalty at very low sample size and reduce for known exact-item interest. Separate control for cheaper compatible alternatives.",
+  "acceptance": "Early, D3 (>=3/5), D4, and weighted pooled/late positive.",
+  "sha256": "354b38443efdff5b64a9efb2e773a4e75a2ddf5eabd887b273e1f8ba15cd739d"
+}

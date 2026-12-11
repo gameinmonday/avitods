@@ -1,0 +1,8 @@
+{
+  "primary": "expiry",
+  "design": "V40 late historical sensitivity crossed zero when recent views were hidden. Keep V40 only for searches containing at least one listing with a known recent view. Decay linearly 24–72h by age of most recent viewed candidate.",
+  "controls": "Hard switch at 48h, and remove source evidence only above 48h while preserving other terms.",
+  "interpretation": "Exploratory, inspired by the V40 two-date stress test. Check D0-2 first. No day-specific tuning.",
+  "gate": "Both D3 and D4, weighted late, overall and early improvements and 3/5 folds.",
+  "sha256": "a6102645baec182c0fea890b593758075e0f1c9e6657cdc6e2dc8ad1c63ef486"
+}

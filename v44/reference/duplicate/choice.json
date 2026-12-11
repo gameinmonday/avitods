@@ -1,0 +1,39 @@
+{
+  "primary": "duplicate",
+  "basis": "V41 broad template effect was larger than batch-local effect, but unstable on D3. Separate exact descriptive repetitions from partly matched templates where numbers or words vary, and reduce effect for natural names.",
+  "history_days": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      0,
+      1,
+      2
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "rule": "Damped normalized support by other item IDs. Require three other titles for full weight. Less credit for the first four tokens, more for last four. Combine unique template families with exact copies. Historical snapshots are unique per category and listing.",
+  "diagnostics": [
+    "Only exact titles",
+    "Only changing titles",
+    "Require at least two different types of signature support"
+  ],
+  "gate": "D0 unchanged. D1–2 positive, both later dates positive, at least three positive D3 folds and positive weighted late and pooled.",
+  "sha256": "61c7113c13e6ffc6351f0783e24e2d71bece8d337fb4ed5677329ee080a69e87"
+}

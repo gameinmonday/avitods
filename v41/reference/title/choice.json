@@ -1,0 +1,36 @@
+{
+  "primary": "serial",
+  "base": "V40",
+  "history_days": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      0,
+      1,
+      2
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "representation": "Lowercase normalized ordered words. Require >=5 tokens and 2 lexical anchors. Compare exact title, numeric/SKU-masked full signature, and first/last four tokens of titles with >=6. For any inexact signature, subtract all copies of the same full title. Exclude previous observations of the same item from every count. One current snapshot per unique category/item, latest available day.",
+  "main": "A template is unusual if multiple other listings use it in the same location and its local share exceeds that location's category-specific baseline. Stronger evidence when the inferred posting time aligns within the same or neighboring 2-day buckets (from day-age). Primary local-only penalty of .045, maximum -.22 when a batch is corroborated. Reduce penalty by 65% on items previously viewed by this user.",
+  "controls": "location_only ignores posting cohorts; global ignores geography and cohort; exact_only requires only identical long titles.",
+  "gate": "Empty archive day0; positive D1+D2 pooled, D3 and D4 positive, at least 3/5 positive D3 parts, positive shifted late and pooled vs V40. All reports also relative to V39.",
+  "sha256": "fb3878673f9bfe0b2f15877cd3ca2130920d542396e99db8d7b1078c49cd29aa"
+}

@@ -1,0 +1,17 @@
+{
+  "scores": 82179,
+  "queries": 16710,
+  "by_day": {
+    "8": 3365,
+    "9": 3519,
+    "10": 3318,
+    "11": 3485,
+    "12": 3023
+  },
+  "history": "only earlier training title, item_id, day, category and price features, no actions required",
+  "changed_top1": 64,
+  "changed_top9_positions": 5519,
+  "changed_top10_order": 2675,
+  "changed_top10_set": 688,
+  "changed_positions": 6605
+}
