@@ -1,0 +1,33 @@
+{
+  "base": "V22 supply",
+  "window": 16,
+  "temperature_prior": 0.75,
+  "shrink": 0.3,
+  "lambda": 120,
+  "likelihood": "Bradley-Terry with weight abs(target delta)/IDCG times local score kernel. Only V22 positions 1-16. Counterfactual pair sampling is exhaustive.",
+  "schedule": {
+    "0": [],
+    "1": [],
+    "2": [
+      0
+    ],
+    "3": [
+      0,
+      1
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "decision": "One predeclared model, no checkpoint or residual strength tuning. Retain only if beats V22 on D2, D3 (at least three folds), D4, shifted late and unweighted.",
+  "sha256": "f4b89174c1cf02cca7fd794a7503e0abb55683d4fd3d4486efda005f8ed5a312"
+}

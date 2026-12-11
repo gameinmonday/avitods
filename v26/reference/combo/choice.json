@@ -1,0 +1,8 @@
+{
+  "anchor": "V22",
+  "primary": "full",
+  "control": "half",
+  "formula": "V25 + V24 correction with fixed multiplier 1 or 0.5. No joint retraining, all V24 and V25 weights frozen. Days 0 and 1 keep V22.",
+  "gate": "Report D2-4, D3 folds vs V22, weighted all and late. Treat as experimental unless D4 and shifted D3-4 both improve over V25.",
+  "sha256": "0a92c013f41e67a68555b1a4f32df37c7968a74441d8224165bf651a2ccb0ac3"
+}

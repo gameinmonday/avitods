@@ -1,0 +1,35 @@
+{
+  "all": {
+    "queries": 31292,
+    "clusters": 17865,
+    "paired_delta": 4.266478575796006e-05,
+    "cluster_ci95": [
+      -4.239640988868911e-05,
+      0.00012772598140460922
+    ]
+  },
+  "learned_days": {
+    "queries": 18293,
+    "clusters": 10520,
+    "paired_delta": 7.298236899021955e-05,
+    "cluster_ci95": [
+      -7.247959655398967e-05,
+      0.0002184443345344288
+    ]
+  },
+  "late": {
+    "queries": 12335,
+    "clusters": 7045,
+    "paired_delta": 0.00011619191209252337,
+    "cluster_ci95": [
+      -5.4746752805292584e-05,
+      0.0002871305769903393
+    ]
+  },
+  "test": {
+    "changed_scores": 33717,
+    "changed_top1": 9,
+    "changed_top10_order": 530,
+    "changed_top10_set": 102
+  }
+}

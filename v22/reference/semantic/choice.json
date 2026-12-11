@@ -1,0 +1,10 @@
+{
+  "baseline": "V21 selective. Additional input uses only the present listing title, the current query, and the query linked by v20.recent.previous. No behavior labels or prior query ranking scores enter the new feature.",
+  "predecessor": "Require V20-valid strictly lower age for same day/item in (0,3600)s, matching known views; exclude tied previous age buckets; require same category. User identity is unobserved.",
+  "reformulation": "Lowercase and ё→е. Russian dictionary lemmas, normalized model numbers and unchanged English words. Remove function words. At least one shared alphabetic term and one new term. Require shared term to appear in present title.",
+  "adjustment": "Multiply current V21 repeat penalty by 0.45 if all added words appear in the title, 1.22 if none appear, otherwise 1.0.",
+  "gate": "Freeze one formula prior to any evaluation; positive pooled D0–2, positive D3 and at least three winning D3 folds, positive D4 and positive V11-weighted D3–4.",
+  "sha256": "e29229d3fc4846716c1d035ec20b8d41308923d068724d456b7f4a2589f13d1b",
+  "pymorphy3": "2.0.6",
+  "russian_dictionary": "417150"
+}

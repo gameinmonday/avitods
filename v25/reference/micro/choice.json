@@ -1,0 +1,7 @@
+{
+  "primary": "micro",
+  "base": "V22 supply",
+  "model": "Precomputed V22 repeat-strength MLP, trained using only days before yesterday. Frozen OOF arrays. D0 and D1 equal V22.",
+  "check": "Compare to V22 on learned days 2-4, D3 folds, D4, V11 weighted all and late. No coefficient selection.",
+  "sha256": "d82ed8892fdc9cfc64c53c7cf1d96b9b2b972d1549c0436f7f007f303dc00fa2"
+}

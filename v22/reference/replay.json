@@ -1,0 +1,26 @@
+{
+  "test_only_files": [
+    "cache/g_test.npy",
+    "cache/item_test.npy",
+    "cache/pred_boost_test.npy",
+    "cache/pred_nn_test.npy",
+    "results_v9/text/phrase_test.npy",
+    "v2/models/vechistory_test.npy",
+    "v2/models/veclambda_test.npy",
+    "v2/neural/pred_test.npy",
+    "v2/pctr_neural/teacher_test.npy",
+    "v2/sparse_test.npy",
+    "v3/final_test.npy",
+    "v3/shortlist/family_test.npy",
+    "v6/tiny/pred_test.npy",
+    "v6/tiny/probs_test.npy",
+    "cache/day_test.npy",
+    "cache/X_test.npy",
+    "v3/baseline_test.npy",
+    "data/test.csv.gz",
+    "cache/names.json"
+  ],
+  "replay_from_test_without_empirical_hash_cache": {
+    "supply": "bb504ad9a7a27fceb0053b6bc0cf4898618b3552fa2d168cd015ab09d95e236c"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "primary": "supply",
+  "variables": [
+    "bulk",
+    "revisit",
+    "supply",
+    "corroborated"
+  ],
+  "prior": "Use the two individual positive early V19 corrections. Flat ablations were reviewed on D3-4 earlier. This combination is exploratory.",
+  "alternative": "Stronger batch penalty only for corroborated batches with multiple nearby listings or identical prices. Keep revisit correction.",
+  "sha256": "31a98c784f107a69e67be4267686404fddefc8f44257bb2ccc656693173e0ba0"
+}
