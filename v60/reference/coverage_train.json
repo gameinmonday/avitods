@@ -1,0 +1,26 @@
+{
+  "1": {
+    "prior": 35256,
+    "exact": 9803,
+    "supported_other": 27845,
+    "other_has_word": 18644
+  },
+  "2": {
+    "prior": 49754,
+    "exact": 11436,
+    "supported_other": 41565,
+    "other_has_word": 27539
+  },
+  "3": {
+    "prior": 66342,
+    "exact": 14849,
+    "supported_other": 56447,
+    "other_has_word": 39587
+  },
+  "4": {
+    "prior": 70639,
+    "exact": 16182,
+    "supported_other": 60951,
+    "other_has_word": 43361
+  }
+}

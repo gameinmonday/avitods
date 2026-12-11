@@ -1,0 +1,7 @@
+{
+  "primary": "scarce",
+  "motivation": "When most candidates have already appeared, archive support should be less discriminating. Rare reappearances may supply more evidence. Calculate a per-item leave-one-out coverage estimate, then modulate V59. Check size/age dependence and a complementary crowded-market hypothesis.",
+  "calculation": "One prior appearance and nine missing pseudo-observations. Scale V59 by square-root of .10/coverage clipped to .55..1.50. Within-age variant split at 30 days. Negative control reverses scaling.",
+  "gate": "Positive D1–2, D3 with 3+ folds, D4, pooled and weighted aggregate and late.",
+  "sha256": "c9db704aa215b521ba39bbc09c7f2d24fda3f0bfb824de2d8b7cb27569934196"
+}

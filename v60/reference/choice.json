@@ -1,0 +1,44 @@
+{
+  "primary": "specialist",
+  "variants": [
+    "other_wording",
+    "exact_share"
+  ],
+  "archive": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      0,
+      1,
+      2
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "data": "Earlier published impression dates and item identity only. Count each distinct item/formulation once per source date. No labels, clicks, prices, pCTR or model predictions enter the archive. D0 has no archive.",
+  "exact": "Frequency of exact casefolded, whitespace-normalized query among all archived formulations of an item, counting one vote per formulation/date. Subtract smoothed reliability-weighted current-slate mean, shrink toward zero with n/(n+2).",
+  "other": "Exclude the exact current formulation in numerator and denominator. Fraction of lemmatized current query terms covered on average by OTHER prior query forms for this item. Inverse document frequency from past observed wordings, clipped 1 to 5. Compare within the current slate as in exact.",
+  "weights": {
+    "other_wording": 0.17,
+    "exact_share": 0.13,
+    "specialist": "sum of the two independently centered adjustments"
+  },
+  "gate": "One primary recipe and two ablations specified before evaluation; positive early and >=3 winning D3 folds, positive D3,D4 and primary V11 pooled and late delta versus V45.",
+  "sha256": "de03d5e1c5b3cb82aaa260bb12ffb67731a44cc7728e3fcf1b20f5c1bf5a80cc"
+}

@@ -1,0 +1,34 @@
+{
+  "primary": "market",
+  "schedule": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      0,
+      1,
+      2
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "source": "All earlier training slates for the identical raw query and category. Each slate contributes one median log price among its top pCTR third. Center by median of medians. Shrink sparse and heterogeneous evidence. No targets in quote computation.",
+  "rule": "Reward quotes modestly below the prior reference and suppress extremely cheap or expensive outliers. Controls isolate outlier penalty or a narrower focus on the market center. Retain V59 everywhere.",
+  "gate": "Positive D1–2, D3 (3+ folds), D4, shifted/raw late and pooled vs V59.",
+  "sha256": "bef23a60ff26c45b1324e112f2cde0bd35aabb476d62eeb820dd0bb21f9a466c"
+}

@@ -1,0 +1,8 @@
+{
+  "primary": "earlier",
+  "scope": "Same-day same listing; earlier item_age_days in a different search location. Use only data available up to this impression. Treat equal ages as simultaneous and require a gap of 30 seconds. Never read another list score or current-day outcome.",
+  "rationale": "The most recent training day may be more informative than older history. V59 discovery signal missing for some previously shown items, especially after the train/test gap. An earlier observation with different location is more distinct from the same-context V21 repeats.",
+  "controls": "A second context criterion uses a different user_views_7d count including within location. Another control requires an hour gap. Apply the V59 shape to items without prior date evidence.",
+  "acceptance": "Positive early and both late days vs V59, D3 >=3/5, positive weighted late and pooled.",
+  "sha256": "69993eddb324e35ad1fdb9482e9589e9c98d83acf985773092cc6646f42ea69a"
+}

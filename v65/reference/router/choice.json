@@ -1,0 +1,68 @@
+{
+  "primary": "router",
+  "features": [
+    "n",
+    "pctr_level",
+    "pctr_spread",
+    "pctr_cv",
+    "log_price_sd",
+    "age_sd",
+    "query_words",
+    "query_coverage",
+    "title_closeness",
+    "views",
+    "item_views",
+    "category_views",
+    "earlier_share",
+    "archive_share",
+    "disagreement"
+  ],
+  "experts": [
+    "old_lightgbm",
+    "old_neural",
+    "deepsets",
+    "pctr_teacher",
+    "sparse",
+    "vechistory",
+    "veclambda",
+    "hard16",
+    "tiny"
+  ],
+  "architecture": "One gate per search. 15 -> 8 tanh -> 9 logit shifts. Softmax around frozen per-query prior weights. 209 parameters. Candidate expert signals stripped of projection onto V59 before learning any weight shifts.",
+  "objective": "Cross-entropy on within-slate normalized gain target/IDCG with 0.65 fixed inverse temperature on unaltered V59 and residuals. L2 penalty on shifts. No labels from day d-1 or later.",
+  "training": {
+    "schedule": {
+      "0": [],
+      "1": [],
+      "2": [
+        0
+      ],
+      "3": [
+        0,
+        1
+      ],
+      "4": [
+        0,
+        1,
+        2
+      ],
+      "test": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "passes": 30,
+    "lr": 0.034,
+    "seed": 65029,
+    "weight_decay": 0.08,
+    "logit_cost": 0.0018,
+    "clip": 0.14,
+    "scale": 0.3
+  },
+  "controls": "Context-free shifts trained on same data, and only the conditional difference between the two routers. All settings fixed before evaluation.",
+  "gate": "D2, D3 (>=3 folds), D4, overall and V11 late and overall all positive versus V59.",
+  "sha256": "cc71989d20ffade30c15f3a56f58fa80e4a1dd9b8e8e60f143720ecedc103f1e"
+}
