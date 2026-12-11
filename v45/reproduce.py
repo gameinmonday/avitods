@@ -2,6 +2,7 @@
 
 Examples (from the released repository):
   python -m v45.reproduce --version 59 --data-dir data --work-dir ../v59-clean
+  python -m v45.reproduce --version 59 --audit-tiny --data-dir data --work-dir ../v59-audit
   python -m v45.reproduce --plan
   python -m v45.reproduce --data-dir data --work-dir ../v45-clean
   python -m v45.reproduce --reuse-components ../v45-clean --data-dir data --work-dir ../v45-replay
@@ -23,11 +24,14 @@ import tempfile
 
 ROOT=Path(__file__).resolve().parents[1]
 NAMES=("train.csv.gz","test.csv.gz","sample_submission.csv","pack_submission.py")
-PRODUCTION=(
-    ("v3/submit.py",),
-    ("v6/tiny.py","run","--stage","test","--train","data/train.csv.gz","--test","data/test.csv.gz","--out","v6/tiny","--threads","2"),
-    ("v9/text_features.py","test"),
-)
+def production(audit):
+    commands=[("v3/submit.py",)]
+    tiny=("-m","v6.predict_release")
+    if audit:
+        commands.append(("v6/tiny.py","run","--stage","test","--train","data/train.csv.gz",
+                         "--test","data/test.csv.gz","--out","v6/retrained","--threads","2"))
+        tiny+=("--compare","v6/retrained")
+    return commands+[tiny,("v9/text_features.py","test")]
 VERSIONS={"numpy":"2.3.5","pandas":"2.2.3","scipy":"1.17.0","scikit-learn":"1.8.0","lightgbm":"4.6.0","torch":"2.15.0+cpu"}
 FRESH_VERSIONS={"navec":"0.10.0","pymorphy3":"2.0.6","pymorphy3-dicts-ru":"2.4.417150.4580142"}
 REFERENCE="v45/reference/catalog/catalog/export.json"
@@ -90,9 +94,10 @@ def render(cmd):
 def main():
     ap=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--version",choices=["45","59"],default="45",help="Submission recipe to build (default 45).")
+    ap.add_argument("--audit-tiny",action="store_true",help="Also train V6 from scratch and compare forecasts. Export still uses the original V6 checkpoint.")
     ap.add_argument("--source",type=Path,default=ROOT,help="Release Git checkout or extracted release source including v45/reference.")
     ap.add_argument("--data-dir",type=Path,help="Directory with the three original competition inputs. Default: SOURCE/data.")
-    ap.add_argument("--work-dir",type=Path,help="New or empty persistent directory; default: a new v45-build-* under the current directory.")
+    ap.add_argument("--work-dir",type=Path,help="New or empty persistent directory; default: a new version-specific build under the current directory.")
     ap.add_argument("--reuse-components",nargs="?",const="",metavar="DIR",help="Explicitly use previously built V3/V6/phrase arrays and text/tabular feature blocks from DIR (default SOURCE). No model training.")
     ap.add_argument("--navec",type=Path,help="Optional local original Navec tar, SHA-256 checked; otherwise the original trainer downloads its pinned public model.")
     ap.add_argument("--plan",action="store_true",help="Display commands, available data, release assets and dependency versions without creating files.")
@@ -108,18 +113,20 @@ def main():
     outputs={"v45":"catalog/catalog","v59":"rediscovery/affordable"}
     reference=release+"/reference/"+outputs[release]+"/export.json"
     extra=["v58/reference/reach/choice.json","v59/reference/rediscovery/choice.json",reference] if release=="v59" else []
+    if not reuse:extra.append("v6/reference/tiny.pt")
+    if args.audit_tiny and reuse:ap.error("--audit-tiny requires the full build mode")
     missing.extend(str(src/name) for name in FROZEN+extra if not (src/name).is_file())
     if cache is not None:missing.extend(str(cache/name) for name in components if not (cache/name).is_file())
     if args.navec and (reuse or not args.navec.is_file()):
         ap.error("--navec requires a local file and the full (training) mode")
     pkgs=versions(reuse)
-    commands=([*PRODUCTION] if not reuse else [])+[("-m",release+".export")]
-    plan={"mode":"reuse explicit components" if reuse else "train V3 and tiny, build V9 phrase features",
+    commands=(production(args.audit_tiny) if not reuse else [])+[("-m",release+".export")]
+    plan={"mode":"reuse explicit components" if reuse else "train V3, use published V6 weights, build V9 phrase features",
           "commands":list(map(render,commands)),"reference_python":"3.12","current_python":sys.version.split()[0],
           "packages":pkgs,"g++":shutil.which("g++"),"missing_files":missing,
-          "frozen_upper_layers":["V22 production.pt","V24 fitted coefficients","V27 five routing classifiers"],
+          "frozen_upper_layers":["V6 tiny.pt","V22 production.pt","V24 fitted coefficients","V27 five routing classifiers"],
           "components_source":str(cache) if reuse else None,
-          "destination":str(args.work_dir.resolve()) if args.work_dir else "a new persistent v45-build-* directory",
+          "destination":str(args.work_dir.resolve()) if args.work_dir else "a new persistent version-specific build directory",
           "external_asset":None if reuse else str(args.navec or "Navec archive via original SHA-256-verified downloader"),
           "component_paths":[str(p) for p in components]}
     print(json.dumps(plan,indent=2,ensure_ascii=False),flush=True)
@@ -135,7 +142,7 @@ def main():
         dst=args.work_dir.resolve()
         if dst.exists() and (not dst.is_dir() or any(dst.iterdir())):ap.error("--work-dir must be new or empty")
         dst.mkdir(parents=True,exist_ok=True)
-    else:dst=Path(tempfile.mkdtemp(prefix="v45-build-",dir=Path.cwd()))
+    else:dst=Path(tempfile.mkdtemp(prefix=release+"-build-",dir=Path.cwd()))
     print("Build directory:",dst,flush=True)
     stage_sources(src,dst)
     for name,p in raw.items():link(p,dst/"data"/name)

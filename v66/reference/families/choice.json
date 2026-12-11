@@ -1,0 +1,23 @@
+{
+  "primary": "balanced",
+  "weights": "Use V2 out-of-sample weights restricted to three tree models, or to three neural predictors, renormalized to sum to one in each group. The balanced variant averages in-query z scores of those two pools. Sparse linear, V6 and hard16 are shown individually. V2 is its original frozen ensemble. V59 includes all subsequent stages.",
+  "components": [
+    "pctr",
+    "old_lightgbm",
+    "old_neural",
+    "deepsets",
+    "pctr_teacher",
+    "sparse",
+    "vechistory",
+    "veclambda",
+    "hard16",
+    "tiny_v6",
+    "boosting",
+    "neural",
+    "balanced",
+    "v2_mix",
+    "published59"
+  ],
+  "reports": "Do not interpret individual V3 components as their exact marginal contribution. No new fitted parameters. Compare each historical split using identical candidate ordering and linear normalized gain. Hard16 is a reranking stage that itself uses predictions upstream.",
+  "sha256": "e2593a1298e086ba39d350d92a5fcc81e55d0fbb55d8aa9cb069ef33c31d9a31"
+}
