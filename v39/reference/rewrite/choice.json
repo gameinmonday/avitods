@@ -1,0 +1,11 @@
+{
+  "primary": "rewrite",
+  "controls": [
+    "retain",
+    "unchanged"
+  ],
+  "development": "Days 0-2: in penalized repeats with an earlier stricter query, normalized gains on listings retaining the missing word were 28.8 vs 16.9 from softmax(0.6 V30); other listings had 26.0 vs 33.6. Unchanged queries showed less gain than forecast. V31 diagnostic weakly positive. No use of prior actions in the signal.",
+  "rule": "Use V31 admissible earlier context, shared query word, missing modifier retained in one or more title(s). Give higher weight to a true broadening. Also recover partial relevance of repeated items if supported by their own matching past context. Increase V21 fatigue modestly in unchanged requests.",
+  "decision": "Require pooled raw and adjusted improvements, late raw and weighted positive, both late dates positive, D3 >=3/5 positive folds.",
+  "sha256": "5f9fb3fa22346aa2e30ae3394f157011b30b206a4378782b331dd309f91a76f8"
+}
