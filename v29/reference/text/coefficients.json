@@ -1,0 +1,112 @@
+{
+  "0": {
+    "beta": {
+      "catalog": -0.06,
+      "sales_terms": -0.035,
+      "quote": -0.09,
+      "personal": 0.045,
+      "condition": 0.025,
+      "defect": -0.07,
+      "symbolic_price": -0.14,
+      "discounted_catalog": -0.065
+    },
+    "rows_with_flags": {
+      "catalog": 6508,
+      "sales_terms": 2677,
+      "quote": 25,
+      "personal": 4790,
+      "condition": 11841,
+      "defect": 1258,
+      "symbolic_price": 10616,
+      "discounted_catalog": 1284
+    }
+  },
+  "1": {
+    "beta": {
+      "catalog": -0.06,
+      "sales_terms": -0.035,
+      "quote": -0.09,
+      "personal": 0.045,
+      "condition": 0.025,
+      "defect": -0.07,
+      "symbolic_price": -0.14,
+      "discounted_catalog": -0.065
+    },
+    "rows_with_flags": {
+      "catalog": 6951,
+      "sales_terms": 2511,
+      "quote": 22,
+      "personal": 4297,
+      "condition": 11537,
+      "defect": 1312,
+      "symbolic_price": 9263,
+      "discounted_catalog": 1199
+    }
+  },
+  "2": {
+    "beta": {
+      "catalog": -0.00023303054251692934,
+      "sales_terms": 0.026843118690476238,
+      "quote": -0.08370674576674392,
+      "personal": 0.03737221682351454,
+      "condition": 0.04038813788993737,
+      "defect": -0.07632225898385948,
+      "symbolic_price": -0.07535936628502922,
+      "discounted_catalog": -0.06238255683416942
+    },
+    "rows_with_flags": {
+      "catalog": 7076,
+      "sales_terms": 2543,
+      "quote": 17,
+      "personal": 4205,
+      "condition": 11145,
+      "defect": 1016,
+      "symbolic_price": 8712,
+      "discounted_catalog": 1375
+    }
+  },
+  "3": {
+    "beta": {
+      "catalog": -0.031464509590319656,
+      "sales_terms": -0.028211514029992966,
+      "quote": -0.08553055267961476,
+      "personal": 0.0017734664695681496,
+      "condition": 0.012408065290473997,
+      "defect": -0.07954106333150615,
+      "symbolic_price": -0.04583030437958123,
+      "discounted_catalog": -0.08222956445458399
+    },
+    "rows_with_flags": {
+      "catalog": 6260,
+      "sales_terms": 2490,
+      "quote": 26,
+      "personal": 4303,
+      "condition": 12439,
+      "defect": 1260,
+      "symbolic_price": 8759,
+      "discounted_catalog": 1060
+    }
+  },
+  "4": {
+    "beta": {
+      "catalog": 0.013103777664508154,
+      "sales_terms": -0.05405047943528181,
+      "quote": -0.0859577734245352,
+      "personal": -0.016302936956292667,
+      "condition": 0.015455841632357196,
+      "defect": -0.12150352015505604,
+      "symbolic_price": -0.018622713848422262,
+      "discounted_catalog": -0.05458256426104886
+    },
+    "rows_with_flags": {
+      "catalog": 5927,
+      "sales_terms": 2822,
+      "quote": 20,
+      "personal": 4522,
+      "condition": 11641,
+      "defect": 1320,
+      "symbolic_price": 9821,
+      "discounted_catalog": 1011
+    }
+  }
+}

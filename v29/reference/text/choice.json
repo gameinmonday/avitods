@@ -1,0 +1,58 @@
+{
+  "base": "V27",
+  "design": "Sparse terms-of-sale residual. Title cues requested by same query pass without correction. Fit only previous mature devices-independent outcomes, no category/seller or listing ID target encoding.",
+  "fields": [
+    "catalog",
+    "sales_terms",
+    "quote",
+    "personal",
+    "condition",
+    "defect",
+    "symbolic_price",
+    "discounted_catalog"
+  ],
+  "feature_pattern": {
+    "catalog": "в ассортименте|широкий ассортимент|в наличии|под заказ|на заказ|разн(?:ые|ых) (?:цвет[а-я]*|модел[а-я]*|размер[а-я]*)|все (?:размеры|цвета|модели)|на выбор|оптом|опт и розница|от производителя|со склада|любые размеры|большой выбор",
+    "sales_terms": "в рассрочку|без переплат|с гарантией|гарантия\\s+\\d+|акция|скидк[аи]|распродажа|промокод[а-я]*|доставка по (?:рф|россии)|с доставкой|под ключ|с установкой|трейд[ -]?ин|trade[ -]?in",
+    "quote": "договорная цена|цена договорная|цен[ау] (?:уточняйте|уточним|по запросу|в лс)|уточняйте цен[уы]|от \\d[\\d ,.]{0,8}\\s?(?:руб[а-я]*|₽)|цен[аы] от|за (?:погонный метр|пог\\.? метр|квадратный метр)|\\d+\\s?(?:руб[а-я]*|₽)\\s?[/з]\\s?(?:м2|м²|метр)",
+    "personal": "продам|продаю|продадим|отдам|торг уместен|небольшой торг|из личной коллекции|из личного гардероба|в одних руках|со своей машины|одевал[аи]?|носил[аи]?|не подош[её]л[аи]?|один раз|пару раз|без носки|не ношен[а-я]*|нов[а-я]* с бирк[а-я]*",
+    "condition": "б[ /.-]+у|бу|в (?:отличном|идеальном|хорошем|рабочем|новом) состоянии|состояние (?:отличное|идеальное|хорошее|нового)|как нов[а-я]*|без (?:следов (?:носки|эксплуатации)|дефектов|пробега|ремонта)",
+    "defect": "на (?:запчасти|разбор|восстановление)|под восстановление|не включается|не работает|нерабочи[а-я]*|с дефектом|разбит[а-я]*|требует ремонта|после (?:дтп|аварии)|нет комплекта"
+  },
+  "prior_score_correction": [
+    -0.06,
+    -0.035,
+    -0.09,
+    0.045,
+    0.025,
+    -0.07,
+    -0.14,
+    -0.065
+  ],
+  "maturity": {
+    "0": [],
+    "1": [],
+    "2": [
+      0
+    ],
+    "3": [
+      0,
+      1
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "calibration": "V23 exhaustive unequal-target pairs inside baseline top16; weights gain / IDCG * exp(-gap/.65). Fixed logit prior on gap=.75. L2=70 per score coefficient, pool all mature pairs with unequal fields. Half posterior update; clip total score offset to ±.25.",
+  "validation": "Single candidate. Require positive early and late, both day3 and day4, >=3/5 day3 folds, positive shifted late and pooled before production.",
+  "code_sha256": "ac425cd4bc752005404ce6c9d89fc4e04a1d24aa312b36a8cb0fc054cb7a0928"
+}

@@ -1,0 +1,10 @@
+{
+  "primary": "fresh",
+  "control": "first_day",
+  "idea": "A listing younger than the time since the last known view in its logical category was not available at that last view. A test-time history can be censored, hence an age cap and attenuation for long history gaps. No timezone correction inferred.",
+  "scale": 0.165,
+  "age_hours": "max through hour 12, no contribution at 48h. Use only when current user history is known and previous views of the exact item are absent.",
+  "control_rule": "Same absolute time decay for every new listing regardless of history, no previous views of the exact item.",
+  "check": "Compare both against V27. Require primary to beat control and V27 on both late dates and shifted pool.",
+  "sha256": "63f3d1063903930070532764f436aa1af3175b1215f59ab56f07078c0956059f"
+}

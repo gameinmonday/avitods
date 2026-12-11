@@ -1,0 +1,9 @@
+{
+  "scores": 13240,
+  "queries": 7290,
+  "changed_top1": 130,
+  "changed_top9_positions": 3932,
+  "changed_top10_order": 1788,
+  "changed_top10_set": 314,
+  "changed_positions": 4484
+}

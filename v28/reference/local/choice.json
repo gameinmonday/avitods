@@ -1,0 +1,31 @@
+{
+  "primary": "specialist",
+  "compare": "agreed",
+  "training": {
+    "0": [],
+    "1": [],
+    "2": [
+      0
+    ],
+    "3": [
+      0,
+      1
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "region": "Use only V11 domain odds >=1 for updating V25 branch. V24 branch stays fixed. Train local pair logit on true higher-odds region only.",
+  "denoising": "Same V23 regularization for small sample. Keep 20% of the change in normalized scores clipped to 0.12. Control suppresses dimensions if their sign disagrees on full and specialist fits.",
+  "rule": "Positive both D3 and D4 vs V27, D3 at least three of five parts, V11 primary positive late and pooled.",
+  "sha256": "f98b059e87da4844f0a973c2ac09ab854f41a3be470743e68bfe2f6f883a1c19"
+}

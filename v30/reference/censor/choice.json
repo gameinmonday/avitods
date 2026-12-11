@@ -1,0 +1,63 @@
+{
+  "scope": "Stress test only. Mask the new freshness adjustment alone. Frozen V27 and other features are not altered. Actual history in test from before day 8, so latest recorded category visit on day 12 is at least 96h old. Train history covers each preceding week.",
+  "hidden": "Sites with last visit more recent than cutoff lose observed last. Either disable their boost or substitute the mean recorded gap of comparable test impressions (matched only by test day and binned view count). These are sensitivity scenarios and do not recreate unobserved sessions.",
+  "mixture": "Fixed query fraction by unlabeled test day, repeated measures aggregated within query first.",
+  "control": "One extra attenuation for a missing interval, exp(-cutoff_hours/24), or switch off after first pseudo day.",
+  "weights": [
+    0.20311223099972758,
+    0.21298692454372106,
+    0.19160310542086625,
+    0.20794742576954509,
+    0.18435031326614001
+  ],
+  "gaps": {
+    "0": [
+      83.47914123535156,
+      69.23033142089844,
+      63.181175231933594,
+      46.038421630859375,
+      34.46559524536133,
+      23.08411979675293
+    ],
+    "1": [
+      105.06754302978516,
+      97.24915313720703,
+      84.75428009033203,
+      67.5341567993164,
+      60.31181716918945,
+      46.921875
+    ],
+    "2": [
+      109.66847229003906,
+      111.92366027832031,
+      102.55555725097656,
+      90.50337982177734,
+      80.70187377929688,
+      70.85108184814453
+    ],
+    "3": [
+      137.35023498535156,
+      123.06011962890625,
+      110.73989868164062,
+      106.02922821044922,
+      97.65484619140625,
+      94.68717193603516
+    ],
+    "4": [
+      144.75511169433594,
+      135.3938751220703,
+      131.80502319335938,
+      124.60659790039062,
+      122.07766723632812,
+      115.37678527832031
+    ]
+  },
+  "bins": [
+    1.5,
+    3.5,
+    7.5,
+    15.5,
+    40.5
+  ],
+  "sha256": "00e5f51a7885bf5918f937d99c482d973a4e1fb1cf0a30e0a25fa20c4b7c42dd"
+}

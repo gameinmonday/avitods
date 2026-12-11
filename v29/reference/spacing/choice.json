@@ -1,0 +1,8 @@
+{
+  "primary": "surprise",
+  "control": "catalog",
+  "hypothesis": "A two minute gap between older listings is substantially rarer than the same gap between new items. A batch may have high lexical precision but poor click utility.",
+  "model": "Normal reference in log(1+age) space. Each item gets a two-sided nearest-neighbor probability adjusted by query size. Smooth penalty below 1% probability, maximum -0.14, softened for prior views. Bound at 3h, ignore tiny lists. Catalog multiplies the penalty by proximity of prices and similarity of titles.",
+  "scope": "One fixed physical spacing model, compare against V27 on all days and V11 weights. Require both late days positive, >=3 positive folds on D3, positive late reweighting.",
+  "sha256": "2641dac17081850df1696f89f596200795467c39ecd98c6d2760f3d35270b18a"
+}
