@@ -39,3 +39,7 @@ V13 проверил штраф за явные аксессуары в заго
 ## Новые модели поверх V21
 
 [Рецепты V22–V26](v22/README.md) · [Сравнение по пяти дням](v22/reference/comparison.csv) · [Три файла для отправки](https://poisk-stepik-d7r3h2.drycharm67.chatgpt.site/#v25)
+
+## Выбор модели по признакам выдачи
+
+[V27 и воспроизведение](v27/README.md) · [Полное сравнение](v27/reference/comparison.csv) · [Скачать TXT V27](https://poisk-stepik-d7r3h2.drycharm67.chatgpt.site/#v27)

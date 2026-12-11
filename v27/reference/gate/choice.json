@@ -1,0 +1,8 @@
+{
+  "primary": "domain",
+  "decision": "D2 alone: split at equal prior domain odds. Use V24 if pooled V11 OOF test/train odds are below one, V25 otherwise.",
+  "control": "Repeat the same switch with V26 full (V25 + V24 correction) in the training-like region.",
+  "history": "Chronological predictions from V24-V26, D0 and D1 retain V22. No score blending within lists.",
+  "acceptance": "Check D3 and D4, paired V25 deltas, V11 primary shift, fraction of test with odds below 1. Exploratory due to prior evaluation and shared dates.",
+  "sha256": "9c7f1e622537e5e5b57d94e5373a7c210e84c75a9386f7e06a01817ed43639bb"
+}

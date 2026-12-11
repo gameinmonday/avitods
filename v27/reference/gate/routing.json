@@ -1,0 +1,20 @@
+{
+  "selected24": 4412,
+  "selected25": 24956,
+  "queries": 29368,
+  "verified_positions": 287393,
+  "vs_v25": {
+    "changed_top1": 129,
+    "changed_top9_positions": 7440,
+    "changed_top10_order": 2885,
+    "changed_top10_set": 821,
+    "changed_positions": 8759
+  },
+  "vs_v24": {
+    "changed_top1": 861,
+    "changed_top9_positions": 45876,
+    "changed_top10_order": 17489,
+    "changed_top10_set": 5026,
+    "changed_positions": 53944
+  }
+}
