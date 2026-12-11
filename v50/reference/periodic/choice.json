@@ -1,0 +1,7 @@
+{
+  "primary": "periodic",
+  "clock": "Take the pairwise age difference using the same current slate. A shared offset cancels. For ages one or more days apart, consider near-integer numbers of days or hours. Adjust coincidence tolerance by the numeric resolution of both ages. Require either multiple corroborations or strong price similarity.",
+  "diagnostics": "Only near-day matches, and no requirement on price.",
+  "gate": "All, weighted late, D0-2 positive, both D3 and D4 positive and D3 3+ parts vs V45.",
+  "sha256": "047062277035121587b074b25a14504d0a51e4930b2bd5afc1d06ed6fc01ccbb"
+}

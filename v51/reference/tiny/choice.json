@@ -1,0 +1,13 @@
+{
+  "primary": "double",
+  "sensitivity": {
+    "none": 0.0,
+    "half": 0.005,
+    "more": 0.015,
+    "double": 0.02,
+    "five": 0.05
+  },
+  "definition": "Change the original 1% mixture and rerun V12, V15 with the original 8 ballots and tiny predictions. Freeze higher-level adjustments including the V25 repeat network computed at the original blend. A zero score weight still uses tiny decisions at the cutoff. Scale standardized V3 even at zero for comparability.",
+  "gate": "Check the two-percent recipe on D3 >=3 of 5 folds, D4, pooled early, unweighted overall and shifted late against fixed V45. Other weights descriptive only.",
+  "sha256": "e25d8661a57abfbb367f52c827c1fd3ddb3eb89d192f157bc5b800d31629dbd7"
+}

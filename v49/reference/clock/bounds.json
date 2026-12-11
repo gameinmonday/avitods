@@ -1,0 +1,106 @@
+{
+  "seen": 19035,
+  "under_3h": 0,
+  "days": [
+    {
+      "split": "train",
+      "day": 0,
+      "rows": 696351,
+      "seen": 2905,
+      "min_age_seconds": 10920.999383926392,
+      "min_difference_seconds": 11132.0068359375,
+      "under_3h": 0,
+      "age_under_3h": 0
+    },
+    {
+      "split": "train",
+      "day": 1,
+      "rows": 650481,
+      "seen": 4023,
+      "min_age_seconds": 10950.999784469604,
+      "min_difference_seconds": 10955.964660644531,
+      "under_3h": 0,
+      "age_under_3h": 0
+    },
+    {
+      "split": "train",
+      "day": 2,
+      "rows": 618995,
+      "seen": 3001,
+      "min_age_seconds": 10946.000576019287,
+      "min_difference_seconds": 11029.998779296875,
+      "under_3h": 0,
+      "age_under_3h": 0
+    },
+    {
+      "split": "train",
+      "day": 3,
+      "rows": 628634,
+      "seen": 2678,
+      "min_age_seconds": 10934.000158309937,
+      "min_difference_seconds": 11210.99853515625,
+      "under_3h": 0,
+      "age_under_3h": 0
+    },
+    {
+      "split": "train",
+      "day": 4,
+      "rows": 646811,
+      "seen": 3029,
+      "min_age_seconds": 10932.999801635742,
+      "min_difference_seconds": 11156.986999511719,
+      "under_3h": 0,
+      "age_under_3h": 0
+    },
+    {
+      "split": "test",
+      "day": 8,
+      "rows": 198917,
+      "seen": 1578,
+      "min_age_seconds": 10967.999410629272,
+      "min_difference_seconds": 11160.997009277344,
+      "under_3h": 0,
+      "age_under_3h": 0
+    },
+    {
+      "split": "test",
+      "day": 9,
+      "rows": 206947,
+      "seen": 565,
+      "min_age_seconds": 10959.000062942505,
+      "min_difference_seconds": 11604.000091552734,
+      "under_3h": 0,
+      "age_under_3h": 0
+    },
+    {
+      "split": "test",
+      "day": 10,
+      "rows": 189393,
+      "seen": 578,
+      "min_age_seconds": 10942.000436782837,
+      "min_difference_seconds": 11411.979675292969,
+      "under_3h": 0,
+      "age_under_3h": 0
+    },
+    {
+      "split": "test",
+      "day": 11,
+      "rows": 202955,
+      "seen": 392,
+      "min_age_seconds": 10982.000541687012,
+      "min_difference_seconds": 12084.988403320312,
+      "under_3h": 0,
+      "age_under_3h": 0
+    },
+    {
+      "split": "test",
+      "day": 12,
+      "rows": 181420,
+      "seen": 286,
+      "min_age_seconds": 10990.99988937378,
+      "min_difference_seconds": 11116.983032226562,
+      "under_3h": 0,
+      "age_under_3h": 0
+    }
+  ]
+}

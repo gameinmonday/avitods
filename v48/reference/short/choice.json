@@ -1,0 +1,35 @@
+{
+  "primary": "short",
+  "prior": "V45 only uses long descriptive titles. In shorter titles repeated prices could be common because prices are round or the same product naturally costs the same amount. Downweight high-frequency prices and short generic phrases. Require other exact title and price matches.",
+  "history_days": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      0,
+      1,
+      2
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "support": "Normalized exact title key from shared unsupervised token cache. Exclude listings already covered by V45, and require at least two tokens. Lower weight for two-word titles and for viewed items. Estimate background frequency per category/price, leave out same item ID.",
+  "control": "Single copy of non-round price only; confirm with at least two distinct historical copies.",
+  "gate": "D1-2 pooled positive, both D3 and D4 individually positive, D3 >=3/5 and V11 late positive versus V45.",
+  "sha256": "943d5ef3a54e28eb30228018fe1d424a7574aef5c80a2a74e6b64ede6e3415ba"
+}

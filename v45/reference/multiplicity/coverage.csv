@@ -1,0 +1,111 @@
+published_index,Раунд,Кандидат,source,column,max_abs_error_day_and_all,late_abs_error
+0,V3,Чистая V3,results_all_days/per_query.csv.gz,v3,4.9003689994719934e-11,3.2852498499380545e-11
+1,99/1,99% V3 + 1% микромодели,results_all_days/per_query.csv.gz,blend_1pct,2.890943040512184e-11,3.419303729046419e-11
+2,V9,Совпадение модели товара,results_v12/text_margin/per_query.csv.gz,v9,4.858285995723577e-11,2.2731649895746386e-11
+3,V9,Смешивание обратных рангов,reconstructed from archived V9/V10 release scores and fixed recipes,v9_rrf,4.988837121189249e-11,5.390804469485033e-11
+4,V9,История pCTR объявления,results_v9/history/per_query.csv.gz,candidate,4.0487946328937596e-11,9.191425398569208e-12
+5,V9,Поправка LambdaRank,results_v9/boost/queries_day{0..4}.csv.gz,candidate,4.53484472195953e-11,1.2100209723087119e-11
+6,V9,Нейросетевая поправка,reconstructed from archived V9/V10 release scores and fixed recipes,v9_neural,3.834732531515783e-11,3.661315695069334e-11
+7,V9,Поправка pCTR при близких скорах,results_v9/pctr_gate/per_query.csv.gz,candidate,4.676431464289976e-11,2.9459212846916216e-11
+8,V10,Вероятность открытия в смеси 99/1,reconstructed from archived V9/V10 release scores and fixed recipes,v10_tiny,4.231526240516814e-11,1.7868928559039432e-11
+9,V10,Веса по согласию моделей,results_v10/reliability/per_query.csv.gz,candidate,4.6140813392270275e-11,2.270134080717412e-11
+10,V10,Ожидаемый вклад в NDCG из микромодели,results_v10/expected_ndcg/per_query.csv.gz,expected_ndcg,4.9985626748849654e-11,3.22768478611124e-11
+11,V11,Линейная поправка внутри топ-12,results_v11/short_glm/queries_day{0..4}.csv.gz,candidate,4.3318570952521895e-11,4.149247612161844e-11
+12,V12,Номер модели при близких скорах,results_v12/text_margin/per_query.csv.gz,candidate,4.335726222493008e-11,1.1426248835988417e-11
+13,V12,Нормировка скоров по топ-16,results_v12/scope_norm/per_query.csv.gz,scope_norm,4.4876435900675915e-11,6.893152715292672e-12
+14,V13,Штраф за аксессуар в начале заголовка,results_v13/accessory_gate/per_query.csv.gz,candidate,4.5123071945596394e-11,3.9780956306856297e-11
+15,V14,Текстовая поправка с согласием микромодели,results_v14/text_tiny/per_query.csv.gz,candidate,4.5875081511326243e-11,5.161837624001464e-11
+16,V15,Штраф за почти одинаковые объявления,results_v15/duplicates/per_query.csv.gz,candidate,4.3959835771545386e-11,2.706834756338594e-12
+17,V15,Подтверждённое снижение цены,results_v15/history/per_query.csv.gz,candidate,4.815825516146788e-11,2.699895862434687e-11
+18,V15,Уточнение версии устройства и памяти,results_v15/text/per_query.csv.gz,candidate,2.7979840666603195e-11,1.633304602677299e-12
+19,V15,Парная поправка для устройств,results_v15/boost/per_query.csv.gz,candidate,4.7979009654142146e-11,7.432682247454636e-11
+20,V15,Нейронная перестановка на позициях 8–12,results_v15/neural_swap/per_query.csv.gz,candidate,4.4299230950173296e-11,4.7808645931013416e-11
+21,V15,Один обмен на границе топ-10,results_v15/metric/per_query.csv.gz,candidate,4.286992982827087e-11,8.315348409837497e-12
+22,V16,Поправка по контактам на первом месте,results_v16/contact_top1/per_query.csv.gz,candidate,4.703171185838073e-11,1.4466483566621946e-11
+23,V16,Редкое слово внутри выдачи,results_v16/rare_term/per_query.csv.gz,candidate,3.856448493877451e-11,5.973999073205505e-12
+24,V17,Дополнительные претенденты с позиций 13–16,results_v17/far_candidate/per_query.csv.gz,candidate,4.1683378970702734e-11,1.818839523437532e-11
+25,V18,Ожидаемый вклад при расхождении вероятностей,results_v18/normalized_cutoff/per_query.csv.gz,candidate,4.6705750378350785e-11,6.738998248323469e-12
+26,V19,Общие объявления в прошлых выдачах,results_v19/graph/per_query.csv.gz,candidate,4.6170400835876535e-11,5.822403670308063e-11
+27,V19,Самовнимание и мягкое распределение позиций,results_v19/neural/per_query.csv.gz,candidate,4.1683378970702734e-11,8.639144954969424e-12
+28,V19,Совместимость модели автомобиля и детали,results_v19/semantic/per_query.csv.gz,candidate,4.4508396968012676e-11,1.579597563861057e-11
+29,V19,Почти одновременная публикация,results_v19/offer/per_query.csv.gz,bulk,4.2805314848237686e-11,1.2606082844257571e-11
+30,V19,Повторные открытия в предыдущие дни,results_v19/offer/per_query.csv.gz,revisit,4.179406820625786e-11,8.634559733877722e-11
+31,V19,Округление цены,results_v19/offer/per_query.csv.gz,roundness,4.793671015690393e-11,1.1853185100108021e-11
+32,V19,Близость к медиане цен покупателя,results_v19/offer/per_query.csv.gz,budget,4.64717153647598e-11,2.755468075932299e-11
+33,V19,Нулевой pCTR,results_v19/offer/per_query.csv.gz,zero,4.286992982827087e-11,8.315348409837497e-12
+34,V19,Все пять поправок к предложению,results_v19/offer/per_query.csv.gz,joint,3.954203631195696e-11,1.3964274181432756e-11
+35,V20,Бустинг на соседних позициях,results_v20/boost/per_query.csv.gz,window,4.1683378970702734e-11,4.937605879717921e-12
+36,V20,Изменение pCTR внутри дня,results_v20/past/per_query.csv.gz,past_pctr,4.732342295810099e-11,4.7193471353068617e-11
+37,V20,Одинаковый штраф за недавний повтор,results_v20/recent/per_query.csv.gz,flat,3.832167916328899e-11,3.2961910978457354e-11
+38,V20,Одинаковый штраф при частичном повторе,results_v20/recent/per_query.csv.gz,partial,3.832167916328899e-11,3.2961910978457354e-11
+39,V20,Время между показами и доля повторов,results_v20/recent/per_query.csv.gz,recent,4.735861702798161e-11,4.240385820253323e-11
+40,V21,Без штрафа после прошлых открытий,results_v21/fatigue/per_query.csv.gz,no_prior_views,4.267058928419942e-11,6.455869172583562e-11
+41,V21,Поправка на изменение pCTR,results_v21/fatigue/per_query.csv.gz,context,4.12794798343441e-11,4.766886885221311e-11
+42,V21,Избирательный штраф за повторный показ,results_v21/fatigue/per_query.csv.gz,selective,4.6299741818245366e-11,9.89763826453327e-12
+43,V22,V21 с поправкой на массовую публикацию,results_v22/auction/per_query.csv.gz,bulk_after,4.125155772527478e-11,4.3233749913440533e-11
+44,V22,V21 с поправкой на повторные открытия,results_v22/auction/per_query.csv.gz,return_after,3.965572314967858e-11,3.238936896465816e-11
+45,V22,V21 с двумя поправками к предложению,results_v22/auction/per_query.csv.gz,supply,4.92249019323765e-11,2.5342339338152442e-11
+46,V22,Сильный штраф за подтверждённую серию публикаций,results_v22/auction/per_query.csv.gz,corroborated,4.517408669357792e-11,2.3232082924096176e-11
+47,V22,Сеть с 129 параметрами для недавних повторов,results_v22/neural/per_query.csv.gz,candidate,4.4416581523876175e-11,2.1990131937599244e-11
+48,V22,Поправка по уточнению запроса,results_v22/semantic/per_query.csv.gz,candidate,4.0733749706589606e-11,3.737676834703052e-12
+49,V23,Парный выбор среди первых 16,results_v23/contrast/per_query.csv.gz,contrast,4.908040640572153e-11,2.6296964605876383e-11
+50,V24,Взвешенный парный выбор,results_v24/transport/per_query.csv.gz,tilted,4.908040640572153e-11,2.1745993894484172e-11
+51,V24,Сглаженный парный выбор,results_v24/transport/per_query.csv.gz,robust,4.908040640572153e-11,1.1669498700683789e-11
+52,V25,V22 и сеть с 129 параметрами,results_v25/micro/per_query.csv.gz,micro,4.908040640572153e-11,3.305133944309091e-11
+53,V26,V25 и вся парная поправка V24,results_v26/combo/per_query.csv.gz,full,4.908040640572153e-11,4.037681300417262e-11
+54,V26,V25 и половина парной поправки V24,results_v26/combo/per_query.csv.gz,half,4.908040640572153e-11,3.387695679535341e-11
+55,V27,Выбор V24 или V25 по сходству выдач,results_v27/gate/per_query.csv.gz,domain,4.908040640572153e-11,7.297495940861154e-13
+56,V27,Выбор V26 или V25 по сходству выдач,results_v27/gate/per_query.csv.gz,joint,4.930100772071455e-11,9.015344026863659e-12
+57,V28,"Специалист по выдачам, похожим на тест",results_v28/local/per_query.csv.gz,specialist,4.908040640572153e-11,1.3655021557923419e-11
+58,V28,Поправка при согласии двух моделей,results_v28/local/per_query.csv.gz,agreed,4.908040640572153e-11,1.7681633934785168e-11
+59,V29,Временные интервалы между публикациями,results_v29/spacing/per_query.csv.gz,surprise,4.732864100631673e-11,9.835965375515343e-12
+60,V29,"Интервалы, цена и заголовок",results_v29/spacing/per_query.csv.gz,catalog,4.9298121140850526e-11,1.4217516053349755e-12
+61,V29,Признаки рекламного текста и цены,results_v29/text/per_query.csv.gz,text_offer,4.8747228476031523e-11,6.274719632770598e-11
+62,V30,Все свежие объявления без истории открытий,results_v30/fresh/per_query.csv.gz,first_day,3.4393210501804106e-11,6.195877144676842e-11
+63,V30,Объявление появилось после просмотра категории,results_v30/censor/per_query.csv.gz,fresh,3.957983940594545e-11,2.5949298265715015e-11
+64,V31,Слова прошлого запроса и цены похожих товаров,results_v31/intent/per_query.csv.gz,intent,4.641259598869851e-11,1.3050838187922409e-11
+65,V31,Цена у объявлений с общим уточнением,results_v31/intent/per_query.csv.gz,peer,4.91053864237756e-11,3.0511204673899783e-11
+66,V31,Слова из более раннего связанного запроса,results_v31/intent/per_query.csv.gz,earlier,3.192979214361458e-11,4.764905137122355e-11
+67,V32,Изменение цены относительно бюджета,results_v32/history/per_query.csv.gz,budget_only,4.0782710541975575e-11,4.811717690955675e-11
+68,V32,История объявления с тем же запросом,results_v32/history/per_query.csv.gz,conditional_history,4.8608284064499685e-11,3.68565733488424e-11
+69,V33,Скор в прошлой похожей выдаче,results_v33/exposure/per_query.csv.gz,exposure,4.840849943121839e-11,2.283151445681142e-11
+70,V33,Место по pCTR в прошлой выдаче,results_v33/exposure/per_query.csv.gz,percentile,4.784228568865956e-11,1.2703837981575816e-11
+71,V33,Изменение pCTR при почти полном повторе,results_v33/exposure/per_query.csv.gz,matched_change,4.116063045955798e-11,9.647005416724141e-12
+72,V34,Размер и пол из запроса и заголовка,results_v34/style/per_query.csv.gz,style,4.721395496787295e-11,6.051781298310743e-11
+73,V34,Размер с учётом типа товара,results_v34/style/per_query.csv.gz,sizes,4.374944850837892e-11,1.8072876528663073e-11
+74,V34,Пол в описании одежды и обуви,results_v34/style/per_query.csv.gz,gender,4.905204020744236e-11,4.6556147825782546e-11
+75,V34,Числа без учёта типа товара,results_v34/style/per_query.csv.gz,literal,4.543987408567318e-11,1.566397012098264e-11
+76,V35,Связь цены с pCTR по остальным объявлениям,results_v35/slope/per_query.csv.gz,slope,4.223699168193207e-11,5.856626295042133e-11
+77,V35,Связь цены с pCTR по всей выдаче,results_v35/slope/per_query.csv.gz,inclusive,4.558270427779121e-11,1.1167178293192137e-11
+78,V35,Сильная связь цены с pCTR,results_v35/slope/per_query.csv.gz,strong,4.878053516677028e-11,8.228145942368315e-11
+79,V36,Сеть с 203 параметрами для трёх сигналов,results_v36/adaptive/per_query.csv.gz,adaptive,4.501660155753484e-11,2.0883461626652888e-11
+80,V36,Три постоянных множителя,results_v36/adaptive/per_query.csv.gz,constant,4.3803571880829395e-11,4.113231977243004e-11
+81,V37,Учёт повтора до перезагрузки,results_v37/memory/per_query.csv.gz,memory,4.159939059888984e-11,6.11524719751344e-11
+82,V37,Учёт цепочек повторов,results_v37/memory/per_query.csv.gz,all_links,2.914174457302465e-11,8.125611294929058e-12
+83,V37,Дополнительный штраф за несколько повторов,results_v37/memory/per_query.csv.gz,multiple,4.923694785219368e-11,4.59234872351999e-11
+84,V38,История и совпадение логической категории,results_v38/groups/per_query.csv.gz,category,3.6058822594497997e-11,3.548428217925448e-11
+85,V38,Активность в логической категории,results_v38/groups/per_query.csv.gz,engagement,3.159938977148613e-11,4.5097148237971396e-11
+86,V38,Похожесть товаров одной логической категории,results_v38/groups/per_query.csv.gz,coherence,2.4782842444892594e-11,1.6016965531662208e-11
+87,V39,Усиление штрафа при повторе того же запроса,results_v39/rewrite/per_query.csv.gz,unchanged,4.628047944876812e-11,4.061206926309069e-11
+88,V39,Уточнения и штраф при повторе,results_v39/rewrite/per_query.csv.gz,rewrite,4.178662971199287e-11,1.2409351324293993e-11
+89,V39,Сохранённые уточнения предыдущего запроса,results_v39/rewrite/per_query.csv.gz,retain,3.135169901469226e-11,2.70721778328209e-11
+90,V40,Признак есть у двух просмотренных объявлений,results_v40/implicit/per_query.csv.gz,multiple_seen,3.820782579211368e-11,4.4572734392289703e-11
+91,V40,Признак и похожая цена у просмотренного товара,results_v40/implicit/per_query.csv.gz,priced,4.808031750513919e-11,4.999944902550624e-12
+92,V40,Общие детали заголовков с просмотренными товарами,results_v40/implicit/per_query.csv.gz,implicit,3.7214564763132785e-11,3.101591206089438e-11
+93,V41,Локальные шаблоны из одной серии,results_v41/title/per_query.csv.gz,serial,4.081812665646112e-11,4.108441364891746e-11
+94,V41,Шаблоны в локации выдачи,results_v41/title/per_query.csv.gz,local_only,4.66136018673069e-11,2.495692541515382e-11
+95,V41,Частые шаблоны заголовков без фильтров,results_v41/title/per_query.csv.gz,global_only,4.3255510284723186e-11,4.0971115389254464e-12
+96,V41,Точное совпадение и локальная серия,results_v41/title/per_query.csv.gz,exact_only,4.999084479706539e-11,5.4596160925513004e-11
+97,V42,Усиление всех повторных просмотров,results_v42/returning/per_query.csv.gz,extra,4.3447356823378414e-11,5.736855435145571e-12
+98,V42,Число просмотров относительно соседей,results_v42/returning/per_query.csv.gz,relative,3.0489222258012205e-11,6.605910263246528e-11
+99,V42,Возврат на фоне просмотренных альтернатив,results_v42/returning/per_query.csv.gz,returning,4.997341429557878e-11,5.285727411319385e-11
+100,V43,Плавное ослабление старой истории,results_v43/expiry/per_query.csv.gz,expiry,4.980127421561065e-11,2.7200131036408948e-11
+101,V43,Выключение при отсутствии свежих просмотров,results_v43/expiry/per_query.csv.gz,switch,4.174371959209111e-11,2.9414137792116435e-11
+102,V43,Только просмотры за последние 48 часов,results_v43/expiry/per_query.csv.gz,restrict,4.9664383716674365e-11,5.340172748447003e-11
+103,V44,Повтор заголовка и подстановка слов,results_v44/duplicate/per_query.csv.gz,duplicate,4.588418534012817e-11,2.2962742818322113e-11
+104,V44,Дословные копии заголовков,results_v44/duplicate/per_query.csv.gz,exact,4.705330569620969e-11,2.8972713117525473e-11
+105,V44,Заголовки с подстановками,results_v44/duplicate/per_query.csv.gz,varied,4.338440717788217e-11,5.718553408584626e-11
+106,V44,Два совпадающих шаблона,results_v44/duplicate/per_query.csv.gz,shared,3.4215796862469006e-11,4.235140016461969e-11
+107,V45,Скидка относительно других цен,results_v45/catalog/per_query.csv.gz,bargain,4.7327530783292104e-11,1.48956402767908e-11
+108,V45,Одинаковая цена для одинаковых заголовков,results_v45/catalog/per_query.csv.gz,same_quote,3.9652447991755935e-11,2.346922656215611e-11
+109,V45,Цена и частота копий заголовка в категории,results_v45/catalog/per_query.csv.gz,catalog,3.122641034636331e-11,9.439893311480319e-12

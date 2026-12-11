@@ -1,0 +1,11 @@
+{
+  "primary": "protected",
+  "alternatives": [
+    "guard_only",
+    "template_guard"
+  ],
+  "motivation": "V41 templates strongly hurt historical contact queries despite the overall gain. The V45 effect is more stable but still negative in that subset. Use pre-existing tiny model contact class probability as a soft exemption.",
+  "rule": "Protect when both contact probability and contact conditional on opening are strong within a search. Extra safeguard on searches with unusually high absolute contact odds. Primary combines independent catalogue and looser template votes only for lower-risk offers.",
+  "gate": "Compare against V40 and V45, require pooled and both late dates positive, D3 3+ wins and positive V11 late. Report contact subset separately.",
+  "sha256": "ade45778fbd2e2b0ab9a2e8b8a5e782d8c0a094176d70b7bb6edee30cbf81e92"
+}

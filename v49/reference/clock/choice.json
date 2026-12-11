@@ -1,0 +1,7 @@
+{
+  "primary": "offset",
+  "idea": "The smallest age is just above three hours in both files. All available historical item views are at least three hours younger than recorded listing age. The cause is not documented. Test a three-hour shift only for V30 availability and time decay. Diagnostic comparisons separate onset and very young listings.",
+  "development": "Inspection of unlabeled minima across all dates; not evidence of a specific clock or time zone.",
+  "acceptance": "D0-2 average, D3 (>=3/5), D4, pooled raw and weighted late positive vs V45. Report eligibility and contacts.",
+  "sha256": "84edbc0559f39e19c1f136dde84010a01855a2daa73873249f90115cd929aa73"
+}

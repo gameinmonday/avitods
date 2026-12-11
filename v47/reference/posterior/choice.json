@@ -1,0 +1,30 @@
+{
+  "primary": "posterior",
+  "schedule": {
+    "0": [],
+    "1": [],
+    "2": [
+      0
+    ],
+    "3": [
+      0,
+      1
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "source": "Within each active historical list allocate normalized gain with V45 softmax. Fit temperature by search context on that past date, then compare the actual gain with that estimate. Discount past evidence by date distance. No future labels in any scored query.",
+  "update": "Gamma-Poisson posterior mean lift with a prior of 1.5 gain for item, 3 for category/title, 1.1 for query/item. Damp and clip. An item receives no change when its key has no evidence.",
+  "acceptance": "D2, D3, D4 each positive, >=3 of 5 D3 parts, weighted late and pooled positive vs V45. D0 and D1 unchanged.",
+  "sha256": "96c46bffaff70100b5f434dd1b7416c9a78c728dc1835d0a4ef4558be4e7690a"
+}
