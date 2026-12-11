@@ -13,7 +13,17 @@ REFERENCE='2a303b51da154dcca94b37bc4a93e14094e16881c75c2db1431546224cf276ac'
 OPTIONS={'recent':(recent,'v20','recent','recent'),'flat':(recent,'v20','recent','flat'),
          'selective':(selective,'v21','fatigue','selective'),'context':(selective,'v21','fatigue','context')}
 
+def verify_formula(version,family):
+    recipe=ROOT/('results_'+version)/family/'choice.json'
+    if not recipe.is_file():
+        recipe=ROOT/version/'reference'/family/'choice.json'
+    if digest(ROOT/version/(family+'.py'))!=json.loads(recipe.read_text())['sha256']:
+        raise ValueError(f'Code and frozen {recipe} disagree')
+    return recipe
+
 def export(names):
+    # V21 imports the prior clock and correction, so freeze both files even for a single export.
+    verify_formula('v20','recent')
     b=Boundary('test',labels=False)
     base=b.predict(.25)[0]
     keys=pd.read_csv(ROOT/'data/test.csv.gz',usecols=KEYS,dtype=TYPES,keep_default_na=False)[KEYS]
@@ -34,12 +44,7 @@ def export(names):
     for name in names:
         predict,version,family,key=OPTIONS[name]
         dest=ROOT/('results_'+version)/family
-        recipe=dest/'choice.json'
-        if not recipe.is_file():
-            recipe=ROOT/version/'reference'/family/'choice.json'
-        code=ROOT/version/(family+'.py')
-        if digest(code)!=json.loads(recipe.read_text())['sha256']:
-            raise ValueError(f'Code and frozen {recipe} disagree')
+        recipe=verify_formula(version,family)
         output=dest/name
         pred=predict(b,base)[key]
         assert pred.shape==base.shape and np.isfinite(pred).all()

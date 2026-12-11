@@ -51,3 +51,5 @@ python -m v21.fatigue
 python -m v21.thinning
 python -m v21.compare
 ```
+
+[Проверка хронологии по исходным идентификаторам и интервалы для связанных выдач](reference/audit/README.md)
