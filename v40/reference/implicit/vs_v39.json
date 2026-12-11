@@ -1,0 +1,16 @@
+{
+  "scores": 12882,
+  "queries": 1291,
+  "by_day": {
+    "8": 447,
+    "9": 290,
+    "10": 254,
+    "11": 176,
+    "12": 124
+  },
+  "changed_top1": 1,
+  "changed_top9_positions": 1534,
+  "changed_top10_order": 674,
+  "changed_top10_set": 205,
+  "changed_positions": 1841
+}

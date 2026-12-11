@@ -1,0 +1,8 @@
+{
+  "primary": "implicit",
+  "hypothesis": "An unseen title that shares a distinguishing term with another recently viewed listing may satisfy an omitted requirement, when the term is not already in the search. Restrict to the same search and use only historical item view counts and time.",
+  "terms": "V31 tokenization. Query words removed. Estimated excess views of other listings sharing the term above random occupancy given number of seen listings. Use best term and shrink common terms, support from single or multiple listings.",
+  "controls": "Require corroboration by two other viewed listings, or consistency in price. No current clicks used.",
+  "decision": "Require positive early, D3 >=3 winning parts, D3 and D4 individually positive and weighted late and overall positive.",
+  "sha256": "7c4d91a8eba7eae99447d3a69ba57df7a97975246fb70d12cdd44e320311796f"
+}
