@@ -1,0 +1,158 @@
+"""Build the V45 submission from original CSVs and frozen release recipes.
+
+Examples (from the released repository):
+  python -m v45.reproduce --plan
+  python -m v45.reproduce --data-dir data --work-dir ../v45-clean
+  python -m v45.reproduce --reuse-components ../v45-clean --data-dir data --work-dir ../v45-replay
+
+A new working directory isolates every stage. Its results_v45/catalog/catalog holds
+the CSV, CSV.GZ, official TXT and verified hashes. Raw inputs are linked read-only
+by convention; the underlying production scripts read them, never update them.
+"""
+import argparse
+import hashlib
+from importlib import metadata, util
+import json
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+
+ROOT=Path(__file__).resolve().parents[1]
+NAMES=("train.csv.gz","test.csv.gz","sample_submission.csv","pack_submission.py")
+PRODUCTION=(
+    ("v3/submit.py",),
+    ("v6/tiny.py","run","--stage","test","--train","data/train.csv.gz","--test","data/test.csv.gz","--out","v6/tiny","--threads","2"),
+    ("v9/text_features.py","test"),
+)
+EXPORT=("-m","v45.export")
+VERSIONS={"numpy":"2.3.5","pandas":"2.2.3","scipy":"1.17.0","scikit-learn":"1.8.0","lightgbm":"4.6.0","torch":"2.15.0+cpu"}
+FRESH_VERSIONS={"navec":"0.10.0","pymorphy3":"2.0.6","pymorphy3-dicts-ru":"2.4.417150.4580142"}
+REFERENCE="v45/reference/catalog/catalog/export.json"
+INPUT_RECEIPT="v45/reference/replay.json"
+FROZEN=[
+    "v2/frozen/choice.json","v2/frozen/export.json","v3/reference/state.json",
+    "v22/reference/neural/production.pt","v24/reference/transport/full.json",
+    "v27/reference/domain/report.json",*(f"v27/reference/domain/classifier_{i}.txt" for i in range(5)),
+    "v31/reference/intent/design.json","v41/reference/title/choice.json","v45/reference/catalog/choice.json",
+    INPUT_RECEIPT,REFERENCE,
+]
+NAVEC_SHA="0a89ec8198d0ae9ee3bbb31bbf2c0115bf033e56a337b74d6ca1fe5623165446"
+
+def sha(path):
+    with path.open("rb") as stream:return hashlib.file_digest(stream,"sha256").hexdigest()
+
+def versions(reuse):
+    expected={**VERSIONS,**({} if reuse else FRESH_VERSIONS)}
+    info={}
+    for name,ref in expected.items():
+        try:current=metadata.version(name)
+        except metadata.PackageNotFoundError:current=None
+        info[name]={"installed":current,"reference":ref}
+    return info
+
+def component_paths(src):
+    receipt=src/INPUT_RECEIPT
+    if not receipt.is_file():return []
+    paths=json.loads(receipt.read_text())["input_files"]
+    # The three official CSVs come from --data-dir, the official packer can be
+    # taken from that directory or the repository. Everything else is an input.
+    return [Path(p) for p in paths if not p.startswith("data/")]
+
+def stage_sources(src,dst):
+    # Copy versioned implementation/recipe files rather than symlinking scripts:
+    # each historical producer uses Path(__file__).resolve() to find its data.
+    # No previous predictions, native kernels, feature caches or result directories.
+    def copy(p):
+        target=dst/p.relative_to(src)
+        target.parent.mkdir(parents=True,exist_ok=True)
+        shutil.copy2(p,target)
+    for pattern in ("*.py","*.cpp","*.h","requirements.txt"):
+        for p in src.glob(pattern):copy(p)
+    for directory in sorted(src.glob("v[0-9]*")):
+        if not directory.is_dir() or not directory.name[1:].isdigit():continue
+        for pattern in ("*.py","*.cpp","*.h","*recipe.json","*spec.json","manifest.json"):
+            for p in directory.glob(pattern):copy(p)
+        for d in (directory/"reference",directory/"frozen"):
+            if d.is_dir():
+                for p in sorted(d.rglob("*")):
+                    if p.is_file() and p.suffix in (".json",".txt",".pt"):copy(p)
+
+def link(src,dest):
+    dest.parent.mkdir(parents=True,exist_ok=True)
+    dest.symlink_to(src.resolve(strict=True))
+
+def render(cmd):
+    return "python "+" ".join(cmd)
+
+def main():
+    ap=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--source",type=Path,default=ROOT,help="Release Git checkout or extracted release source including v45/reference.")
+    ap.add_argument("--data-dir",type=Path,help="Directory with the three original competition inputs. Default: SOURCE/data.")
+    ap.add_argument("--work-dir",type=Path,help="New or empty persistent directory; default: a new v45-build-* under the current directory.")
+    ap.add_argument("--reuse-components",nargs="?",const="",metavar="DIR",help="Explicitly use previously built V3/V6/phrase arrays and text/tabular feature blocks from DIR (default SOURCE). No model training.")
+    ap.add_argument("--navec",type=Path,help="Optional local original Navec tar, SHA-256 checked; otherwise the original trainer downloads its pinned public model.")
+    ap.add_argument("--plan",action="store_true",help="Display commands, available data, release assets and dependency versions without creating files.")
+    args=ap.parse_args()
+    src=args.source.resolve();data=(args.data_dir or (src/"data")).resolve()
+    reuse=args.reuse_components is not None
+    cache=Path(args.reuse_components or src).resolve() if reuse else None
+    raw={name:data/name for name in NAMES}
+    if not raw["pack_submission.py"].is_file():raw["pack_submission.py"]=src/"data/pack_submission.py"
+    components=component_paths(src)
+    missing=[str(path) for path in raw.values() if not path.is_file()]
+    missing.extend(str(src/name) for name in FROZEN if not (src/name).is_file())
+    if cache is not None:missing.extend(str(cache/name) for name in components if not (cache/name).is_file())
+    if args.navec and (reuse or not args.navec.is_file()):
+        ap.error("--navec requires a local file and the full (training) mode")
+    pkgs=versions(reuse)
+    commands=([*PRODUCTION] if not reuse else [])+[EXPORT]
+    plan={"mode":"reuse explicit components" if reuse else "train V3 and tiny, build V9 phrase features",
+          "commands":list(map(render,commands)),"reference_python":"3.12","current_python":sys.version.split()[0],
+          "packages":pkgs,"g++":shutil.which("g++"),"missing_files":missing,
+          "frozen_upper_layers":["V22 production.pt","V24 fitted coefficients","V27 five routing classifiers"],
+          "components_source":str(cache) if reuse else None,
+          "destination":str(args.work_dir.resolve()) if args.work_dir else "a new persistent v45-build-* directory",
+          "external_asset":None if reuse else str(args.navec or "Navec archive via original SHA-256-verified downloader"),
+          "component_paths":[str(p) for p in components]}
+    print(json.dumps(plan,indent=2,ensure_ascii=False),flush=True)
+    if args.plan:return
+    errors=[]
+    if missing:errors.append("Required input or release file is missing; see missing_files.")
+    if any(v["installed"] is None for v in pkgs.values()):errors.append("Install the missing production packages printed above in this interpreter.")
+    if not reuse and not plan["g++"]:errors.append("g++ with C++17 is required to build native text features.")
+    if sys.version_info[:2]<(3,11):errors.append("Python >=3.11 is required; the release used 3.12.")
+    if args.navec and sha(args.navec)!=NAVEC_SHA:errors.append("Wrong original Navec archive SHA-256.")
+    if errors:ap.exit(2,"\n".join(errors)+"\n")
+    if args.work_dir:
+        dst=args.work_dir.resolve()
+        if dst.exists() and (not dst.is_dir() or any(dst.iterdir())):ap.error("--work-dir must be new or empty")
+        dst.mkdir(parents=True,exist_ok=True)
+    else:dst=Path(tempfile.mkdtemp(prefix="v45-build-",dir=Path.cwd()))
+    print("Build directory:",dst,flush=True)
+    stage_sources(src,dst)
+    for name,p in raw.items():link(p,dst/"data"/name)
+    if reuse:
+        for name in components:link(cache/name,dst/name)
+    elif args.navec:link(args.navec,dst/"v2/models/navec_hudlit.tar")
+    env=os.environ.copy()
+    # Child scripts use both script-relative and package imports. No dependency
+    # can accidentally come from the invoking checkout or its PYTHONPATH.
+    env["PYTHONPATH"]=str(dst)
+    env.update({k:"1" for k in ("OPENBLAS_NUM_THREADS","OMP_NUM_THREADS","MKL_NUM_THREADS","BLIS_NUM_THREADS","NUMEXPR_NUM_THREADS")})
+    for cmd in commands:
+        print("+",render(cmd),flush=True)
+        subprocess.run([sys.executable,"-u",*cmd],cwd=dst,env=env,check=True)
+    out=dst/"results_v45/catalog/catalog"
+    expected=json.loads((src/REFERENCE).read_text())
+    report=json.loads((out/"export.json").read_text())
+    hashes={file:sha(out/file) for file in ("submission-top10.txt","submission.csv","submission.csv.gz")}
+    cols={"submission-top10.txt":"packed_sha256","submission.csv":"csv_sha256","submission.csv.gz":"csv_gz_sha256"}
+    for file,key in cols.items():
+        if hashes[file]!=report[key]:raise RuntimeError(f"Export metadata differs from actual bytes of {file}")
+    if hashes["submission-top10.txt"]!=expected["packed_sha256"]:raise RuntimeError("The packed file differs from the frozen V45 release")
+    print(json.dumps({"output":str(out),"sha256":hashes,"matches_frozen_release":{name:value==expected[cols[name]] for name,value in hashes.items()}},indent=2))
+
+if __name__=="__main__":main()

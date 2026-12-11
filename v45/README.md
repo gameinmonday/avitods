@@ -26,6 +26,23 @@
 
 ## Запуск из корня проекта
 
+В новой среде Linux с Python 3.12 и g++ с C++17 поместите `train.csv.gz`, `test.csv.gz`, `sample_submission.csv` и официальный `pack_submission.py` в `data/`. Рабочая папка должна быть новой или пустой.
+
+```bash
+python -m pip install -r requirements.txt -r v2/requirements-extra.txt
+python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.15.0+cpu
+python -m v45.reproduce --data-dir data --plan
+python -m v45.reproduce --data-dir data --work-dir ../v45-clean
+```
+
+[Сценарий](reproduce.py) обучает базовый ансамбль V3 и микромодель V6, строит признаки V9 и запускает экспорт с сохранёнными параметрами V22, V24 и V27. Словарь [Navec](../v2/PRETRAINED.md) скачивается автоматически или передаётся флагом `--navec путь_к_архиву`. Результат находится в `../v45-clean/results_v45/catalog/catalog/`.
+
+Для повторной сборки с уже рассчитанными компонентами используйте `python -m v45.reproduce --data-dir data --reuse-components ../v45-clean --work-dir ../v45-replay`. Именно этот режим проверен на всей выборке. Совпали SHA-256 всех трёх файлов. Для полного цикла с переобучением отдельно проверены подготовка на подвыборке, обучение V6 на подвыборке и признаки V9 на всём тесте. Сценарий явно сообщит, если контрольная сумма итогового TXT отличается.
+
+[Сравнение последующих версий](../v51/reference/comparison.csv) · [Сравнение 110 вариантов с поправкой на множественный выбор](reference/multiplicity/README.md)
+
+### Отдельные этапы
+
 Для пересборки таблицы без исходных данных достаточно `python -m v45.compare`. Для выпуска нужны входы [V40](../v40/README.md), а также исторические признаки объявлений. Из файла train.csv.gz для нового слоя читаются только item_id и title. Подготовленные массивы cache/X_train.npy, cache/g_train.npy и cache/day_train.npy нужны для сопоставления строк, дней, категорий и цен. При первом запуске шаблоны формируются локально.
 
 ```bash
