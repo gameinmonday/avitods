@@ -1,0 +1,30 @@
+{
+  "1": {
+    "rows": 650481,
+    "has_record": 35256,
+    "elsewhere_only": 28218,
+    "local_only": 4630,
+    "several_elsewhere": 6470
+  },
+  "2": {
+    "rows": 618995,
+    "has_record": 49754,
+    "elsewhere_only": 42944,
+    "local_only": 3567,
+    "several_elsewhere": 10641
+  },
+  "3": {
+    "rows": 628634,
+    "has_record": 66342,
+    "elsewhere_only": 58055,
+    "local_only": 4476,
+    "several_elsewhere": 18366
+  },
+  "4": {
+    "rows": 646811,
+    "has_record": 70639,
+    "elsewhere_only": 63584,
+    "local_only": 3812,
+    "several_elsewhere": 21701
+  }
+}

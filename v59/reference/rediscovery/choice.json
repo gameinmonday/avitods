@@ -1,0 +1,34 @@
+{
+  "primary": "available",
+  "schedule": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      0,
+      1,
+      2
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "motivation": "V58 geographic penalty was negative on all four active dates. Retrospective D1–2 analysis found 830 normalized gain on listings with past appearances and no previous views, vs 771 expected. Strongest relative gain for the cheapest fifth and for <=3 other locations. Another exposure could be a search quality indicator even if the old search location was different.",
+  "scale": "Constant .085 for newly observed listings with archived support, softly decrease above three locations. Controls condition on price and isolate exact sign reversal of V58 elsewhere. All prior experiments used the same dates.",
+  "acceptance": "Positive early, D3 and D4, >=3 D3 folds improved, raw and shifted pooled and late positive vs V45.",
+  "sha256": "c1daad6f1ba945f541f6a4ce8bc4d71fe3c6a78b445d1821208b53535b4bfdc2"
+}

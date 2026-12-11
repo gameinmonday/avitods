@@ -1,0 +1,17 @@
+{
+  "scores": 114403,
+  "queries": 22312,
+  "by_day": {
+    "8": 4506,
+    "9": 4740,
+    "10": 4272,
+    "11": 4626,
+    "12": 4168
+  },
+  "history": "only training item_id and locations from earlier days plus current user_item_views_7d and within-query price percentile",
+  "changed_top1": 326,
+  "changed_top9_positions": 19690,
+  "changed_top10_order": 8412,
+  "changed_top10_set": 2182,
+  "changed_positions": 23053
+}

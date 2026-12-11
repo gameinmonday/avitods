@@ -1,0 +1,9 @@
+{
+  "test": {
+    "rows": 979632,
+    "has_record": 114749,
+    "elsewhere_only": 103919,
+    "local_only": 5457,
+    "several_elsewhere": 35722
+  }
+}

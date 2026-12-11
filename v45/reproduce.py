@@ -1,11 +1,12 @@
-"""Build the V45 submission from original CSVs and frozen release recipes.
+"""Build the V45 or V59 submission from original CSVs and frozen release recipes.
 
 Examples (from the released repository):
+  python -m v45.reproduce --version 59 --data-dir data --work-dir ../v59-clean
   python -m v45.reproduce --plan
   python -m v45.reproduce --data-dir data --work-dir ../v45-clean
   python -m v45.reproduce --reuse-components ../v45-clean --data-dir data --work-dir ../v45-replay
 
-A new working directory isolates every stage. Its results_v45/catalog/catalog holds
+A new working directory isolates every stage. Its results_v45/catalog/catalog or results_v59/rediscovery/affordable holds
 the CSV, CSV.GZ, official TXT and verified hashes. Raw inputs are linked read-only
 by convention; the underlying production scripts read them, never update them.
 """
@@ -27,7 +28,6 @@ PRODUCTION=(
     ("v6/tiny.py","run","--stage","test","--train","data/train.csv.gz","--test","data/test.csv.gz","--out","v6/tiny","--threads","2"),
     ("v9/text_features.py","test"),
 )
-EXPORT=("-m","v45.export")
 VERSIONS={"numpy":"2.3.5","pandas":"2.2.3","scipy":"1.17.0","scikit-learn":"1.8.0","lightgbm":"4.6.0","torch":"2.15.0+cpu"}
 FRESH_VERSIONS={"navec":"0.10.0","pymorphy3":"2.0.6","pymorphy3-dicts-ru":"2.4.417150.4580142"}
 REFERENCE="v45/reference/catalog/catalog/export.json"
@@ -89,6 +89,7 @@ def render(cmd):
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--version",choices=["45","59"],default="45",help="Submission recipe to build (default 45).")
     ap.add_argument("--source",type=Path,default=ROOT,help="Release Git checkout or extracted release source including v45/reference.")
     ap.add_argument("--data-dir",type=Path,help="Directory with the three original competition inputs. Default: SOURCE/data.")
     ap.add_argument("--work-dir",type=Path,help="New or empty persistent directory; default: a new v45-build-* under the current directory.")
@@ -103,12 +104,16 @@ def main():
     if not raw["pack_submission.py"].is_file():raw["pack_submission.py"]=src/"data/pack_submission.py"
     components=component_paths(src)
     missing=[str(path) for path in raw.values() if not path.is_file()]
-    missing.extend(str(src/name) for name in FROZEN if not (src/name).is_file())
+    release="v"+args.version
+    outputs={"v45":"catalog/catalog","v59":"rediscovery/affordable"}
+    reference=release+"/reference/"+outputs[release]+"/export.json"
+    extra=["v58/reference/reach/choice.json","v59/reference/rediscovery/choice.json",reference] if release=="v59" else []
+    missing.extend(str(src/name) for name in FROZEN+extra if not (src/name).is_file())
     if cache is not None:missing.extend(str(cache/name) for name in components if not (cache/name).is_file())
     if args.navec and (reuse or not args.navec.is_file()):
         ap.error("--navec requires a local file and the full (training) mode")
     pkgs=versions(reuse)
-    commands=([*PRODUCTION] if not reuse else [])+[EXPORT]
+    commands=([*PRODUCTION] if not reuse else [])+[("-m",release+".export")]
     plan={"mode":"reuse explicit components" if reuse else "train V3 and tiny, build V9 phrase features",
           "commands":list(map(render,commands)),"reference_python":"3.12","current_python":sys.version.split()[0],
           "packages":pkgs,"g++":shutil.which("g++"),"missing_files":missing,
@@ -145,14 +150,14 @@ def main():
     for cmd in commands:
         print("+",render(cmd),flush=True)
         subprocess.run([sys.executable,"-u",*cmd],cwd=dst,env=env,check=True)
-    out=dst/"results_v45/catalog/catalog"
-    expected=json.loads((src/REFERENCE).read_text())
+    out=dst/("results_"+release)/outputs[release]
+    expected=json.loads((src/reference).read_text())
     report=json.loads((out/"export.json").read_text())
     hashes={file:sha(out/file) for file in ("submission-top10.txt","submission.csv","submission.csv.gz")}
     cols={"submission-top10.txt":"packed_sha256","submission.csv":"csv_sha256","submission.csv.gz":"csv_gz_sha256"}
     for file,key in cols.items():
         if hashes[file]!=report[key]:raise RuntimeError(f"Export metadata differs from actual bytes of {file}")
-    if hashes["submission-top10.txt"]!=expected["packed_sha256"]:raise RuntimeError("The packed file differs from the frozen V45 release")
+    if hashes["submission-top10.txt"]!=expected["packed_sha256"]:raise RuntimeError("The packed file differs from the frozen "+release+" release")
     print(json.dumps({"output":str(out),"sha256":hashes,"matches_frozen_release":{name:value==expected[cols[name]] for name,value in hashes.items()}},indent=2))
 
 if __name__=="__main__":main()

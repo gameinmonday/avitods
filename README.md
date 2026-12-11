@@ -1,6 +1,6 @@
 # Ранжирование объявлений для поиска
 
-Для сборки [рекомендованной V45](v45/README.md) установите зависимости из раздела о V3 ниже и выполните `python -m v45.reproduce --data-dir data --work-dir ../v45-clean`. [Сравнение по пяти дням](v57/reference/comparison.csv) · [Проверка статистической устойчивости для первых 110 вариантов](v45/reference/multiplicity/README.md)
+Для сборки [V59 с учётом цены](v59/README.md) установите зависимости из раздела о V3 ниже и выполните `python -m v45.reproduce --version 59 --data-dir data --work-dir ../v59-clean`. [Сравнение по пяти дням](v59/reference/comparison.csv) · [Проверка на неполной истории](v59/reference/stress/README.md) · [Предыдущая V45](v45/README.md)
 
 ## Базовый ансамбль V3
 

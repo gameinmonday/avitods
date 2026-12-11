@@ -1,0 +1,35 @@
+{
+  "primary": "reach",
+  "observation": "Location is constant within searches, and 169129 training listings appear with multiple codes. A location code cannot be taken as the seller address.",
+  "hypothesis": "An item seen previously only at different locations may be less accessible than a repeatedly local result. Count distinct locations instead of impressions to avoid inflation from repeat queries.",
+  "schedule": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      0,
+      1,
+      2
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "scope": "Calendar-previous training searches. One occurrence per item and location; no current-day impressions, no actions or past model scores.",
+  "gate": "Positive early aggregate, day 3 (>=3/5), day 4, unweighted and shifted late and overall.",
+  "sha256": "edaba9ddf6c5eb1ec9ee553222941abd260e5f5ac0ef8bd78620ec8ffeb4b343"
+}
