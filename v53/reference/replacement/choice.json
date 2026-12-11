@@ -1,0 +1,34 @@
+{
+  "primary": "replacement",
+  "history_days": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      0,
+      1,
+      2
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "idea": "A different listing in an archived title and price family can be much newer or older than the current listing. Prefer the newest relative to past copies rather than merely looking at absolute age. Ignore within two days of posting and listings already viewed. Never use the current item in its own references.",
+  "rule": "Approximate publication by observation day minus item age. For each other ID with the same long title, price and category score +/-1 if two full days apart, else 0. Shrink signed difference with three neutral observations. Controls isolate upward and downward effects.",
+  "gate": "Early, last two dates separately, pooled, shifted pooled and shifted late positive, 3+ D3 folds.",
+  "sha256": "decc2c0397250fee440fbfe3d502948fde755a2cbd86bbd62b4605c2f2b1008f"
+}

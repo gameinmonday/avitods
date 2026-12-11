@@ -1,0 +1,75 @@
+{
+  "maturity": {
+    "0": {
+      "train_days": [],
+      "train_events": 0,
+      "train_contacts": 0,
+      "scored": 696351,
+      "changed_primary": 0
+    },
+    "1": {
+      "train_days": [],
+      "train_events": 0,
+      "train_contacts": 0,
+      "scored": 650481,
+      "changed_primary": 0
+    },
+    "2": {
+      "train_days": [
+        0
+      ],
+      "train_events": 13112,
+      "train_contacts": 315,
+      "scored": 618995,
+      "changed_primary": 618995
+    },
+    "3": {
+      "train_days": [
+        0,
+        1
+      ],
+      "train_events": 26400,
+      "train_contacts": 653,
+      "scored": 628634,
+      "changed_primary": 628634
+    },
+    "4": {
+      "train_days": [
+        0,
+        1,
+        2
+      ],
+      "train_events": 38293,
+      "train_contacts": 977,
+      "scored": 646811,
+      "changed_primary": 646811
+    }
+  },
+  "day4_omitted_training_date": {
+    "0": {
+      "n": 6397,
+      "mean": 1.4054896627580777e-05,
+      "ci95": [
+        -0.00010453148865750467,
+        0.00013264128191266622
+      ]
+    },
+    "1": {
+      "n": 6397,
+      "mean": 1.8178046359338587e-05,
+      "ci95": [
+        -0.00010675382897094195,
+        0.00014310992168961912
+      ]
+    },
+    "2": {
+      "n": 6397,
+      "mean": 1.435579472574388e-05,
+      "ci95": [
+        -0.00014738244892592225,
+        0.00017609403837741004
+      ]
+    }
+  },
+  "gate_passed": false
+}

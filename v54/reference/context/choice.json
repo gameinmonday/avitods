@@ -1,0 +1,21 @@
+{
+  "primary": "modifier_lift",
+  "controls": [
+    "peer_only",
+    "corroborated"
+  ],
+  "anchor": "V45 catalogue",
+  "evidence": "Within a search, regress pCTR log odds on combinations of title modifiers absent from its query. Residualize the local lift by the text-only pCTR teacher.",
+  "balance": "Collapse exact-title repeats into one unit before building any kernel or aggregating peer responses. Response location and scale omit the entire scored title group.",
+  "smoother": "Restricted terms have 2+ distinct titles but at most 65% of the slate. Unit-normalized local IDF term indicator vectors. Gram kernel cosine + 0.5 cosine squared; ridge 2.0. Exact algebraic leave-one-title-out prediction.",
+  "coefficients": {
+    "score_scale": 0.11,
+    "teacher_subtraction": 0.75,
+    "correction_cap_z": 1.25,
+    "seen_item_attenuation": 0.4
+  },
+  "controls_detail": "peer_only omits teacher subtraction. corroborated requires at least two peers with lexical cosine at least 0.30.",
+  "dates": "Five evaluations; each uses only the current slate's available impression data and the existing time-split teacher predictions. No action targets for fitting the smoother.",
+  "gate": "Positive pooled and early, D3 + 3/5 folds, D4 and weighted late vs V45; no post-evaluation tuning.",
+  "sha256": "d52810f033809ad5636a8ddbc941e2593a0daa4b3faff5b52d082d50a9937bcb"
+}

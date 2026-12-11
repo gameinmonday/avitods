@@ -1,0 +1,7 @@
+{
+  "primary": "relocate",
+  "anchor": "V45",
+  "motivation": "The original V15 exchange can go stale as context reorders candidates. Move the same exchange to the end. Hold fixed all residuals computed with the historical order. Also test removing the original exchange, and a conservative second pass only when V15 did not swap anything. No changes to thresholds or votes.",
+  "acceptance": "Require positive early, D3, D4 and overall, >=3/5 D3 folds, positive odds-weighted late and total.",
+  "sha256": "b4c4743715bdcab74fad1dbb92e66a6673ee0e0e0d842a31bd720e829cf877d1"
+}

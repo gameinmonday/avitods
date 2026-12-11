@@ -1,0 +1,21 @@
+{
+  "test": {
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "rows": 979632,
+    "full_nonzero": 82179,
+    "individual_date_matches": [
+      47589,
+      47246,
+      46486,
+      47596,
+      47268
+    ],
+    "matched_at_least_twice": 55315
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "1": {
+    "days": [
+      0
+    ],
+    "rows": 650481,
+    "full_nonzero": 35768,
+    "individual_date_matches": [
+      35768
+    ],
+    "matched_at_least_twice": 0
+  },
+  "2": {
+    "days": [
+      0,
+      1
+    ],
+    "rows": 618995,
+    "full_nonzero": 40216,
+    "individual_date_matches": [
+      31852,
+      30735
+    ],
+    "matched_at_least_twice": 22371
+  },
+  "3": {
+    "days": [
+      0,
+      1,
+      2
+    ],
+    "rows": 628634,
+    "full_nonzero": 48309,
+    "individual_date_matches": [
+      34301,
+      33074,
+      33014
+    ],
+    "matched_at_least_twice": 31120
+  },
+  "4": {
+    "days": [
+      0,
+      1,
+      2
+    ],
+    "rows": 646811,
+    "full_nonzero": 51327,
+    "individual_date_matches": [
+      36989,
+      36245,
+      36010
+    ],
+    "matched_at_least_twice": 34288
+  }
+}

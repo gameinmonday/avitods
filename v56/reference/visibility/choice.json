@@ -1,0 +1,7 @@
+{
+  "primary": "visibility",
+  "development": "D0–2. In queries with >=97% previous overlap, never-viewed first items by previous pCTR had 0.83 of temperature-calibrated expected V45 normalized action mass, bottom items after #25 had 1.14. The corresponding numbers for partial repeats were 0.97 and 0.89. Lower ranks of the previous model have less normalized gain than expected in partial repeats. Current and previous pCTR ranks are both available without labels.",
+  "rule": "On repeated lists reduce visibility advantage. Increase penalty for likely overlooked, low-pCTR items on partial refreshes. No previous model scores or clicks used. Only compare within 1h as V20. Two controls split both hypotheses.",
+  "accept": "All, D0–2, D3, D4 and weighted late and all positive, D3 at least three folds improved.",
+  "sha256": "42d668cd5913712534b989fde793ee7e4b6e4468f67b3267022fc5394379d8a0"
+}
