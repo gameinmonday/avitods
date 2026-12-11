@@ -1,0 +1,14 @@
+{
+  "queries": 6105,
+  "rows": 210351,
+  "coefficients": {
+    "context_reversion": -0.007290947885635613,
+    "query_affinity": 0.005385643596085933,
+    "context_stable_reversion": 0.003681073940234342,
+    "context_day_momentum": -0.0029181264428120687,
+    "price_to_budget": 0.012804856957661629,
+    "price_to_budget_seen": 0.002809868658291042,
+    "confirmed_price_move": -0.022558252564291788,
+    "location_changed": 0.09163746750977238
+  }
+}

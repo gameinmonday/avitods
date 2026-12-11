@@ -1,0 +1,13 @@
+{
+  "name": "exposure",
+  "base": "V30",
+  "development": "Inspect D0-2 discrepancies of V30 vs IDCG-weighted gain in recent repeats. Relative change between previous and current V15 was substantially negatively associated with residual gain. Full list repeats showed a stronger gradient.",
+  "safeguard": "Use strictly earlier ages as V20. Use previous model scores only within the same split on D0 and D3 to avoid contamination from OOF choices. In test V15 is fixed. No previously corrected scores used.",
+  "primary": "Partial carryover of the raw V15 estimate for similar-context repeats. Full overlap favored. Skip previously viewed and incompatible histories.",
+  "diagnostics": [
+    "Percentile carryover is target-free even across folds",
+    "Additional log ratio of raw pCTR among full-overlap repeats"
+  ],
+  "gate": "D3 and D4 both positive, 3/5 folds on D3, weighted late and pooled positive. All data has been reused.",
+  "sha256": "c1a3d20b67b5de1deee4244eda440b97beb7fc728a055ad5be628348bef4e2a0"
+}

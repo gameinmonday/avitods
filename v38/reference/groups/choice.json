@@ -1,0 +1,8 @@
+{
+  "primary": "category",
+  "idea": "A broad category can contain offers from different logical categories. Group listings by their category history signature (last recorded time, count, median viewed price); unknowns are ambiguous. Contrast each group with its competitors.",
+  "support": "No information about a logged-in buyer is inferred outside that one query. Only use repeated signatures. Center within slate and shrink evidence from small subgroups. No unseen action information or labels.",
+  "controls": "Recent specific history alone, and title and popularity evidence alone.",
+  "gate": "Positive early and each late day, >=3/5 D3 parts, V11 late and overall positive.",
+  "sha256": "749902aa8a1949614298b876409d0cceed6d932ae6207fe61ed15f26f8013d56"
+}

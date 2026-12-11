@@ -1,0 +1,8 @@
+{
+  "primary": "slope",
+  "hypothesis": "In days 0–2, observed normalized target vs 0.6-softmax V30 for the four most expensive rows is 0.68 when price-pCTR rank correlation is -0.7..-0.5, versus 1.22 at +0.3..+0.5. Reverse for four cheapest. Reweight relative price in the direction of this within-search slope.",
+  "formula": "Leave out each item when estimating slope. Centered rank products *12. Shrink small lists and correlations <=0.10. Allow small default negative slope and use symmetric price ranks. Clip to 0.32.",
+  "control": "Include own price and pCTR in estimate. Third version restricts to strong absolute slopes.",
+  "decision": "Positive both late dates and at least 3/5 D3 folds, overall and V11-weighted uplift on late and overall. Diagnostics share dates with earlier experiments.",
+  "sha256": "625c1903005d400233e84b5e1591e7f16998ecb176e054706b0f4b7433d48156"
+}

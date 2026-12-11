@@ -1,0 +1,66 @@
+{
+  "query_with_size": {
+    "rows": 40454,
+    "queries": 1181
+  },
+  "titles_in_scope": {
+    "rows": 184939,
+    "queries": 5318
+  },
+  "size_match": {
+    "rows": 18536,
+    "queries": 1156
+  },
+  "size_conflict": {
+    "rows": 2418,
+    "queries": 841
+  },
+  "gender_comparable": {
+    "rows": 26542,
+    "queries": 1423
+  },
+  "height": {
+    "rows": 9041,
+    "queries": 419
+  },
+  "local_shoe": {
+    "rows": 6074,
+    "queries": 333
+  },
+  "local_garment": {
+    "rows": 5739,
+    "queries": 401
+  },
+  "alpha": {
+    "rows": 86,
+    "queries": 20
+  },
+  "age": {
+    "rows": 14,
+    "queries": 3
+  },
+  "eu_shoe": {
+    "rows": 0,
+    "queries": 0
+  },
+  "us_shoe": {
+    "rows": 0,
+    "queries": 0
+  },
+  "uk_shoe": {
+    "rows": 0,
+    "queries": 0
+  },
+  "eu_garment": {
+    "rows": 0,
+    "queries": 0
+  },
+  "us_garment": {
+    "rows": 0,
+    "queries": 0
+  },
+  "uk_garment": {
+    "rows": 0,
+    "queries": 0
+  }
+}

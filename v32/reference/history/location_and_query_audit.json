@@ -1,0 +1,102 @@
+{
+  "days": {
+    "0": {
+      "rows": 696351,
+      "with_unambiguous_prior_location": 0,
+      "changed": 0,
+      "price_unchanged_locations_changed": 0,
+      "price_unchanged_prior_location_known": 0,
+      "distinct_location_codes": 658
+    },
+    "1": {
+      "rows": 650481,
+      "with_unambiguous_prior_location": 27498,
+      "changed": 22868,
+      "price_unchanged_locations_changed": 22135,
+      "price_unchanged_prior_location_known": 26700,
+      "distinct_location_codes": 624
+    },
+    "2": {
+      "rows": 618995,
+      "with_unambiguous_prior_location": 41215,
+      "changed": 37282,
+      "price_unchanged_locations_changed": 35710,
+      "price_unchanged_prior_location_known": 39527,
+      "distinct_location_codes": 607
+    },
+    "3": {
+      "rows": 628634,
+      "with_unambiguous_prior_location": 55659,
+      "changed": 50568,
+      "price_unchanged_locations_changed": 47788,
+      "price_unchanged_prior_location_known": 52671,
+      "distinct_location_codes": 653
+    },
+    "4": {
+      "rows": 646811,
+      "with_unambiguous_prior_location": 72455,
+      "changed": 66625,
+      "price_unchanged_locations_changed": 61953,
+      "price_unchanged_prior_location_known": 67453,
+      "distinct_location_codes": 621
+    },
+    "8": {
+      "rows": 198917,
+      "with_unambiguous_prior_location": 21382,
+      "changed": 19944,
+      "price_unchanged_locations_changed": 17558,
+      "price_unchanged_prior_location_known": 18809,
+      "distinct_location_codes": 468
+    },
+    "9": {
+      "rows": 206947,
+      "with_unambiguous_prior_location": 23618,
+      "changed": 22109,
+      "price_unchanged_locations_changed": 19540,
+      "price_unchanged_prior_location_known": 20842,
+      "distinct_location_codes": 448
+    },
+    "10": {
+      "rows": 189393,
+      "with_unambiguous_prior_location": 21727,
+      "changed": 20393,
+      "price_unchanged_locations_changed": 18243,
+      "price_unchanged_prior_location_known": 19437,
+      "distinct_location_codes": 447
+    },
+    "11": {
+      "rows": 202955,
+      "with_unambiguous_prior_location": 25495,
+      "changed": 23766,
+      "price_unchanged_locations_changed": 21240,
+      "price_unchanged_prior_location_known": 22769,
+      "distinct_location_codes": 516
+    },
+    "12": {
+      "rows": 181420,
+      "with_unambiguous_prior_location": 24429,
+      "changed": 22635,
+      "price_unchanged_locations_changed": 20191,
+      "price_unchanged_prior_location_known": 21796,
+      "distinct_location_codes": 473
+    }
+  },
+  "source": {
+    "train": {
+      "raw_location_equals_cached": true,
+      "queries": 95040,
+      "query_text_changes_within_group_count": 0,
+      "searches_all_rows_same_location_code": 95040,
+      "multirow_searches": 94404,
+      "multirow_searches_one_location": 94404
+    },
+    "test": {
+      "raw_location_equals_cached": true,
+      "queries": 29368,
+      "query_text_changes_within_group_count": 0,
+      "searches_all_rows_same_location_code": 29368,
+      "multirow_searches": 29178,
+      "multirow_searches_one_location": 29178
+    }
+  }
+}

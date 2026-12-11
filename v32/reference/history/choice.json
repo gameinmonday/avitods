@@ -1,0 +1,23 @@
+{
+  "primary": "conditional_history",
+  "control": "budget_only",
+  "features": [
+    "context_reversion",
+    "query_affinity",
+    "context_stable_reversion",
+    "context_day_momentum",
+    "price_to_budget",
+    "price_to_budget_seen",
+    "confirmed_price_move",
+    "location_changed"
+  ],
+  "state": "Exact listing, normalized query whitespace and case. Only strictly prior dates are published to the archive. Score by the relative pCTR rank of previous impressions; current pCTR and historic list ranks use only available impression features. No target enters the feature state.",
+  "schedule": "Predict D0–D2 at V30 for the learned branch. D3 fits only D0,D1; D4 fits only D0,D1,D2. Production fits D0–4; input can include observations from already completed test dates. First test day 8 follows last training day 4.",
+  "linear_temperature": 0.8,
+  "prior_l2": 45.0,
+  "shrink_fit": 0.35,
+  "score_cap": 0.15,
+  "control_formula": "0.18*change in proximity to buyer's historical median budget, plus .30 x this term if the exact listing was viewed previously. Log price moves outside [1/2,2] and conflicting historical prices do not enter.",
+  "evidence": "current minus archived changes are measured using only prior dates. Compare D3,D4, their pooled V11-weighted and unweighted differences vs V30. Require D3,D4 and weighted late above zero; report uncertainty irrespective of pass.",
+  "sha256": "209d6548b106f5cae9c35bff647c715b246c3aa842b96abb0c8eb71e3090f554"
+}

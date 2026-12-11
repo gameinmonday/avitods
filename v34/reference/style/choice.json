@@ -1,0 +1,16 @@
+{
+  "primary": "style",
+  "categories": [
+    5,
+    27,
+    29
+  ],
+  "prior": "Earlier filters compared generic number relevance, product attributes and explicit gender. This experiment parses the typed size and nearby alternatives/intervals.",
+  "inputs": "Current query, title, search category only. No actions, prices, inferred gender of the buyer, past or future impressions.",
+  "size": "Compare requested and stated size in shared units. Alternative lists retain stated sizes. Short explicit dash intervals include intermediate conventional sizes. Size overlap +.30; gap of one step -.16, bigger gap -.45. Child height one-size larger -.10 vs one-size smaller -.21. Unknown=0.",
+  "gender": "Both sides explicitly state a unique garment gender: +.055 if equal, -.21 on conflict. A unisex, missing or multi-gender description passes.",
+  "system": "Compare default local, RU, EU, UK and US only within matching systems, except RU with unmarked local sizes. No cross-system conversions, no age-height mapping. Ignore ambiguous multi-system listings. Same adult/cat inference and recognized product family required for ambiguous numbers.",
+  "controls": "literal = untyped numeric identity +.30/-.45 when both mention plausible numbers; sizes = all size rules alone; gender = explicit apparel gender alone. All fixed before scoring.",
+  "gate": "Positive pooled early, D3 and D4, 3 or more D3 folds and positive V11 pooled/late.",
+  "sha256": "67bcdd77395b1a8f24dd0442c8fc32be0135103d7aeccae8bd2ee8d85a2391ab"
+}

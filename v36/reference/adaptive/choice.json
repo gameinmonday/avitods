@@ -1,0 +1,75 @@
+{
+  "primary": "adaptive",
+  "control": "constant",
+  "base": "V30",
+  "inputs": [
+    "age",
+    "age rank",
+    "price rank",
+    "distance to user price",
+    "user is known",
+    "history count",
+    "category views",
+    "degree of specialization",
+    "last category view hours",
+    "last item view hours",
+    "item views",
+    "pCTR rank",
+    "V15",
+    "list size",
+    "pCTR relative spread",
+    "time to neighbor",
+    "time density",
+    "time-price collision",
+    "title similarity",
+    "relative price gap",
+    "coverage"
+  ],
+  "layers": [
+    21,
+    8,
+    3
+  ],
+  "signals": [
+    "bulk",
+    "revisit",
+    "fresh"
+  ],
+  "seeds": [
+    3607,
+    3608,
+    3609
+  ],
+  "target": "Normalized linear gains within each query. Softmax score scale first fit as log-linear nuisance from search length, relative pCTR spread and mean pCTR. Then optimize query cross entropy with model residual damped by L2 on predicted signal contributions, upweight by sqrt query odds.",
+  "design": "Only change three additive corrections, by at most 45 percent. Residual exactly zero outside existing support. Constant control learned in the identical likelihood; scale is ignored at prediction. D0 and D1 unchanged.",
+  "epochs": 12,
+  "batch": 256,
+  "lr": 0.006,
+  "l2": 0.12,
+  "deployment": 0.5,
+  "schedule": {
+    "0": [],
+    "1": [],
+    "2": [
+      0
+    ],
+    "3": [
+      0,
+      1
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "gate": "Check both late dates vs V30, at least 3/5 folds, positive shifted late and pooled, consistency across D2–4 before considering release. No checkpoint selection.",
+  "sha256": "e1cd1440f427f67fd57e55287c9fb70f2e9a289f1a5e1b5591b4a27f74619022"
+}

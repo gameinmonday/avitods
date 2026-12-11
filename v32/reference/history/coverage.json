@@ -1,0 +1,202 @@
+[
+  {
+    "day": 0,
+    "part": "train",
+    "n": 696351,
+    "seen_item": 0,
+    "seen_query_item": 0,
+    "seen_query_item_multiple_days": 0,
+    "nonzero": {
+      "context_reversion": 0,
+      "query_affinity": 0,
+      "context_stable_reversion": 0,
+      "context_day_momentum": 0,
+      "price_to_budget": 0,
+      "price_to_budget_seen": 0,
+      "confirmed_price_move": 0,
+      "location_changed": 0
+    },
+    "nonzero_any": 0,
+    "max_prior_day": null
+  },
+  {
+    "day": 1,
+    "part": "train",
+    "n": 650481,
+    "seen_item": 35256,
+    "seen_query_item": 9789,
+    "seen_query_item_multiple_days": 0,
+    "nonzero": {
+      "context_reversion": 9256,
+      "query_affinity": 2419,
+      "context_stable_reversion": 5029,
+      "context_day_momentum": 0,
+      "price_to_budget": 378,
+      "price_to_budget_seen": 2,
+      "confirmed_price_move": 761,
+      "location_changed": 22868
+    },
+    "nonzero_any": 29019,
+    "max_prior_day": 0
+  },
+  {
+    "day": 2,
+    "part": "train",
+    "n": 618995,
+    "seen_item": 49754,
+    "seen_query_item": 11431,
+    "seen_query_item_multiple_days": 2020,
+    "nonzero": {
+      "context_reversion": 10697,
+      "query_affinity": 3201,
+      "context_stable_reversion": 4469,
+      "context_day_momentum": 1905,
+      "price_to_budget": 1020,
+      "price_to_budget_seen": 14,
+      "confirmed_price_move": 1776,
+      "location_changed": 37282
+    },
+    "nonzero_any": 42669,
+    "max_prior_day": 1
+  },
+  {
+    "day": 3,
+    "part": "train",
+    "n": 628634,
+    "seen_item": 66342,
+    "seen_query_item": 14840,
+    "seen_query_item_multiple_days": 3256,
+    "nonzero": {
+      "context_reversion": 14219,
+      "query_affinity": 4905,
+      "context_stable_reversion": 5462,
+      "context_day_momentum": 3125,
+      "price_to_budget": 1425,
+      "price_to_budget_seen": 10,
+      "confirmed_price_move": 2887,
+      "location_changed": 50568
+    },
+    "nonzero_any": 57198,
+    "max_prior_day": 2
+  },
+  {
+    "day": 4,
+    "part": "train",
+    "n": 646811,
+    "seen_item": 88997,
+    "seen_query_item": 22256,
+    "seen_query_item_multiple_days": 6647,
+    "nonzero": {
+      "context_reversion": 21460,
+      "query_affinity": 10181,
+      "context_stable_reversion": 9949,
+      "context_day_momentum": 6436,
+      "price_to_budget": 2698,
+      "price_to_budget_seen": 25,
+      "confirmed_price_move": 5121,
+      "location_changed": 66625
+    },
+    "nonzero_any": 77302,
+    "max_prior_day": 3
+  },
+  {
+    "day": 8,
+    "part": "test",
+    "n": 198917,
+    "seen_item": 25813,
+    "seen_query_item": 5218,
+    "seen_query_item_multiple_days": 1517,
+    "nonzero": {
+      "context_reversion": 5031,
+      "query_affinity": 2645,
+      "context_stable_reversion": 2160,
+      "context_day_momentum": 1480,
+      "price_to_budget": 1693,
+      "price_to_budget_seen": 27,
+      "confirmed_price_move": 2983,
+      "location_changed": 19944
+    },
+    "nonzero_any": 22698,
+    "max_prior_day": 4
+  },
+  {
+    "day": 9,
+    "part": "test",
+    "n": 206947,
+    "seen_item": 26709,
+    "seen_query_item": 5119,
+    "seen_query_item_multiple_days": 1174,
+    "nonzero": {
+      "context_reversion": 4917,
+      "query_affinity": 2404,
+      "context_stable_reversion": 1729,
+      "context_day_momentum": 1143,
+      "price_to_budget": 1613,
+      "price_to_budget_seen": 7,
+      "confirmed_price_move": 2742,
+      "location_changed": 22109
+    },
+    "nonzero_any": 23962,
+    "max_prior_day": 8
+  },
+  {
+    "day": 10,
+    "part": "test",
+    "n": 189393,
+    "seen_item": 23958,
+    "seen_query_item": 4421,
+    "seen_query_item_multiple_days": 1103,
+    "nonzero": {
+      "context_reversion": 4223,
+      "query_affinity": 2054,
+      "context_stable_reversion": 1590,
+      "context_day_momentum": 1071,
+      "price_to_budget": 1262,
+      "price_to_budget_seen": 11,
+      "confirmed_price_move": 2267,
+      "location_changed": 20393
+    },
+    "nonzero_any": 21730,
+    "max_prior_day": 9
+  },
+  {
+    "day": 11,
+    "part": "test",
+    "n": 202955,
+    "seen_item": 27903,
+    "seen_query_item": 5841,
+    "seen_query_item_multiple_days": 1567,
+    "nonzero": {
+      "context_reversion": 5604,
+      "query_affinity": 2591,
+      "context_stable_reversion": 2171,
+      "context_day_momentum": 1522,
+      "price_to_budget": 1373,
+      "price_to_budget_seen": 6,
+      "confirmed_price_move": 2649,
+      "location_changed": 23766
+    },
+    "nonzero_any": 25569,
+    "max_prior_day": 10
+  },
+  {
+    "day": 12,
+    "part": "test",
+    "n": 181420,
+    "seen_item": 26412,
+    "seen_query_item": 5396,
+    "seen_query_item_multiple_days": 1487,
+    "nonzero": {
+      "context_reversion": 5122,
+      "query_affinity": 2320,
+      "context_stable_reversion": 1981,
+      "context_day_momentum": 1452,
+      "price_to_budget": 1192,
+      "price_to_budget_seen": 5,
+      "confirmed_price_move": 2477,
+      "location_changed": 22635
+    },
+    "nonzero_any": 24156,
+    "max_prior_day": 11
+  }
+]

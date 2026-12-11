@@ -1,0 +1,30 @@
+{
+  "qualified": false,
+  "coverage": {
+    "0": {
+      "peer": 4507,
+      "earlier": 96,
+      "intent": 4516
+    },
+    "1": {
+      "peer": 4551,
+      "earlier": 78,
+      "intent": 4561
+    },
+    "2": {
+      "peer": 4061,
+      "earlier": 64,
+      "intent": 4071
+    },
+    "3": {
+      "peer": 4139,
+      "earlier": 65,
+      "intent": 4150
+    },
+    "4": {
+      "peer": 4433,
+      "earlier": 83,
+      "intent": 4445
+    }
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "by_day": {
+    "0": {
+      "eligible": 6577,
+      "scope": 1822,
+      "requested_size": 443,
+      "comparable_size": 437,
+      "size_match": 435,
+      "size_conflict": 303,
+      "comparable_gender": 498,
+      "height": 147,
+      "local_shoe": 97,
+      "local_garment": 174,
+      "alpha": 17,
+      "age": 2,
+      "eu_shoe": 0,
+      "us_shoe": 0,
+      "uk_shoe": 0,
+      "eu_garment": 0,
+      "us_garment": 0,
+      "uk_garment": 0,
+      "nonconstant_correction": 742,
+      "ndcg_changed": 169
+    },
+    "1": {
+      "eligible": 6422,
+      "scope": 1836,
+      "requested_size": 576,
+      "comparable_size": 569,
+      "size_match": 561,
+      "size_conflict": 429,
+      "comparable_gender": 632,
+      "height": 233,
+      "local_shoe": 118,
+      "local_garment": 179,
+      "alpha": 31,
+      "age": 8,
+      "eu_shoe": 0,
+      "us_shoe": 0,
+      "uk_shoe": 0,
+      "eu_garment": 0,
+      "us_garment": 0,
+      "uk_garment": 0,
+      "nonconstant_correction": 883,
+      "ndcg_changed": 271
+    },
+    "2": {
+      "eligible": 5958,
+      "scope": 1938,
+      "requested_size": 444,
+      "comparable_size": 439,
+      "size_match": 430,
+      "size_conflict": 318,
+      "comparable_gender": 578,
+      "height": 210,
+      "local_shoe": 108,
+      "local_garment": 91,
+      "alpha": 27,
+      "age": 8,
+      "eu_shoe": 0,
+      "us_shoe": 0,
+      "uk_shoe": 0,
+      "eu_garment": 0,
+      "us_garment": 0,
+      "uk_garment": 0,
+      "nonconstant_correction": 778,
+      "ndcg_changed": 180
+    },
+    "3": {
+      "eligible": 5938,
+      "scope": 1636,
+      "requested_size": 387,
+      "comparable_size": 384,
+      "size_match": 383,
+      "size_conflict": 296,
+      "comparable_gender": 423,
+      "height": 91,
+      "local_shoe": 98,
+      "local_garment": 182,
+      "alpha": 13,
+      "age": 0,
+      "eu_shoe": 0,
+      "us_shoe": 1,
+      "uk_shoe": 0,
+      "eu_garment": 0,
+      "us_garment": 0,
+      "uk_garment": 0,
+      "nonconstant_correction": 640,
+      "ndcg_changed": 172
+    },
+    "4": {
+      "eligible": 6397,
+      "scope": 1945,
+      "requested_size": 554,
+      "comparable_size": 552,
+      "size_match": 547,
+      "size_conflict": 401,
+      "comparable_gender": 633,
+      "height": 190,
+      "local_shoe": 156,
+      "local_garment": 195,
+      "alpha": 11,
+      "age": 0,
+      "eu_shoe": 0,
+      "us_shoe": 0,
+      "uk_shoe": 0,
+      "eu_garment": 0,
+      "us_garment": 0,
+      "uk_garment": 0,
+      "nonconstant_correction": 939,
+      "ndcg_changed": 227
+    },
+    "all": {
+      "eligible": 31292,
+      "scope": 9177,
+      "requested_size": 2404,
+      "comparable_size": 2381,
+      "size_match": 2356,
+      "size_conflict": 1747,
+      "comparable_gender": 2764,
+      "height": 871,
+      "local_shoe": 577,
+      "local_garment": 821,
+      "alpha": 99,
+      "age": 18,
+      "eu_shoe": 0,
+      "us_shoe": 1,
+      "uk_shoe": 0,
+      "eu_garment": 0,
+      "us_garment": 0,
+      "uk_garment": 0,
+      "nonconstant_correction": 3982,
+      "ndcg_changed": 1019
+    }
+  },
+  "query_sizes": {
+    "local_garment": {
+      "min": 32.0,
+      "max": 72.0,
+      "top": [
+        [
+          48.0,
+          236
+        ],
+        [
+          50.0,
+          230
+        ],
+        [
+          46.0,
+          172
+        ],
+        [
+          52.0,
+          144
+        ],
+        [
+          44.0,
+          108
+        ],
+        [
+          54.0,
+          97
+        ]
+      ],
+      "multiple": 362,
+      "single": 529
+    },
+    "local_shoe": {
+      "min": 20.0,
+      "max": 50.0,
+      "top": [
+        [
+          38.0,
+          92
+        ],
+        [
+          37.0,
+          58
+        ],
+        [
+          41.0,
+          51
+        ],
+        [
+          39.0,
+          49
+        ],
+        [
+          50.0,
+          48
+        ],
+        [
+          40.0,
+          46
+        ]
+      ],
+      "multiple": 72,
+      "single": 610
+    },
+    "height": {
+      "min": 56.0,
+      "max": 182.0,
+      "top": [
+        [
+          98.0,
+          131
+        ],
+        [
+          104.0,
+          121
+        ],
+        [
+          116.0,
+          101
+        ],
+        [
+          128.0,
+          78
+        ],
+        [
+          92.0,
+          77
+        ],
+        [
+          122.0,
+          68
+        ]
+      ],
+      "multiple": 175,
+      "single": 703
+    },
+    "alpha": {
+      "min": 1,
+      "max": 8,
+      "top": [
+        [
+          3,
+          31
+        ],
+        [
+          4,
+          29
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          5,
+          21
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "multiple": 12,
+      "single": 91
+    },
+    "age": {
+      "min": 6,
+      "max": 156,
+      "top": [
+        [
+          108,
+          4
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          60,
+          2
+        ],
+        [
+          156,
+          1
+        ]
+      ],
+      "multiple": 0,
+      "single": 19
+    },
+    "us_shoe": {
+      "min": 1.0,
+      "max": 11.0,
+      "top": [
+        [
+          1.0,
+          1
+        ],
+        [
+          11.0,
+          1
+        ]
+      ],
+      "multiple": 1,
+      "single": 0
+    },
+    "us_garment": {
+      "min": 1.0,
+      "max": 11.0,
+      "top": [
+        [
+          1.0,
+          1
+        ],
+        [
+          11.0,
+          1
+        ]
+      ],
+      "multiple": 1,
+      "single": 0
+    }
+  }
+}
