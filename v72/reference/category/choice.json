@@ -1,0 +1,43 @@
+{
+  "primary": "pooled",
+  "motivation": "Absolute component quality differs by content and the V71 overall cost of dropping models did not transfer. Estimate only the part of model disagreement orthogonal to the V67 ordering scores. Use category-specific deviations with partial pooling.",
+  "schedule": {
+    "0": [],
+    "1": [],
+    "2": [
+      0
+    ],
+    "3": [
+      0,
+      1
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "inputs": [
+    "old_lightgbm",
+    "old_neural",
+    "deepsets",
+    "pctr_teacher",
+    "sparse",
+    "vechistory",
+    "veclambda",
+    "hard16",
+    "micro",
+    "pctr"
+  ],
+  "fit": "Normalized target/IDCG multinomial loss over active slates. Temperature 0.65 on frozen V67. Global ridge 800 and category ridge 160 on standardized expert residuals. Unrepresented categories retain only global corrections. D0–D1 keep V67.",
+  "controls": "Category deviation alone and global effects alone. Score change limited to +/-0.14 after damping by .30.",
+  "gate": "D2, D3 with >=3 positive folds, D4 and aggregate and weighted late and pooled positive vs V67.",
+  "sha256": "19c2d7a54461ac8d86b9d796e5cbf14feae351541e6e0a66db91b91f363f9db6"
+}

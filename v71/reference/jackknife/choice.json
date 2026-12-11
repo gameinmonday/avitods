@@ -1,0 +1,30 @@
+{
+  "primary": "jackknife",
+  "history": {
+    "0": [],
+    "1": [],
+    "2": [
+      0
+    ],
+    "3": [
+      0,
+      1
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "early": "Model contribution estimated on held-out historical predictions by the loss of dropping its score in V68. The V68 control is V59. Use only feedback with one extra intervening date. V67 micro-models and all trained contextual models are frozen. Recompute V3, the 99/1 blend, V12 and V67 cutoff for the perturbed mixture.",
+  "rule": "Compute paired cost and standard error per expert; shrink historical point estimates with noise level .0015. Log weight shift by .10 times centered clipped contribution divided by .001. Controls use later-like odds and more damping.",
+  "gate": "Require positive D2, D3 (>=3/5), D4, raw and shifted pooled and late vs V67 mean_cutoff.",
+  "sha256": "75f52c14316db1c1b2eebfd5c0df59571303678cbf0fd097906388946e201009"
+}

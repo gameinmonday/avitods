@@ -1,0 +1,38 @@
+[
+  {
+    "day": 3,
+    "new_seed_share": 0.5,
+    "shortlist_rows": 283174,
+    "hard16_max_error": 1.7763568394002505e-15,
+    "hard16_top10_item_differences": 0,
+    "v3_max_error": 8.881784197001252e-16,
+    "v3_top10_item_differences": 0
+  },
+  {
+    "day": 3,
+    "new_seed_share": 1.0,
+    "shortlist_rows": 283174,
+    "hard16_max_error": 1.7763568394002505e-15,
+    "hard16_top10_item_differences": 0,
+    "v3_max_error": 8.881784197001252e-16,
+    "v3_top10_item_differences": 0
+  },
+  {
+    "day": 4,
+    "new_seed_share": 0.5,
+    "shortlist_rows": 294401,
+    "hard16_max_error": 1.3322676295501878e-15,
+    "hard16_top10_item_differences": 0,
+    "v3_max_error": 8.881784197001252e-16,
+    "v3_top10_item_differences": 0
+  },
+  {
+    "day": 4,
+    "new_seed_share": 1.0,
+    "shortlist_rows": 294401,
+    "hard16_max_error": 1.7763568394002505e-15,
+    "hard16_top10_item_differences": 0,
+    "v3_max_error": 8.881784197001252e-16,
+    "v3_top10_item_differences": 0
+  }
+]

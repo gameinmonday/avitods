@@ -1,0 +1,25 @@
+{
+  "prior_packed_sha256": "5d966ccca5b5c08cf8e87778cb68c67b25cfb45912a4cbd5de6ebece8a927a9f",
+  "prior_scores_sha256": "1f93005f0677d45425410dc34740a560a50f9c04e01c5c89d731615230c90c2a",
+  "coverage": {
+    "matched_rows": 50600,
+    "sources": 1636,
+    "affected_rows": 47341,
+    "changed_searches": 1512,
+    "confirmed_rows": 4467
+  },
+  "changed_scores": 47346,
+  "affected_searches": 1512,
+  "affected_searches_by_day": {
+    "8": 518,
+    "9": 326,
+    "10": 303,
+    "11": 215,
+    "12": 150
+  },
+  "changed_top1": 2,
+  "changed_top9_positions": 941,
+  "changed_top10_order": 452,
+  "changed_top10_set": 97,
+  "changed_positions": 1118
+}

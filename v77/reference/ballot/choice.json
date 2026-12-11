@@ -1,0 +1,12 @@
+{
+  "primary": "vote_only",
+  "controls": [
+    "both",
+    "mixture_only",
+    "fixed_hard",
+    "full"
+  ],
+  "procedure": "Use V74 alternate hash on all 5 out-of-fold days. Main keeps original V67 scores and changes only one ballot out of eight, averaging the two raw sparse logits before deciding its sign. Both requires agreement for that ballot. Diagnostic controls change the V3 score but freeze original ballots, change only the 7 expert mixture without remapping hard16 and finally change everything as in V74.",
+  "gate": "Positive early, D3 (at least 3 folds), D4 and all and late unweighted and reweighted vs V67. Other controls separate the changes and are diagnostic.",
+  "sha256": "252cd84fb220bd1c0671561f3f9ead9573800dc74b91ffbb6cdeacace8777a74"
+}

@@ -1,6 +1,7 @@
-"""Build the V45, V59 or V67 submission from original CSVs and frozen release recipes.
+"""Build the V45, V59, V67 or V79 submission from original CSVs and frozen release recipes.
 
 Examples (from the released repository):
+  python -m v45.reproduce --version 79 --data-dir data --work-dir ../v79-clean
   python -m v45.reproduce --version 67 --data-dir data --work-dir ../v67-clean
   python -m v45.reproduce --version 59 --data-dir data --work-dir ../v59-clean
   python -m v45.reproduce --version 59 --audit-tiny --data-dir data --work-dir ../v59-audit
@@ -94,7 +95,7 @@ def render(cmd):
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--version",choices=["45","59","67"],default="45",help="Submission recipe to build (default 45).")
+    ap.add_argument("--version",choices=["45","59","67","79"],default="45",help="Submission recipe to build (default 45).")
     ap.add_argument("--audit-tiny",action="store_true",help="Also train V6 from scratch and compare forecasts. Export still uses the original V6 checkpoint.")
     ap.add_argument("--source",type=Path,default=ROOT,help="Release Git checkout or extracted release source including v45/reference.")
     ap.add_argument("--data-dir",type=Path,help="Directory with the three original competition inputs. Default: SOURCE/data.")
@@ -111,11 +112,12 @@ def main():
     components=component_paths(src)
     missing=[str(path) for path in raw.values() if not path.is_file()]
     release="v"+args.version
-    outputs={"v45":"catalog/catalog","v59":"rediscovery/affordable","v67":"vote/mean_cutoff"}
+    outputs={"v45":"catalog/catalog","v59":"rediscovery/affordable","v67":"vote/mean_cutoff","v79":"price_anchor/recent_budget"}
     reference=release+"/reference/"+outputs[release]+"/export.json"
-    extra=["v58/reference/reach/choice.json","v59/reference/rediscovery/choice.json",reference] if release in ("v59","v67") else []
-    if release=="v67":
+    extra=["v58/reference/reach/choice.json","v59/reference/rediscovery/choice.json",reference] if release in ("v59","v67","v79") else []
+    if release in ("v67","v79"):
         extra.extend(["v67/reference/vote/choice.json","v67/reference/vote/seed67031.pt","v67/reference/vote/seed67049.pt"])
+    if release=="v79":extra.append("v79/reference/price_anchor/choice.json")
     if not reuse:extra.append("v6/reference/tiny.pt")
     if args.audit_tiny and reuse:ap.error("--audit-tiny requires the full build mode")
     missing.extend(str(src/name) for name in FROZEN+extra if not (src/name).is_file())
@@ -127,7 +129,7 @@ def main():
     plan={"mode":"reuse explicit components" if reuse else "train V3, use published V6 weights, build V9 phrase features",
           "commands":list(map(render,commands)),"reference_python":"3.12","current_python":sys.version.split()[0],
           "packages":pkgs,"g++":shutil.which("g++"),"missing_files":missing,
-          "frozen_upper_layers":["V6 tiny.pt","V22 production.pt","V24 fitted coefficients","V27 five routing classifiers"]+(["V67 two additional V6 networks"] if release=="v67" else []),
+          "frozen_upper_layers":["V6 tiny.pt","V22 production.pt","V24 fitted coefficients","V27 five routing classifiers"]+(["V67 two additional V6 networks"] if release in ("v67","v79") else []),
           "components_source":str(cache) if reuse else None,
           "destination":str(args.work_dir.resolve()) if args.work_dir else "a new persistent version-specific build directory",
           "external_asset":None if reuse else str(args.navec or "Navec archive via original SHA-256-verified downloader"),

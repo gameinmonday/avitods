@@ -1,0 +1,14 @@
+{
+  "stage": "0a",
+  "training_days": [
+    0
+  ],
+  "evaluation": [
+    "0a"
+  ],
+  "seconds": 4.85,
+  "max_rss_MiB": 367.4,
+  "seed": 2804202129,
+  "original_source": "1f4dfc3fa8878e8463cdd117525e611d1c474d4ba72603d9196ce7570725be1c",
+  "seeded_source": "d8a3268bd18991ca620354fcc26391ba1aa3ddd839a31d3385bf8c0e1ee6b987"
+}

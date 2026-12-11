@@ -1,0 +1,9 @@
+{
+  "primary": "utility",
+  "anchor": "V67",
+  "probability_model": "First draw one of the three V6 networks uniformly for a whole slate, then draw each item outcome independently from its P0, P1, P3. Exact dynamic programming of (#open including contacts, #contact) truncated at 10 on the other items. Enumerate the 9 joint outcomes of the compared pair. A zero ideal has zero difference.",
+  "action": "Only when V67 does not exchange rank 10, compare 10 with ranks 11 and 12. At least five V3 votes, unique untied V12 endpoints and gap <=0.25. Require 2/3 networks and ensemble-average normalized expected gain ratio at least 1.07. Choose largest positive expected difference. Carry all later V59 adjustments intact.",
+  "controls": "Use the same decision with unnormalized expected target, and require 6 ballots for the exact rule.",
+  "gate": "Positive early, D3 (3/5 folds) and D4, upper and lower time blocks positive under original and shifted weights.",
+  "sha256": "980a722a88d260e1d844676fae82a307b9c677c8b878705afdbe5f230c7d08ed"
+}

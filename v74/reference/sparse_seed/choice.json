@@ -1,0 +1,42 @@
+{
+  "primary": "hash_ensemble",
+  "methods": [
+    "hash_ensemble",
+    "hash_only",
+    "hash_ensemble_full"
+  ],
+  "hash": "XOR the unfinalized hash with 0xA724BA91 before the original avalanche. Both signed sparse spaces (2^14 tabular and 2^19 lexical) keep original width.",
+  "seed": 2804202129,
+  "schedule": {
+    "0": "Keep V67 except full-history diagnostic fitted on the complementary half of whole day-0 queries.",
+    "1": "Keep V67 except full-history diagnostic fitted on day 0.",
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      0,
+      1,
+      2
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "fit": "Active complete historical slates, IDCG-normalized conditional softmax, original ridge 3/12, 45 L-BFGS iterations. Held dates excluded before selecting labels or positive searches.",
+  "mix": "Two raw logits averaged 50/50 within the single sparse expert, then within-query standardization and original fold-specific V2 weights. hash_only entirely replaces the original sparse logit.",
+  "upstream": "Keep frozen hard16 model and proxy-selected top16, remap raw within-shortlist scores to the NEW V2 anchor mean and scale. Recompute V3, original 1% tiny mixture, fixed V12 text, and V67 boundary swap. The sparse expert gets one updated ballot and the hard16 ballot is likewise refreshed. V59 contextual residuals stay fixed.",
+  "stability": "Require positive D2,D3,D4, 3/5 D3 folds, raw and V11-reweighted all and late positive vs V67. Single predeclared seed and blend share.",
+  "refit_sha256": "098345cb389ea166c99397b2e65eae2865ec5671d79d1d69aa689e2c9079b184",
+  "reference_cpp_sha256": "1f4dfc3fa8878e8463cdd117525e611d1c474d4ba72603d9196ce7570725be1c",
+  "sha256": "d05cf8f47123b9d098fc652925536c02f47076398bcd4eeed3e96720ccda3b28"
+}

@@ -1,0 +1,35 @@
+{
+  "primary": "related",
+  "schedule": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      0,
+      1,
+      2
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "idea": "V59 recognizes listings previously seen at other search locations. Split those locations by how often their distinct listing catalogues overlapped on earlier dates. This estimates audience overlap, not physical distance.",
+  "fit": "Binary listing x search-location incidence from the training archive only. Ignore items shown at more than 10 locations. Use observed overlap vs expectation from marginal rates for pairs of distinct locations. Subtract candidate item from both marginals and intersection and total before lookup. Shrink by 5 common items. Ignore the exact location of the current search.",
+  "rule": "Average bounded lift over external locations. Apply +/-0.075 to unseen items. Controls invert the effect and keep only negative effects.",
+  "gate": "D1-2 pooled, D3 (>=3/5 folds), D4, all and late raw and shifted positive vs V67.",
+  "sha256": "a56bde2d070e3d4862f751f3d960e3e621f28e1f540c219a1ff506ed6d4bd5fd"
+}

@@ -1,0 +1,14 @@
+{
+  "supported": {
+    "rows": 19,
+    "slates": 13
+  },
+  "adjacent": {
+    "rows": 33,
+    "slates": 25
+  },
+  "extended": {
+    "rows": 939,
+    "slates": 139
+  }
+}

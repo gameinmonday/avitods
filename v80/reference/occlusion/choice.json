@@ -1,0 +1,8 @@
+{
+  "primary": "supported",
+  "hypothesis": "An unrelated intermediate search can obscure the earlier impression in V21. Search within comparable contexts first and only then take the most recent strictly earlier occurrence. This is a repeated impression proxy and does not identify the buyer.",
+  "selection": "Exact day, item, search location, positive number of 7-day views, category views, median and item view count. Include only previously unviewed items. Require a strictly positive interval of 2s to one hour and 2 other listings with same previous search and time gap to within 20s. Only correct listings missed by V20.",
+  "scale": "Apply V21 at 75 percent to new supported matches alone. Controls drop the support criterion, or add up to 4h of further history at reduced weight.",
+  "gate": "D0-2 pooled, D3 (3/5 folds), D4, raw and shifted late and all positive vs V67.",
+  "sha256": "cb5e57f74572069ce90fd1a682d82ae5fa689d50950c88464a6cdd2b5c250186"
+}

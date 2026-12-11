@@ -1,0 +1,9 @@
+{
+  "pairs": 3163,
+  "different": 33,
+  "searches": {
+    "utility": 203,
+    "linear": 188,
+    "strict": 41
+  }
+}

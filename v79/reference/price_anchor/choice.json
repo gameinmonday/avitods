@@ -1,0 +1,14 @@
+{
+  "primary": "recent_budget",
+  "controls": [
+    "confirmed_last",
+    "without_decay"
+  ],
+  "anchor": "V67 mean_cutoff, reconstructed using v72.category.baseline.",
+  "hypothesis": "When a buyer has recently inspected a listing at a price away from their seven-day median, the latest visible inspected listing may better explain the price of the next unseen substitute. Prices used for inspected listings are their currently shown prices; their actual historical prices are unavailable.",
+  "history": "Use only originally supplied pre-show history in each single query. Match a buyer logical category by equal user_logcat_views_7d, user_logcat_hours_since_view and user_logcat_median_view_price_7d in that search. At least two category views, positive prices and nonnegative known hours; offers receiving any correction must themselves have no prior view. Select the least elapsed time among viewed peers and average log price if times tie.",
+  "equation": "K(p,c)=exp(-abs(log(p/c))/.55); correction=.13*(K(p,L)-K(p,M))*min(1,(n_views-1)/3)*min(1,abs(log(L/M))/.45)*exp(-hours_to_L/168)*exp(-max(hours_to_L-hours_to_last_logcat,0)/48). L is latest seen peer price, M is the supplied historical category median.",
+  "controls_rule": "confirmed_last additionally requires abs(hours_to_L-hours_to_last_logcat)<=1 minute; without_decay omits both time-decay multipliers. No fitted parameters, predictions before candidate metrics.",
+  "gate": "Primary: positive early D0-2 pooled gain, positive D3 and D4, at least 3/5 winning D3 folds, positive raw/V11-weighted pooled and late. Controls are diagnostic.",
+  "sha256": "1e9167a67e669a35cf6a37d8e7d0e0aaee82c0ec7eaf44ed2d8ca4fb1649f427"
+}

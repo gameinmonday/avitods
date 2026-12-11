@@ -1,0 +1,9 @@
+{
+  "primary": "neighbors",
+  "observations": "V71 and V72 had positive average changes among contact queries despite weaker overall ranking. Use V72 as a vote on one near tie. There are very few contact observations; the measured effect is exploratory.",
+  "interval": "Only two adjacent candidates both in the top ten, <=.09 V67 units; exclude all tied scores. Highest expected contact gain change times DCG difference wins. No future labels in the decision.",
+  "votes": "A category correction large enough to cross the current gap, action probability at least .95x, contact probability at least 1.2x and at least four V3 components preferring the challenger.",
+  "controls": "Relax category vote to positive sign; replay V16 thresholds on ranks 1 and 2 at the final stage with averaged tiny forecasts. D0 and D1 no V72 evidence.",
+  "gate": "D2, D3 at least 3/5 and D4, total and late weighted gains over V67.",
+  "sha256": "5b5e22763c4408bb21ab06713e76ef8c6ca80dce591c02dd0ef9c30243540207"
+}

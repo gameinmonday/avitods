@@ -1,0 +1,42 @@
+{
+  "8": {
+    "rows": 198917,
+    "matched_rows": 16888,
+    "sources": 559,
+    "affected_rows": 15862,
+    "changed_searches": 518,
+    "confirmed_rows": 1535
+  },
+  "9": {
+    "rows": 206947,
+    "matched_rows": 10992,
+    "sources": 354,
+    "affected_rows": 10269,
+    "changed_searches": 326,
+    "confirmed_rows": 663
+  },
+  "10": {
+    "rows": 189393,
+    "matched_rows": 10595,
+    "sources": 333,
+    "affected_rows": 9772,
+    "changed_searches": 303,
+    "confirmed_rows": 933
+  },
+  "11": {
+    "rows": 202955,
+    "matched_rows": 6960,
+    "sources": 225,
+    "affected_rows": 6698,
+    "changed_searches": 215,
+    "confirmed_rows": 680
+  },
+  "12": {
+    "rows": 181420,
+    "matched_rows": 5165,
+    "sources": 165,
+    "affected_rows": 4740,
+    "changed_searches": 150,
+    "confirmed_rows": 656
+  }
+}

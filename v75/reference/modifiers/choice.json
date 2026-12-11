@@ -1,0 +1,35 @@
+{
+  "primary": "modifiers",
+  "schedule": {
+    "0": [],
+    "1": [],
+    "2": [
+      0
+    ],
+    "3": [
+      0,
+      1
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "idea": "A token beyond the query words may identify a version, service or accessory. For each such term contrast mature prior gain/IDCG to expected mass from out-of-sample V67, calibrating temperature on the prior day. Shrink signed effects by expected mass and require at least five observations. Never use the row or its date as training evidence.",
+  "pools": [
+    "global extra term",
+    "within category",
+    "within identical search text"
+  ],
+  "controls": "Global evidence only and query-specific evidence only. Clip to 0.12. D2,D3,D4 positive with 3+ D3 folds and positive late/pooled shifted means to qualify.",
+  "encoding": "Train split only audit uses V31 equality identifiers (no fit or vocabulary frequency filtering). A test deployment would require one train-test vocabulary.",
+  "sha256": "d918a93d23380f810125da10af56616bc0734149fbc163f7faf2eabc32f0c162"
+}

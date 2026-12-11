@@ -1,0 +1,15 @@
+{
+  "hash_collisions": {
+    "sample": "distinct observed query-token/title-token pairs (tag 10) in the first 20000 day-0 impressions in fold2/train",
+    "keys": 88757,
+    "original_colliding_pairs": 7452,
+    "new_colliding_pairs": 7544,
+    "pairs_colliding_in_both": 2
+  },
+  "original_day2_replay": {
+    "rows": 618995,
+    "bit_identical": true,
+    "max_abs_logit_error": 0.0,
+    "mean_abs_logit_error": 0.0
+  }
+}
