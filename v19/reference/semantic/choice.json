@@ -1,0 +1,10 @@
+{
+  "anchor": "Released V15 metric cutoff decisions, cap from the frozen V15 choice.json.",
+  "feature": "Category 10 only. Detect one named vehicle or one explicit make plus component. Resolve Russian and Latin aliases, chassis codes and generations. Exact vehicle fitment must match a requested component if recognizable. Explicit different model, make or stated generation is negative evidence; unknown stays neutral. Wheel/tire queries excluded.",
+  "exchange": "One pair per query. Upper candidate has explicit conflicting fitment. Lower has corroborated fitment. Consider upper ranks 1–10 and lower up to 3 positions below. Maximum V15 score gap 0.40. First eligible upper then nearest eligible lower. Skip score ties at either endpoint.",
+  "validation": "Single preset on all historical splits, no training or retrospective grid. Require pooled early lift and two early day wins, then D3 lift and three of five positive query folds. D4 is a final descriptive audit.",
+  "code_sha256": {
+    "semantic.py": "c2ef4a57030e4ef7764d77cb1efc00121bbb5f8f1dfb68e67f2bfc4a13e049ee",
+    "semantic_fitment.py": "4e75b7c52c0d67796f3d12a4651e301d58d5a1e5669f01895e47eac2bc309e2e"
+  }
+}

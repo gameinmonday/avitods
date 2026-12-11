@@ -1,0 +1,20 @@
+{
+  "name": "within_day_item_last_pctr",
+  "features": [
+    "raw_change",
+    "raw_magnitude",
+    "rank_change",
+    "rank_magnitude",
+    "raw_fast",
+    "rank_fast",
+    "raw_user",
+    "rank_user",
+    "raw_burst",
+    "rank_burst"
+  ],
+  "clock": "Separate item/day state. Last strictly smaller observed item_age_days bucket, source float32 retains ties, including merged original times. All equal-age rows receive identical previous-bucket state. Earlier bucket pCTR/rank averaged. No cross-day carry or previous-group model scores/labels.",
+  "changes": "Current minus previous bucket: clipped raw pCTR logit difference and pCTR percentile difference. Exponential time kernel with 30 minute scale, equality of positive user_views_7d to every row in previous bucket, log cumulative earlier exposure count capped at four.",
+  "train": "Query softmax over normalized linear target/IDCG; complete active queries with at least one earlier impression. Smooth current-only numerical/text nuisance predictors and 10 temporal features. L2 penalties 5 and 20, respectively. Fixed .30 of fitted history term, clipped to ±.25 V15 units.",
+  "windows": "D0,D1 anchor. D2 fit D0. D3 and D4 common model fit D0–1 to preserve 24h maturity and avoid any contact with late labels. Competition test fit D0–4 only.",
+  "release": "Positive individual D2,D3,D4 vs V15, primary V11 shifted late/all positive and at least three winning D3 folds. No tuning on this diagnostic."
+}

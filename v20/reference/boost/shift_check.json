@@ -1,0 +1,167 @@
+{
+  "checks": {
+    "train": {
+      "impressions": 3241272,
+      "queries": 95040,
+      "compressed_pct_mismatches": 0,
+      "pct_transformation": "p' = 0.12 + 0.35*p, with unchanged ties",
+      "interpretation": "Ordinal GBDT inputs and residuals are invariant for a fixed incumbent candidate order. The upstream V15 model was not rescored on synthetic pCTR."
+    },
+    "test": {
+      "impressions": 979632,
+      "queries": 29368,
+      "compressed_pct_mismatches": 0,
+      "pct_transformation": "p' = 0.12 + 0.35*p, with unchanged ties",
+      "interpretation": "Ordinal GBDT inputs and residuals are invariant for a fixed incumbent candidate order. The upstream V15 model was not rescored on synthetic pCTR."
+    }
+  },
+  "profiles": {
+    "0": {
+      "median_within_query_sd": 0.04023660158312167,
+      "spread_of_query_means": 0.09617372560229732
+    },
+    "1": {
+      "median_within_query_sd": 0.04031868163567313,
+      "spread_of_query_means": 0.09595422379587008
+    },
+    "2": {
+      "median_within_query_sd": 0.03983848469008064,
+      "spread_of_query_means": 0.09858849476557635
+    },
+    "3": {
+      "median_within_query_sd": 0.030634051827873068,
+      "spread_of_query_means": 0.09774926526953749
+    },
+    "4": {
+      "median_within_query_sd": 0.025479625562641547,
+      "spread_of_query_means": 0.09919954487821592
+    },
+    "test": {
+      "median_within_query_sd": 0.026050126191602976,
+      "spread_of_query_means": 0.097381075407648
+    }
+  },
+  "original_pctr_sd_threshold_from_days_0_to_2": 0.04011345943789779,
+  "late_subgroups": {
+    "higher_sd": {
+      "n": 2109,
+      "candidate": 0.33848214711699304,
+      "v15": 0.338585282458099,
+      "blend99": 0.3380057102323835,
+      "vs_v15": {
+        "n": 2109,
+        "mean": -0.00010313534110593555,
+        "ci95": [
+          -0.0009986691498661267,
+          0.0007923984676542555
+        ]
+      },
+      "vs_blend99": {
+        "n": 2109,
+        "mean": 0.0004764368846095758,
+        "ci95": [
+          -0.0009329712791837061,
+          0.0018858450484028578
+        ]
+      },
+      "wins": 63,
+      "losses": 75,
+      "weighted_candidate": 0.32015413609203786,
+      "weighted_vs_v15": {
+        "mean": -9.696899579426684e-05,
+        "ci95": [
+          -0.0009856127521703582,
+          0.0007916747605818245
+        ]
+      },
+      "weighted_vs_blend99": {
+        "mean": 0.00040255411887687764,
+        "ci95": [
+          -0.001102423591395746,
+          0.001907531829149501
+        ]
+      }
+    },
+    "lower_sd": {
+      "n": 10226,
+      "candidate": 0.29872525961444907,
+      "v15": 0.2987376085499647,
+      "blend99": 0.2982946785752623,
+      "vs_v15": {
+        "n": 10226,
+        "mean": -1.234893551561659e-05,
+        "ci95": [
+          -0.00041003813612690304,
+          0.00038534026509566983
+        ]
+      },
+      "vs_blend99": {
+        "n": 10226,
+        "mean": 0.00043058103918676855,
+        "ci95": [
+          -0.0002587022775777039,
+          0.001119864355951241
+        ]
+      },
+      "wins": 264,
+      "losses": 281,
+      "weighted_candidate": 0.2890189142417115,
+      "weighted_vs_v15": {
+        "mean": -2.4218371873340712e-05,
+        "ci95": [
+          -0.0004178848617307941,
+          0.00036944811798411264
+        ]
+      },
+      "weighted_vs_blend99": {
+        "mean": 0.00038719206382964525,
+        "ci95": [
+          -0.0003219295091276418,
+          0.0010963136367869322
+        ]
+      }
+    }
+  },
+  "rank_support": {
+    "0": {
+      "all_queries": 20258,
+      "protected_v15_exchanges": 2436,
+      "top1_changes": 0,
+      "top10_order_changes": 0,
+      "top18_membership_preserved": true,
+      "rank_19_and_below_scores_exact": true
+    },
+    "1": {
+      "all_queries": 19048,
+      "protected_v15_exchanges": 2484,
+      "top1_changes": 248,
+      "top10_order_changes": 7482,
+      "top18_membership_preserved": true,
+      "rank_19_and_below_scores_exact": true
+    },
+    "2": {
+      "all_queries": 18349,
+      "protected_v15_exchanges": 2273,
+      "top1_changes": 202,
+      "top10_order_changes": 6383,
+      "top18_membership_preserved": true,
+      "rank_19_and_below_scores_exact": true
+    },
+    "3": {
+      "all_queries": 18301,
+      "protected_v15_exchanges": 2356,
+      "top1_changes": 210,
+      "top10_order_changes": 5715,
+      "top18_membership_preserved": true,
+      "rank_19_and_below_scores_exact": true
+    },
+    "4": {
+      "all_queries": 19084,
+      "protected_v15_exchanges": 2296,
+      "top1_changes": 183,
+      "top10_order_changes": 5515,
+      "top18_membership_preserved": true,
+      "rank_19_and_below_scores_exact": true
+    }
+  }
+}

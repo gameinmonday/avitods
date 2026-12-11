@@ -1,0 +1,103 @@
+{
+  "source_sha256": "6fb8bef32a3501b2f88c71c987cd848afb3ce01199168f311a6e967da9842f14",
+  "primary": "window",
+  "params": {
+    "num_leaves": 7,
+    "learning_rate": 0.05,
+    "lambda_l2": 26.0,
+    "min_data_in_leaf": 240,
+    "max_bin": 63,
+    "bagging_fraction": 1.0,
+    "feature_fraction": 0.9,
+    "seed": 20917,
+    "deterministic": true,
+    "force_col_wise": true,
+    "num_threads": 1,
+    "verbosity": -1,
+    "metric": "None",
+    "feature_pre_filter": false
+  },
+  "num_boost_round": 85,
+  "input_blocks": {
+    "X": [
+      "pctr_pct",
+      "price",
+      "item_age_days",
+      "category",
+      "user_history_present",
+      "user_views_7d",
+      "user_item_views_7d",
+      "user_logcat_views_7d",
+      "user_item_hours_since_view",
+      "user_logcat_view_share_7d",
+      "user_logcat_hours_since_view",
+      "price_vs_user_logcat_median_7d",
+      "query_size",
+      "price_pct",
+      "price_z",
+      "price_group_std",
+      "item_age_days_pct",
+      "item_age_days_z",
+      "location_id_share",
+      "price_share",
+      "user_item_views_7d_any_fraction"
+    ],
+    "text": [
+      "txt_query_words",
+      "txt_title_words",
+      "txt_idf_prefix_query_coverage",
+      "txt_ordered_stem_coverage",
+      "txt_model_coverage",
+      "txt_number_coverage",
+      "txt_trigram_title_precision",
+      "txt_first_query_word_position",
+      "txt_title_new",
+      "txt_title_original",
+      "txt_title_set",
+      "txt_title_parts"
+    ],
+    "pretrained": [
+      "navec_pool_pct",
+      "navec_maxsim_pct",
+      "navec_worst_query_term"
+    ],
+    "latent": [
+      "latent_idf_mean_cos",
+      "latent_worst_query_match"
+    ],
+    "history_context": [
+      "substitute_log_price_gap",
+      "substitute_cheaper_fraction",
+      "viewed_max_title_similarity",
+      "viewed_recency_title_similarity",
+      "viewed_nearest_price_distance",
+      "user_budget_distance_percentile"
+    ],
+    "offer_shape": [
+      "posting_nearest_minutes",
+      "posting_within_hour_log_count",
+      "price_round_digits",
+      "price_nearest_other_log_gap"
+    ]
+  },
+  "derived": [
+    "log_price_vs_semantic_peers",
+    "log_age_vs_semantic_peers",
+    "pctr_vs_semantic_percentile",
+    "price_rank_vs_semantic_percentile",
+    "pctr_vs_recent_view"
+  ],
+  "rank_windows": {
+    "top": 18,
+    "width": 6,
+    "stride": 3,
+    "prior": "-0.65 log(ordinal V15 position + 0.5), 1-based position"
+  },
+  "targets": "target / full-query IDCG; divide each row weight by count of its overlapping windows",
+  "query_loss": "Within-window categorical cross-entropy, weighted by the included normalized gain",
+  "inference": "V15 plus 0.20 times a prediction centered on a triangular five-neighbor kernel, clipped to +/-0.6 before shrink",
+  "scope": "Top 18, protect the rank-19 boundary and V15's corroborated rank-10 exchanges",
+  "chronology": "d0 returns V15. Each later day fits all strictly earlier days. Test refits all days",
+  "shift": "The only pCTR input is its within-query average-tie percentile. No pCTR level, z-score, spread, teacher weights, or numerical V15 margins in training",
+  "acceptance": "positive pooled D1–2 and fold wins >=3 on D3, positive pooled D3–4 against both baselines and positive V11-weighted D3–4 delta vs V15"
+}

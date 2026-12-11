@@ -1,0 +1,14 @@
+{
+  "history_rates": [
+    0.32,
+    0.6,
+    1.0
+  ],
+  "seeds": 12,
+  "seed": 20261212,
+  "days": [
+    3,
+    4
+  ],
+  "diagnostic": "All current queries retained. Randomly thin only prior searches. Preserve complete previous slates, ties and the original age clock, no labels in input. Estimate query intervals after averaging across masks. Search sampling scheme in the competition is unknown."
+}

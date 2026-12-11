@@ -1,0 +1,19 @@
+{
+  "primary": "joint",
+  "diagnostic_days": [
+    0,
+    1,
+    2
+  ],
+  "validation_days": [
+    3,
+    4
+  ],
+  "variants": "single contributions + joint",
+  "justification": "Compare V15 conditional gain to empirical target/IDCG using days 0-2. Damp log observed / expected gains. No fitting on late days.",
+  "zero": "Raw pctr exactly zero, 0 actions on 700 rows of eligible early queries of size >=5",
+  "batch": "Time difference to the next closest listing in either direction and log(1+other listings posted within one hour).",
+  "revisit": "Two or more prior views had materially higher observed gain than predicted.",
+  "price": "Round prices and distance from the median viewed price, with a specific correction at exact equality.",
+  "sha256": "d752162807bff05862ccb1f081d1f00993aff5ddbec11426e8b5bbf5801d5d19"
+}

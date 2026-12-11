@@ -1,0 +1,22 @@
+{
+  "primary": "recent",
+  "baseline": "V15",
+  "early": [
+    0,
+    1,
+    2
+  ],
+  "validation": [
+    3,
+    4
+  ],
+  "signal": "Same day same item_id with strictly smaller item_age_days in the prior 3600 seconds. Require equal user_views_7d to reduce unrelated matches. Equality does not identify a buyer.",
+  "formula": "-0.58 times interval and overlap factors. Max between 45s and 10min, attenuation below 30s and beyond 30min. Decrease action for heavily recycled lists. No labels or scores of other queries used.",
+  "diagnostics": [
+    "constant penalty for recent repeats as control",
+    "same weights restricted to partial overlap"
+  ],
+  "acceptance": "positive pooled D0-2, positive D3 and >=3/5 folds, positive D4 and positive V11-weighted late days",
+  "scope": "historical five days already used for other experiments",
+  "sha256": "71a2a0a8c9d145708606152c4d99b7709cbb055b4562206044c3587611069c63"
+}

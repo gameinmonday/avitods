@@ -1,0 +1,42 @@
+{
+  "by_day": {
+    "0": {
+      "prior_rows": 117024,
+      "rows": 696351,
+      "fraction": 0.16805318007728862,
+      "nonzero_adjustments": 0,
+      "rms_change": 0.0
+    },
+    "1": {
+      "prior_rows": 102490,
+      "rows": 650481,
+      "fraction": 0.157560328433882,
+      "nonzero_adjustments": 0,
+      "rms_change": 0.0
+    },
+    "2": {
+      "prior_rows": 92254,
+      "rows": 618995,
+      "fraction": 0.1490383605683406,
+      "nonzero_adjustments": 92254,
+      "rms_change": 0.006728557094065245
+    },
+    "3": {
+      "prior_rows": 98315,
+      "rows": 628634,
+      "fraction": 0.15639465889531906,
+      "nonzero_adjustments": 98315,
+      "rms_change": 0.0069178159384591514
+    },
+    "4": {
+      "prior_rows": 108609,
+      "rows": 646811,
+      "fraction": 0.16791458401294967,
+      "nonzero_adjustments": 108609,
+      "rms_change": 0.006874154574103201
+    }
+  },
+  "eligible_for_export": false,
+  "frozen_sha256": "ae4e85691c48ee33cbc88186a84caa4b313a81b4bacf7cdc7b2ef75b7f06aa75",
+  "model_late_sha256": "a6698f6ddf69af376d90152afd1daaf6b2834320877854d72c7dfee15b1810e0"
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "method": "Sparse overlap on exact item IDs, matching an entire historical and current search if at least two listings coincide. Both endpoints of each pair must occur in both searches.",
+  "history": "Past pCTR only, no action/target or historical fitted predictions. Day 0 has empty history; D1 uses D0, D2 uses D0-1; D3 and D4 use D0-2. Competition test uses D0-4, excluding all test history.",
+  "evidence": "For every pair of common listings in each matched slate pair, pCTR ties abstain. r_ij=sign(pctr_past_i-pctr_past_j)-tanh((v15_i-v15_j)/0.5).",
+  "weight": "w_ij=min(1,(overlap-1)/4)*exp(-abs(v15_i-v15_j)/0.7).",
+  "score": "v15_i + 0.10 * sum_j(w_ij*r_ij)/(1+sum_j(w_ij)); each previous slate contributes its own votes.",
+  "gate": "Positive early pooled (D0-2) and at least one of D1,D2 improved vs V15. D3 delta positive with >=3 of 5 positive folds; D4, pooled all, and V11 primary-weighted D3-4 positive. Candidate fixed before any NDCG calculation; historical failures still evaluate diagnostically, without retuning."
+}
