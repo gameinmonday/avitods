@@ -1,0 +1,30 @@
+{
+  "records": {
+    "0": {
+      "rows": 696351,
+      "sha256": "5c2a1c91af5337a31b9580b1c83a62354233d66d0a44171e09f496e5d7035af9"
+    },
+    "1": {
+      "rows": 650481,
+      "sha256": "81f055d9cdb3d599c83f08e732cf0144be8307eb547ddd1ef72c6443a00ad628"
+    },
+    "2": {
+      "rows": 618995,
+      "sha256": "bbd87b50fd5fd42a564791af6d49dc064eac9b51ea41cca7ff80f6157de05128"
+    },
+    "3": {
+      "rows": 628634,
+      "sha256": "d6bcd2038f69ec14b9d3e05177af1f3fe15985def6d312a99db89a7d7f2a30af"
+    },
+    "4": {
+      "rows": 646811,
+      "sha256": "8aca1a2021ce6c49351379eff9b676cd97c156dc3c7a8aac509992fcf1cbb46f"
+    },
+    "gap": {
+      "rows": 646811,
+      "sha256": "0ae053219629659f6e1e1f069a0c34af2b56a0fab6ff5685affe1eab52f224c8"
+    }
+  },
+  "base": "2c86ef329d1203e5d3ef454a5002faf22658174ea8ab26613e4bfd71b73863ba",
+  "gap": "ed1ecc82ede7a120f188fb3a0adcf180bd39b1b8852b195c2c2a722205020a63"
+}

@@ -1,0 +1,52 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "top_indices": 287393,
+  "queries_with_changed_top1_vs_v240": 40,
+  "queries_with_changed_top10_order_vs_v240": 719,
+  "test_fingerprint": "e67d5baccf816b64fcfcd41adbb07da8ddbd851b570cc7ddff737dcf96ea066c",
+  "csv_sha256": "1e2ad25b3c21d7ec99aa84381ce14709b7f3994ce0d7db1d68c29ef5d0054d87",
+  "csv_gz_sha256": "dc513720b326ed895d344541601a1828e8b1376126f94068ab84a590046764e4",
+  "packed_bytes": 262191,
+  "packed_sha256": "c9843a05e825a9e6a24411826fc67fdd4e0573536665dc6fa1178a76b53c0945",
+  "v240_packed_sha256": "cd16d93056bb3926dba3d08d53d259d0d065f8f7e12bcee5aed3a1cb856e20ce",
+  "identical_to_v240_packed": false,
+  "choice_sha256": "6ba8379526140fbbe624cc4cd7d2a86e335ef530488b3bbe27e085d156daeb24",
+  "accepted": [
+    "penalty"
+  ],
+  "score_vector_sha256": "9a6129407d55d9cbc3255905e5b527ff6a284af422787972cc2837f213e302f4",
+  "parent": 240,
+  "rule": "Use V240 positions. If there is a lower price for a comparable variant of an electronic device with the same model and memory role, subtract .10. Exempt offers already promoted by V225, conflicts in the query, and offers with a countervailing capacity advantage. Re-sort all positions including the top-ten boundary.",
+  "parent_changes": {
+    "changed_top1": 40,
+    "changed_top9_positions": 1790,
+    "changed_top10_order": 719,
+    "changed_top10_set": 271,
+    "changed_positions": 2170,
+    "queries": 29368,
+    "changed_scores": 12123,
+    "by_day": {
+      "8": {
+        "n": 5965,
+        "changed": 182
+      },
+      "9": {
+        "n": 6255,
+        "changed": 144
+      },
+      "10": {
+        "n": 5627,
+        "changed": 144
+      },
+      "11": {
+        "n": 6107,
+        "changed": 132
+      },
+      "12": {
+        "n": 5414,
+        "changed": 117
+      }
+    }
+  }
+}

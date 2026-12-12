@@ -1,0 +1,15 @@
+{
+  "primary": "rebound",
+  "anchor": "V248 penalty",
+  "source": {
+    "v249/shared.py": "652419524ac3969d8086041a68a12391234215b95f46e2eeb381f852a3706ba9",
+    "v249/screen.py": "486829aba2e41e38e35d349dfc67556fe2afdab6fb5c36236cdee0d6be62bf29",
+    "v250/base.py": "9d6dab23875d68d961aacb9763afd44a3e77c5e854fb3507dac3b3a1033416f7",
+    "results_v249/screen/all.csv": "60fedccc615f664519548ff470b6a6c234244d6b698fdc75531f13943b8d875d"
+  },
+  "motivation": "Compare slates of at least two identical items whose prices are unchanged at a positive level. In V225 top-ten choice residuals, the relative loss in standing has a positive residual on each of D0-2. The pooled z=2.26 is exploratory. The same query variable is weakly positive but sparse.",
+  "rule": "Add .15 times the weighted share of earlier shared sets in which this item ranked above its current position on the identical subset. Controls limit changes to 2-10, prefer larger overlaps, partially undo gains too, change only the same search phrase, or use a linear pCTR innovation.",
+  "gate": "No search on the five previously used dates. Require positive early, late, D3 (>=3 parts), D4, weighted and unweighted, full gap, contacts and history loss. Check the number of affected slates.",
+  "sha256": "76c3dcb28af9d4875f8d702e605ef734b612a14c2137ae24d11e942dc56563cf",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

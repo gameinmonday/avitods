@@ -1,0 +1,47 @@
+{
+  "anchor": "Continuous V225",
+  "primary": "mean",
+  "choices": [
+    "mean",
+    "credible",
+    "strict",
+    "residual"
+  ],
+  "inputs": {
+    "v237/model.py": "d8fa1dd51d2c25e3ab218343302ffbf5f75b46e736584b6d3de9244bac0d1265",
+    "v237/posterior.py": "11c30a4291c9d4e105269e89d303a68cb00b085bd8eea0db6c840cb793a54e61",
+    "v237/diagnose.py": "90bdd165b22fbcb1562a74529d05be80133472e8c351edafc2a82bb5482fc309",
+    "v237/early.py": "ae1cfda66545e68d6e8e835d37478a212f9cbdd12e51a7c1f1c85d461aab6c18",
+    "v233/base.py": "0203b724de49a460cb74b074a1c0c0632d9879c040ad1e694843e152ec268098",
+    "results_v237/screen.csv": "6b94971d682ca5d96429a5197ecfdb774470d1cbf79cb4f1c8a75023c3cc7bfc"
+  },
+  "schedule": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      0,
+      1,
+      2
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ]
+  },
+  "gap": [
+    0
+  ],
+  "rule": "Adjacent pairs within the first ten rows, margin <=0.12. Fit the odds of a single action on the lower row and two IDCG ratios from earlier days. Use Bayesian model averaging for contact marks on held-out V6 action probabilities. Include covariance of shared cells. Choose a subset of disjoint swaps by dynamic programming.",
+  "contrasts": "Primary expected value with no deduction, controls deduct 0.5 or 1 posterior standard deviation, residual subtracts the contribution of the original conditional forecast and deducts 0.5 SD.",
+  "motivation": "Selected before a lookup correction. On the corrected D1–2 screen, mean inside top ten improved by 15.60e-6 and contact term by 13.71e-6 on nine changed contact slots and opposite day signs. Do not shift the cutoff. Original frozen choices and original summary retained for audit.",
+  "gate": "Positive D0–2, D3 including at least 3/5 folds, D4, late, all, weighted late and all, direct contact term, D0->4 gap. Multiple reuse of existing validation dates.",
+  "sha256": "768d67d5e6762877c5042a251b3bdcc6073f4c500188213876aabc372ed8dc58",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

@@ -1,0 +1,18 @@
+{
+  "primary": "local",
+  "anchor": "V225 memory and V240 demand",
+  "source": {
+    "v233/base.py": "0203b724de49a460cb74b074a1c0c0632d9879c040ad1e694843e152ec268098",
+    "v235/peers.py": "3c37c6d705e4d9ddf52da09e6c76b64e4e941fbf55a53a219653a86e3ca1216f",
+    "v235/rules.py": "e5f396fdc320ef397f0653d347e65a6c0499cd4857396b2c43adbe3161b68cd4",
+    "v240/rules.py": "fa7ae50e6743365e907678c1e74abe6f9600a3ab0bb5664af12ad6b705f88d82",
+    "v246/density.py": "b62af382a734168e3d55e9182de754ee0e6c1b1ff1f5da3b849cd7f729b224cc",
+    "v246/directions.py": "f979bee9d13cb635961d648a129eb8f022af76b987e015bd4c5d529a877a9d4f",
+    "v247/paired.py": "d5cc553864cffbb79b1c9b9139764098d22f10f66db9263e1319dcdd909ecde7"
+  },
+  "rule": "Apply the original V240 demand correction on positions 2 to 10, retaining the score scale. Then add the V235 local adjustment once. Controls invert the order, limit both signals to V240 positions, use alternative price measures, prevent double counting, restrict to places 4-10, or promote the low pCTR minority in otherwise high-pCTR slates. No new parameter tuning.",
+  "selection": "V235 local and V240 demand improved all five dates over V225 separately. Slight negative direct contact contribution in each. D3, D4 and gap are previously used.",
+  "gate": "Assess V225, V240 and V235 on all dates, both weighted late and overall, D3 parts, full gap, stress, direct contact gains. Check influence of individual searches.",
+  "sha256": "0e331e71c066410a41443260b2fcef7478674bb6d791c013928e9935eb1a94b7",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

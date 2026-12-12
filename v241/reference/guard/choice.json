@@ -1,0 +1,27 @@
+{
+  "primary": "direct",
+  "alternatives": [
+    "demand",
+    "direct",
+    "double",
+    "conditional",
+    "majority"
+  ],
+  "anchor": "V225, and separately V240 demand",
+  "inputs": {
+    "v237/diagnose.py": "90bdd165b22fbcb1562a74529d05be80133472e8c351edafc2a82bb5482fc309",
+    "v240/peers.cpp": "e6754874560f358a7b0ab5fb7ffddb1573119977fca7fb014a380255a328a71d",
+    "v240/build.py": "498824b7d46118e4cd6f4a0445c1315bc164bbe9d433fc5a4efd11250d5a8cb9",
+    "v240/rules.py": "fa7ae50e6743365e907678c1e74abe6f9600a3ab0bb5664af12ad6b705f88d82",
+    "v241/blocks.py": "d24f5baa4764273e25a7d9aed5c73bd8f18a95193387c5e911c3bc759ca6568b",
+    "v241/early.py": "b6f81de2c670ea6b9df979a7289b2f781e80c2c5dc8d96fda4bc9094406dee28",
+    "v241/compare.py": "1456a882b806a63176a81df360adcb26909b478aff9793b814594f99c145c982",
+    "results_v241/early/summary.csv": "554cd8b6e004f815eef620c795ab7a8a7aea6e7ccfca12f47ba9ffd19592ecec"
+  },
+  "rule": "Keep all V240 grade changes. Decompose each proposed permutation into disjoint contiguous blocks. Use three V6 forecasts of expected contact gain and loss with actual rank discounts per block. Revert a block to V225 iff all three predict more losses than gains.",
+  "controls": "double: require a factor of two with a two-seed majority. conditional: use P(contact|action) for each row and require unanimity. majority: reject by simple majority.",
+  "development": "Early D0–2 only. Direct unanimous raised net NDCG from +152.58 to +178.22 x 1e-6 while retaining a contact increase of +8.88. Conditional unanimous had a larger increase but weaker contacts. Double was ahead on each early day with just one denied contact. Majority had highest pooled contact gain.",
+  "gate": "Assess incremental gains above V240 for early, D3 (3/5 groups), D4, late, all, weighted late/all, D0-to-D4 and contacts. Reused dates.",
+  "sha256": "3938143c025fe378777ca0d61e2de48a9979d2415ca0097d6ecfce9fd7f9a1b2",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

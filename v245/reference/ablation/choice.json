@@ -1,0 +1,14 @@
+{
+  "primary": "joint",
+  "anchor": "V225 memory",
+  "seed": 243101,
+  "source": {
+    "v243/model.py": "91256205cd948edf4bbabf585e307c07f10243686cb31dc0dcc085521a3bbffe",
+    "v243/fit.py": "bcd81098fab91c8ac42970afe6422177b14790e4f507b91a002f75eda07556a8",
+    "v233/base.py": "0203b724de49a460cb74b074a1c0c0632d9879c040ad1e694843e152ec268098"
+  },
+  "rule": "Compare four individual fits sharing the first seed, folds, number of epochs and training samples. Controls use only the first latent intention, remove the auxiliary teacher and its residuals, or stop gradients from the action labels through the content path. Then try each as a 0.04 correction to V225 at places 4 through 10.",
+  "gate": "Mechanism study, not used to select V244. All dates in prior use.",
+  "sha256": "2e611154d535b5cfbc22ca9df3e7e222e194e5af763a2fca62f6dd974ce78008",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

@@ -1,0 +1,149 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "days": {
+    "8": {
+      "rows": 198917,
+      "queries": 5965,
+      "local": {
+        "plus": 102,
+        "minus": 3477,
+        "queries": 404
+      },
+      "penalty": {
+        "plus": 0,
+        "minus": 3477,
+        "queries": 397
+      },
+      "merge": {
+        "plus": 569,
+        "minus": 3477,
+        "queries": 406
+      },
+      "agreed": {
+        "plus": 569,
+        "minus": 2105,
+        "queries": 282
+      }
+    },
+    "9": {
+      "rows": 206947,
+      "queries": 6255,
+      "local": {
+        "plus": 98,
+        "minus": 2355,
+        "queries": 323
+      },
+      "penalty": {
+        "plus": 0,
+        "minus": 2355,
+        "queries": 318
+      },
+      "merge": {
+        "plus": 489,
+        "minus": 2355,
+        "queries": 331
+      },
+      "agreed": {
+        "plus": 489,
+        "minus": 1699,
+        "queries": 255
+      }
+    },
+    "10": {
+      "rows": 189393,
+      "queries": 5627,
+      "local": {
+        "plus": 56,
+        "minus": 2322,
+        "queries": 272
+      },
+      "penalty": {
+        "plus": 0,
+        "minus": 2322,
+        "queries": 270
+      },
+      "merge": {
+        "plus": 360,
+        "minus": 2322,
+        "queries": 281
+      },
+      "agreed": {
+        "plus": 360,
+        "minus": 1626,
+        "queries": 200
+      }
+    },
+    "11": {
+      "rows": 202955,
+      "queries": 6107,
+      "local": {
+        "plus": 93,
+        "minus": 2179,
+        "queries": 285
+      },
+      "penalty": {
+        "plus": 0,
+        "minus": 2179,
+        "queries": 275
+      },
+      "merge": {
+        "plus": 363,
+        "minus": 2179,
+        "queries": 293
+      },
+      "agreed": {
+        "plus": 363,
+        "minus": 1644,
+        "queries": 211
+      }
+    },
+    "12": {
+      "rows": 181420,
+      "queries": 5414,
+      "local": {
+        "plus": 91,
+        "minus": 1790,
+        "queries": 250
+      },
+      "penalty": {
+        "plus": 0,
+        "minus": 1790,
+        "queries": 245
+      },
+      "merge": {
+        "plus": 445,
+        "minus": 1790,
+        "queries": 253
+      },
+      "agreed": {
+        "plus": 445,
+        "minus": 1284,
+        "queries": 190
+      }
+    }
+  },
+  "equal_numeric_descriptors": true,
+  "equal_every_offset": true,
+  "parsers": [
+    "v223/measures.py",
+    "v235/parse.py"
+  ],
+  "code": {
+    "v235/predict.py": "df6447a044914c4ff2538fe304f237f52c96f9a75700f685ddf0c2f164989b0c",
+    "v235/audit.py": "70e6deeb67216311679a5eee66fab2c3d54fa1b6395e1921e7a8e5f39b476a25",
+    "v235/parse.py": "632f402c25662c7b5a92c98a124d0574cbe844227b0543c5b27e4f3856aa9797",
+    "v235/encode.py": "e6750ef71ee2d4269d2b0d7ea3f1882bf1fd646e46bd5586ab478d396ae469ee",
+    "v235/peers.py": "3c37c6d705e4d9ddf52da09e6c76b64e4e941fbf55a53a219653a86e3ca1216f",
+    "v235/rules.py": "e5f396fdc320ef397f0653d347e65a6c0499cd4857396b2c43adbe3161b68cd4",
+    "v223/audit.py": "554b685a835c8c3aee29bb77be3bf53f3973211d75d31533f641f923c5e26f10",
+    "v223/measures.py": "d00d3302a19310d82ab88ab7dcd8837f1c8abc213cd24b0d24df06195ee26f18"
+  },
+  "data": "77a09b9b08742985b896bce4761c7845cccf97dcf5a61f43bca470c36cefde48",
+  "f8_sha256": {
+    "local": "081e9d304ef70d9c515a2f5afdcc70e07dfd8996ad50cbfef2ce8bd81ef59f6e",
+    "penalty": "16d9149016e0819b179556e9a0b055b896d04212e842b84b19b6d32dda39ee4d",
+    "merge": "a72a49e7077d3a49754b6e81bbefbe7efd3d72e684833803fc2a41be0b1f2fc1",
+    "agreed": "c8e05104402ef8e8a6b526d6555f71b8b51a16c850b35c128fbc2b8256edefd9"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "primary": "demand",
+  "anchor": "V225 memory",
+  "sources": {
+    "v233/base.py": "0203b724de49a460cb74b074a1c0c0632d9879c040ad1e694843e152ec268098",
+    "v240/peers.cpp": "e6754874560f358a7b0ab5fb7ffddb1573119977fca7fb014a380255a328a71d",
+    "v240/build.py": "498824b7d46118e4cd6f4a0445c1315bc164bbe9d433fc5a4efd11250d5a8cb9",
+    "v240/features.py": "b602044c4318c511de4e06bf9dc8905b903db31763519b071013f74b2c86babc",
+    "v240/early.py": "6825f729661ece7c2ab79afcb6d3cb8bc83b9a447df16af1f4f69b901ca208aa",
+    "v240/screen.py": "4c4ab29a9db98e644ebbc7ce43d6f3b9dde5ef3d59776039c024b3628ab63dde",
+    "v240/rules.py": "fa7ae50e6743365e907678c1e74abe6f9600a3ab0bb5664af12ad6b705f88d82",
+    "results_v240/early/screen_summary.csv": "847a8dc8144d93d6757c0ce8484a0508e19007dd78fdd9d6f1127d80231c57de"
+  },
+  "data": "Latest positive-price listing snapshots before the prediction date, excluding the target listing from the neighbor set. Average the logits per listing on the latest date at the chosen price. D0 uses the opposite query-text fold, D1 D0, D2 D0-1, D3 and D4 D0-2, gap D0, test D0-4. No targets in archive.",
+  "model": "Retrieve up to 48 postings for each of three rarest title words in the same category, keep at most 24 other listings with two shared words or an exact one-word match and IDF cosine >=0.40. pCTR expressed as logit minus the mean logit within each historical or current display.",
+  "development": "D0–2 only. The lowest price quartile scored more normalized gain than expected on each day and the highest one less. Signed adjacent near-tie gains aligned with both directions on every date among the strongest pCTR quartile. Early fixed .10 screen found +153e-6 for demand, +134e-6 for bargain and +126e-6 for discount. All three positive each early date. Full membership changes hurt aggregate NDCG. Three week-day slices and all subsequent evaluations reuse historical dates.",
+  "rule": "At least five retrieved neighbors, positive price, no previous views. If relative pCTR exceeds at least three quarters of historical peers, add .10 for the bottom price quartile and subtract .10 for the top price quartile. Count ties at half. Sort V225 places 2–10 by adjusted scores.",
+  "controls": "bargain only promotes the cheaper, rich only demotes the expensive in this group. discount adds .10 to unseen offers whose log price is over one below the median of neighbors and reorders 1–10. All candidates preserve the V225 top-ten membership.",
+  "gate": "Relative to V225 require D0–2 pooled, D3 with 3/5 positive parts, D4, late, all, weighted late/all and D0 to D4. Inspect direct actions and missing histories before selecting. Reused dates.",
+  "sha256": "cab6f6819612841dd3b2438ed8f35fcd97bff497b1ebcdbe6cb75e23b224a565",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

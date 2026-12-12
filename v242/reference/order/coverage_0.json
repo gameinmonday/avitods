@@ -1,0 +1,27 @@
+{
+  "demand": {
+    "queries": 0,
+    "positions": 0,
+    "corrections": 62634
+  },
+  "shrink": {
+    "queries": 4052,
+    "positions": 10029,
+    "corrections": 62634
+  },
+  "firm": {
+    "queries": 3221,
+    "positions": 8625,
+    "corrections": 45637
+  },
+  "mean": {
+    "queries": 6432,
+    "positions": 16587,
+    "corrections": 108080
+  },
+  "strict": {
+    "queries": 394,
+    "positions": 978,
+    "corrections": 64128
+  }
+}

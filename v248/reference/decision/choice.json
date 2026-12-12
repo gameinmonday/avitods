@@ -1,0 +1,18 @@
+{
+  "number": 248,
+  "method": "penalty",
+  "parent": [
+    240,
+    "demand"
+  ],
+  "rule": "Use V240 positions. If there is a lower price for a comparable variant of an electronic device with the same model and memory role, subtract .10. Exempt offers already promoted by V225, conflicts in the query, and offers with a countervailing capacity advantage. Re-sort all positions including the top-ten boundary.",
+  "parent_scores": "2a34d6e2a6f7187e56bbee82324638978f12370a4273e4b9e9468afcf43cb441",
+  "source": {
+    "v223/measures.py": "d00d3302a19310d82ab88ab7dcd8837f1c8abc213cd24b0d24df06195ee26f18",
+    "v235/parse.py": "632f402c25662c7b5a92c98a124d0574cbe844227b0543c5b27e4f3856aa9797",
+    "v235/predict.py": "df6447a044914c4ff2538fe304f237f52c96f9a75700f685ddf0c2f164989b0c",
+    "v247/release.py": "88bed203fc0294ecfe964500ec924655b1e5d2ace7f1c1bd6807bed8a8f94682",
+    "v248/decision.py": "094a128efc970ddb7f7b5055bbe81a71b4beb449a04e5f0ae33945624f22524d",
+    "v248/export.py": "77cf7f3d21ed9160e40b5dae7f2c509f7657a794801e278c3c2d042b03c18a3e"
+  }
+}

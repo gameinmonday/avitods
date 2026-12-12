@@ -1,0 +1,28 @@
+{
+  "equal_every_rank": true,
+  "sources": {
+    "v236/predict.py": "8a5dcc311bddcb0d17fa5df15260c2424dffb14a7c4ca430679a19c506ccd55b",
+    "v236/audit.py": "b96e5042f2959832439b180f88264c2d65c9070952dcbe7718d566eba95a0261",
+    "v236/policy.py": "a5d047379c4fb886bf55e6a09a6e784962dd220b226a1376615a80470e0499cf",
+    "v236/context.py": "dd395f167427baa4bdce22b171f0b3bd4fccdcc0feab2435363b7c7467e67bcc",
+    "v235/predict.py": "df6447a044914c4ff2538fe304f237f52c96f9a75700f685ddf0c2f164989b0c",
+    "v235/parse.py": "632f402c25662c7b5a92c98a124d0574cbe844227b0543c5b27e4f3856aa9797",
+    "v223/measures.py": "d00d3302a19310d82ab88ab7dcd8837f1c8abc213cd24b0d24df06195ee26f18"
+  },
+  "test": {
+    "rows": 979632,
+    "displays": 29368,
+    "penalized": 12123,
+    "eligible": 1505,
+    "changed": 522,
+    "changed_first": 41,
+    "positions": 1278,
+    "changed_set": 266,
+    "changed_from_full": 350,
+    "entries": 274,
+    "rank_npy_sha256": "bf74b78f43c718bff21426db2b0b65c5c90aaad2cd5db242d73c37cf188e322e",
+    "order_npy_sha256": "2714c9e81054d344e9736c4430c2425bd6ca8b1c75330d95365b653cdb09a92b"
+  },
+  "head_sha256": "7fe03fbe140106f980f708d8b258956344994ce1b559bdafdaa0fb4027378286",
+  "baseline_sha256": "bd204777c6d54bae49bec554687045bee1047ff58e3f529e5d2253812fae0d1a"
+}

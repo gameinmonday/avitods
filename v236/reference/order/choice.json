@@ -1,0 +1,83 @@
+{
+  "primary": "stable",
+  "anchor": "V225 memory",
+  "candidates": [
+    "stable",
+    "cost",
+    "set_only",
+    "leader",
+    "extra",
+    "rescue",
+    "majority",
+    "review"
+  ],
+  "settings": {
+    "stable": [
+      "local",
+      3,
+      4
+    ],
+    "cost": [
+      "penalty",
+      3,
+      4
+    ],
+    "set_only": [
+      "local",
+      0,
+      4
+    ],
+    "leader": [
+      "penalty",
+      1,
+      4
+    ],
+    "extra": [
+      "merge",
+      0,
+      4
+    ],
+    "rescue": [
+      "penalty",
+      3,
+      1
+    ],
+    "majority": [
+      "penalty",
+      3,
+      2
+    ],
+    "review": [
+      "penalty",
+      1,
+      1
+    ]
+  },
+  "files": {
+    "v236/trial.py": "ec2d108100b32bcdba971156f0d24b7fbd5e3f4ad15bf3dc85ed8ed3a1df4c6d",
+    "v236/context.py": "dd395f167427baa4bdce22b171f0b3bd4fccdcc0feab2435363b7c7467e67bcc",
+    "v236/policy.py": "a5d047379c4fb886bf55e6a09a6e784962dd220b226a1376615a80470e0499cf",
+    "v236/early.py": "002e3dea7616a3b2933cabd9928b3f4561ac6c4011c08e67350609f1a5206536",
+    "v235/validate.py": "9aee0898cea9aa12f9faa544fc4e0ba60ff68bd220a5856185f38b2c6ff9970d",
+    "v235/rules.py": "e5f396fdc320ef397f0653d347e65a6c0499cd4857396b2c43adbe3161b68cd4",
+    "v235/encode.py": "e6750ef71ee2d4269d2b0d7ea3f1882bf1fd646e46bd5586ab478d396ae469ee",
+    "v235/parse.py": "632f402c25662c7b5a92c98a124d0574cbe844227b0543c5b27e4f3856aa9797",
+    "v235/peers.py": "3c37c6d705e4d9ddf52da09e6c76b64e4e941fbf55a53a219653a86e3ca1216f",
+    "v233/base.py": "0203b724de49a460cb74b074a1c0c0632d9879c040ad1e694843e152ec268098",
+    "v233/masked.py": "85a84e43f8c122439a75f285b0a7ad3978a86d0fc4b877f2dc1d7b65edd61449",
+    "v70/consensus.py": "6137c4b3ef4ee5b1f5faaca3aca5c3c0c4467d713478adfd02ec209fd871cb4c",
+    "v223/measures.py": "d00d3302a19310d82ab88ab7dcd8837f1c8abc213cd24b0d24df06195ee26f18"
+  },
+  "prescreen": "4eb8c3af35d34e23ae9924873dd084d5b3599e617c4ba4223d02344bdeca51d9",
+  "inherited": {
+    "frozen.json": "4b0ae3794223bec927f8ba20481d0c8b1ac509b46147d8d72ba4b5d133db8080",
+    "vs_v225.csv": "50ebcd8cfc58cea07b25de636e92ea6b8408acdbe24037451d023094fffe165d",
+    "gap.csv": "70ab2fb1b661ea5b999720160f7428c3a29fd226affb85aa793379bbae66dc43"
+  },
+  "motivation": "Observed V235 local on D3–4 as well as D0–2. Its small direct contact loss also appeared when only ranks 4 to 10 changed. Adaptive follow-up, not a new holdout. Restrict the proposed order to the high-discount prefix and top-ten membership.",
+  "selection": "30 settings including three existing controls on D0–2, no V236 on D3–4. Stable recovers +117.7 per million and zero change in contact gain on 28 wins and 9 losses. Penalty with rescue had +130.8 and no change in contact gain, but requires V6 estimates. Stress with eight noisy draws was mixed for every setting with nonnegative direct gain.",
+  "method": "First apply the V235 source shift. Keep its top h and the new set of ten. Minimize inversions elsewhere by returning to the order in V225 within remaining members and tail separately. h=0 keeps only the set. Number of votes 4 means never restore the extra movement. Votes 1 or 2 restore the full V235 proposal iff enough original V6 forecasts approve its additional discounted contact change. No adjustment of V225 weights.",
+  "gate": "As V235. Positive early, D3 including at least 3/5 parts, D4, normal and weighted late and all, D0 to D4. Require positive masked late and gap, and nonnegative direct contacts all and late. Multiple tests and adaptive reuse of known dates. Report uncertainty and concentration.",
+  "sha256": "ec2d108100b32bcdba971156f0d24b7fbd5e3f4ad15bf3dc85ed8ed3a1df4c6d",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

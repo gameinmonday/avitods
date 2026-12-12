@@ -1,0 +1,19 @@
+{
+  "primary": "joint",
+  "anchor": "V225 memory",
+  "seeds": [
+    243101,
+    243102,
+    243103
+  ],
+  "source": {
+    "v243/model.py": "91256205cd948edf4bbabf585e307c07f10243686cb31dc0dcc085521a3bbffe",
+    "v243/fit.py": "bcd81098fab91c8ac42970afe6422177b14790e4f507b91a002f75eda07556a8",
+    "v233/base.py": "0203b724de49a460cb74b074a1c0c0632d9879c040ad1e694843e152ec268098",
+    "v222/guard.py": "3989183664abb7f1ce486f57f0f824efee17b21f20f45982541e834e43b97f12"
+  },
+  "rule": "A four-prototype network predicts a distribution over ads for each latent intention. The title and non-behavioural covariates estimate a Student t pCTR logit distribution without any pCTR-derived fields. Use the same .04 within-query standardized logits and seven alternating adjacent passes as in V222, requiring two of three votes and the mean. Test three votes, probability head, free reranking and inside-only changes. Also test the auxiliary innovation and its reverse, intrinsic relevance, innovation with low uncertainty, a stand-alone model and an auxiliary probability control. No search for weights.",
+  "gate": "Evaluate pooled D0-2, both later days, D3 parts, weighted and unweighted, contribution of direct contacts, D0->4 and history losses before release. Reused dates.",
+  "sha256": "8fbe91aab2c1c310573b0ddab42896a5e2cf563eb7f71337132a06d00c333855",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

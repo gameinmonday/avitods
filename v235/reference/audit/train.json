@@ -1,0 +1,159 @@
+{
+  "rows": 3241272,
+  "queries": 95040,
+  "days": {
+    "0": {
+      "rows": 696351,
+      "queries": 20258,
+      "prior_mismatch": 0,
+      "prior_mismatch_local": 0,
+      "local": {
+        "plus": 268,
+        "minus": 9272,
+        "queries": 1045
+      },
+      "penalty": {
+        "plus": 0,
+        "minus": 9272,
+        "queries": 1033
+      },
+      "merge": {
+        "plus": 1370,
+        "minus": 9272,
+        "queries": 1054
+      },
+      "agreed": {
+        "plus": 1370,
+        "minus": 6011,
+        "queries": 659
+      }
+    },
+    "1": {
+      "rows": 650481,
+      "queries": 19048,
+      "prior_mismatch": 0,
+      "prior_mismatch_local": 0,
+      "local": {
+        "plus": 364,
+        "minus": 8055,
+        "queries": 1114
+      },
+      "penalty": {
+        "plus": 0,
+        "minus": 8055,
+        "queries": 1085
+      },
+      "merge": {
+        "plus": 2064,
+        "minus": 8055,
+        "queries": 1127
+      },
+      "agreed": {
+        "plus": 2064,
+        "minus": 5576,
+        "queries": 783
+      }
+    },
+    "2": {
+      "rows": 618995,
+      "queries": 18349,
+      "prior_mismatch": 0,
+      "prior_mismatch_local": 0,
+      "local": {
+        "plus": 340,
+        "minus": 7896,
+        "queries": 1001
+      },
+      "penalty": {
+        "plus": 0,
+        "minus": 7896,
+        "queries": 981
+      },
+      "merge": {
+        "plus": 1698,
+        "minus": 7896,
+        "queries": 1025
+      },
+      "agreed": {
+        "plus": 1698,
+        "minus": 5643,
+        "queries": 708
+      }
+    },
+    "3": {
+      "rows": 628634,
+      "queries": 18301,
+      "prior_mismatch": 0,
+      "prior_mismatch_local": 0,
+      "local": {
+        "plus": 356,
+        "minus": 7947,
+        "queries": 1038
+      },
+      "penalty": {
+        "plus": 0,
+        "minus": 7947,
+        "queries": 1010
+      },
+      "merge": {
+        "plus": 1747,
+        "minus": 7947,
+        "queries": 1059
+      },
+      "agreed": {
+        "plus": 1747,
+        "minus": 6370,
+        "queries": 850
+      }
+    },
+    "4": {
+      "rows": 646811,
+      "queries": 19084,
+      "prior_mismatch": 0,
+      "prior_mismatch_local": 0,
+      "local": {
+        "plus": 487,
+        "minus": 9161,
+        "queries": 1448
+      },
+      "penalty": {
+        "plus": 0,
+        "minus": 9161,
+        "queries": 1431
+      },
+      "merge": {
+        "plus": 2328,
+        "minus": 9161,
+        "queries": 1486
+      },
+      "agreed": {
+        "plus": 2328,
+        "minus": 7334,
+        "queries": 1199
+      }
+    }
+  },
+  "equal_numeric_descriptors": true,
+  "equal_every_offset": true,
+  "parsers": [
+    "v223/measures.py",
+    "v235/parse.py"
+  ],
+  "code": {
+    "v235/predict.py": "df6447a044914c4ff2538fe304f237f52c96f9a75700f685ddf0c2f164989b0c",
+    "v235/audit.py": "70e6deeb67216311679a5eee66fab2c3d54fa1b6395e1921e7a8e5f39b476a25",
+    "v235/parse.py": "632f402c25662c7b5a92c98a124d0574cbe844227b0543c5b27e4f3856aa9797",
+    "v235/encode.py": "e6750ef71ee2d4269d2b0d7ea3f1882bf1fd646e46bd5586ab478d396ae469ee",
+    "v235/peers.py": "3c37c6d705e4d9ddf52da09e6c76b64e4e941fbf55a53a219653a86e3ca1216f",
+    "v235/rules.py": "e5f396fdc320ef397f0653d347e65a6c0499cd4857396b2c43adbe3161b68cd4",
+    "v223/audit.py": "554b685a835c8c3aee29bb77be3bf53f3973211d75d31533f641f923c5e26f10",
+    "v223/measures.py": "d00d3302a19310d82ab88ab7dcd8837f1c8abc213cd24b0d24df06195ee26f18"
+  },
+  "data": "fa744dbefb700509a3905f1f2f768541f71368846681ffa4083a590fe2b467d8",
+  "f8_sha256": {
+    "local": "7fdedc21abc5903b7686d6fe3c59efb485d117bde1d7308b2987d63514e42d09",
+    "penalty": "cf644b3593a6e3c23a5874a16902f85c244149ba4a78477a257dc2aed070eeb9",
+    "merge": "4b0f72e6b9514a95599b168ab9629082e22748ec57dc5defae7e89b1514d6e42",
+    "agreed": "7e8041c79098d86e99c2501f8e95d05bb009651978bb77927dd61b9714dba03f"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "primary": "low",
+  "anchor": "V225 memory",
+  "source": {
+    "v246/density.py": "b62af382a734168e3d55e9182de754ee0e6c1b1ff1f5da3b849cd7f729b224cc",
+    "v246/screen.py": "a8d2e42961c7c8bdc73397696ffb3419c61722c558de326775d62857fca59bec",
+    "v246/directions.py": "f979bee9d13cb635961d648a129eb8f022af76b987e015bd4c5d529a877a9d4f",
+    "v246/local.py": "a948c86e8d1b1331906633ba11b7cab716a687a02bccba1bfc341580e1aa8999",
+    "results_v246/early/all.csv": "5b55f6be5fe3b54a3a36c01542a92615bbf6e23b780f655df7a1a29871b345b6",
+    "results_v246/early/local.csv": "a9eda560f44ddc30cf09fd97ba53e2e8e5ecce39f0923a002f47987e127a1b1a"
+  },
+  "motivation": "Most slates lie in one of two pCTR modes. The less common item type had more actions than expected by a V225 conditional softmax on D0–2. A smaller pCTR than .16 in a slate with over 75 percent of its items at or above .16 showed a positive residual. Evidence very sparse. The full low adjustment in D0-2 improved ten queries and harmed ten. Using local gap alone had negative NDCG.",
+  "rule": "Add .35 for positive pCTR below .16 in a high slate. Controls fix membership, limit to 9–12, allow all high-majority slates, take the smaller group at a large gap or just measure the size of the next gap.",
+  "gate": "Repeated dates. Positive early, D3, three D3 parts, D4, weighted and unweighted late and all, direct contact contribution and gap. Inspect sample size.",
+  "sha256": "66755758b6c015cec61ae7bc3ccead56d3d0e419057ace7480f28a020b4a68be",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

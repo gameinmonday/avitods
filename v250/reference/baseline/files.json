@@ -1,0 +1,26 @@
+{
+  "0": {
+    "rows": 696351,
+    "vector": "a09d8f2a406b40fd2f704b1e7f3df06671a7b5fd51f67fa0cd7975e03a8af6b4"
+  },
+  "1": {
+    "rows": 650481,
+    "vector": "37e82f01867d82aaaaa8eb262c57d98067652bdf7cebbbe73558c638a5938e2f"
+  },
+  "2": {
+    "rows": 618995,
+    "vector": "193e773ea20bc7d3a69586643c7e18e21050d2cdd9bf3cada6d8284c6cd42b07"
+  },
+  "3": {
+    "rows": 628634,
+    "vector": "0fef1c72cda939fd04bcec256894e655d1bef3384efb27060b74a583f28062a3"
+  },
+  "4": {
+    "rows": 646811,
+    "vector": "6a65f3c8bee333c9c7b380158f15bc334d003a03fea113f7ec4201774849d4bf"
+  },
+  "gap": {
+    "rows": 646811,
+    "vector": "50fe99910ed37db63d707bff7077734e87521d99b192dc23587eccc853a67012"
+  }
+}

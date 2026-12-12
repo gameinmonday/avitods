@@ -1,0 +1,28 @@
+{
+  "primary": "shrink",
+  "alternatives": [
+    "demand",
+    "shrink",
+    "firm",
+    "mean",
+    "strict"
+  ],
+  "anchor": "V225 and V240 demand",
+  "inputs": {
+    "v240/peers.cpp": "e6754874560f358a7b0ab5fb7ffddb1573119977fca7fb014a380255a328a71d",
+    "v240/build.py": "498824b7d46118e4cd6f4a0445c1315bc164bbe9d433fc5a4efd11250d5a8cb9",
+    "v240/rules.py": "fa7ae50e6743365e907678c1e74abe6f9600a3ab0bb5664af12ad6b705f88d82",
+    "v240/screen.py": "4c4ab29a9db98e644ebbc7ce43d6f3b9dde5ef3d59776039c024b3628ab63dde",
+    "v241/compare.py": "1456a882b806a63176a81df360adcb26909b478aff9793b814594f99c145c982",
+    "v242/views.py": "aad0305d618daf3ffdf122c3f73d52c6c02c734826a7e3cdf3ef54451c66dad8",
+    "v242/early.py": "02817a1b2b7d699a01baf05cdb815611c4e83b421ae3fc52f31ff791b872289b",
+    "results_v242/early/screen_summary.csv": "85812302171decfec573723b9c213c2fe1e8a266f44a248a2e496cfffdf271a2"
+  },
+  "schedule": "As in V240. Partition the archive by bit 63 of the hashed historical item ID and repeat with bit 62. Within each of the two partitions, the two halves contain disjoint listing histories. Rebuild lexical retrieval, contextual pCTR and prices per half. Features for the current impression stay unchanged.",
+  "rule": "Keep all V240 signs. Give one vote to the entire archive and one for each of the four half-archive corrections with the same sign as V240. Set the magnitude to .10 times the fraction of supporting votes among five. Reorder places 2 through 10.",
+  "controls": "Firm requires two additional agreeing votes and no contradiction. Mean averages all five signed predictions. Strict also accepts previously missing actions only when all four half-archive signs agree.",
+  "development": "Screened nine directions at the original 0.10 step on D0–2 only. Shrink was the only alternative ahead of V240 on pooled early dates, with +193.97 vs +152.58 x 1e-6 from V225 and a direct contact term of +22.77 vs +8.55. It was ahead on D0 and D2, behind on D1. Firm has the next strongest direct term.",
+  "gate": "Assess incremental gains above V240 for early, D3 (3/5 groups), D4, late, all, weighted late/all, D0-to-D4 and contacts. Check censored masks if promising. Reused dates.",
+  "sha256": "e553f0dc47b2dc3447d03c43fd7f674fab6c3924c71a9a477b26b76ce7f07403",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

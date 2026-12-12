@@ -1,0 +1,21 @@
+{
+  "number": 240,
+  "method": "demand",
+  "parent": [
+    225,
+    "memory"
+  ],
+  "rule": "Reorder positions 2 through 10 of V225 only. Unseen listings need price >0, at least five other archived peers and a contextual pCTR percentile >=.75. Adjust by +.10 in the lowest price quartile and -.10 in the highest. Keep scores per position.",
+  "parent_scores": "bd204777c6d54bae49bec554687045bee1047ff58e3f529e5d2253812fae0d1a",
+  "source": {
+    "v180/context.py": "724ebe6a933e7b74b21e824d27704afb252b53ed420961710c6d86ccad2b182e",
+    "v190/tokens.py": "772dca41fa75d868a1a8b0fd14afa37292c9b853b30f04bf2c3bfe746e993cf1",
+    "v240/build.py": "498824b7d46118e4cd6f4a0445c1315bc164bbe9d433fc5a4efd11250d5a8cb9",
+    "v240/decision.py": "7f2199c08d85c50a6f6b3bec6da4b0e10ddc665f539f9b7d89f978412f89eea1",
+    "v240/export.py": "f357247cb62dc3ee6b0c37f69edeab1e973605ba3fdb3e086047d744ad165b30",
+    "v240/peers.cpp": "e6754874560f358a7b0ab5fb7ffddb1573119977fca7fb014a380255a328a71d",
+    "v240/predict.py": "e0b464e99457f61d5ed188927eb7ddd544c372db86dcf87f85d71fdd16917b2b",
+    "v240/rules.py": "fa7ae50e6743365e907678c1e74abe6f9600a3ab0bb5664af12ad6b705f88d82",
+    "v247/release.py": "88bed203fc0294ecfe964500ec924655b1e5d2ace7f1c1bd6807bed8a8f94682"
+  }
+}

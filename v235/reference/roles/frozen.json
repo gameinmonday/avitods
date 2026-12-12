@@ -1,0 +1,62 @@
+{
+  "primary": "local",
+  "anchor": "V225 memory",
+  "candidates": [
+    "local",
+    "penalty",
+    "merge",
+    "agreed",
+    "middle",
+    "common",
+    "merge_middle"
+  ],
+  "files": {
+    "v235/trial.py": "3fafd67699bd2b801bd8784609d952c98c0fd71ebc312b083685a303ad140976",
+    "v235/validate.py": "9aee0898cea9aa12f9faa544fc4e0ba60ff68bd220a5856185f38b2c6ff9970d",
+    "v235/encode.py": "e6750ef71ee2d4269d2b0d7ea3f1882bf1fd646e46bd5586ab478d396ae469ee",
+    "v235/parse.py": "632f402c25662c7b5a92c98a124d0574cbe844227b0543c5b27e4f3856aa9797",
+    "v235/peers.py": "3c37c6d705e4d9ddf52da09e6c76b64e4e941fbf55a53a219653a86e3ca1216f",
+    "v235/rules.py": "e5f396fdc320ef397f0653d347e65a6c0499cd4857396b2c43adbe3161b68cd4",
+    "v235/early.py": "b3fdbec0e9480ebf3d44c83b0432eb8e23ad0aaee954c4ec2a558ea35d8b35e9",
+    "v235/screen.py": "218af1b6f833daf5fc408b515ae2cf14ee5411b31cf4bdd6f273bb498038ea43",
+    "v235/preflight.py": "61d03df1b52871ca86968df17cc22cbcd2933f94a40ad13aa26c1687c9b3cadd",
+    "v235/confirm.py": "bc346a1b959bf2ba985d596f45934c6f7e8e95921b36dce40135f4f0ec34face",
+    "v233/base.py": "0203b724de49a460cb74b074a1c0c0632d9879c040ad1e694843e152ec268098",
+    "v233/masked.py": "85a84e43f8c122439a75f285b0a7ad3978a86d0fc4b877f2dc1d7b65edd61449",
+    "v223/measures.py": "d00d3302a19310d82ab88ab7dcd8837f1c8abc213cd24b0d24df06195ee26f18"
+  },
+  "development": "137 correlated D0–2 diagnostics, then 48 and 36 early ranking settings with eight perturbations. Some repeated controls. No candidate ran on D3–4. Old V225 union and V228 gap losses were diagnosed on known dates in V234.",
+  "choice": "A cheaper competing offer of the same memory role and amount often explained a negative residual. Limiting the comparison to recognized model codes and counterbalancing a matched larger capacity improved NDCG at all three early dates. Local +140 per million (72 wins and 35 losses), contact contribution -2.08 per million. The same correction inside places 4–10 gave +28 per million. All deltas in V225 units.",
+  "settings": {
+    "local": [
+      "local",
+      "full"
+    ],
+    "penalty": [
+      "penalty",
+      "full"
+    ],
+    "merge": [
+      "merge",
+      "full"
+    ],
+    "agreed": [
+      "agreed",
+      "full"
+    ],
+    "middle": [
+      "local",
+      "middle"
+    ],
+    "common": [
+      "common",
+      "middle"
+    ],
+    "merge_middle": [
+      "merge",
+      "middle"
+    ]
+  },
+  "rule": "Local at +/-0.10. Unless the candidate already has the V225 bonus or an explicit amount or model conflict, subtract for a cheaper same role, family, model and amount, and add for more capacity at no greater total when the same model was requested. The latter condition requires at least three offers. Cancellation at overlap. Controls isolate penalties, strengthen earned bonuses for an explicitly requested model, require a model in the query, or preserve places 1–3 and top-ten membership.",
+  "gate": "Positive early, D3 including at least 3/5 groups, D4, normal and weighted late and all, D0 to D4. Require positive masked late and gap, and nonnegative direct contacts all and late. Dates previously used, multiple designs evaluated."
+}

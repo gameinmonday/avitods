@@ -1,0 +1,26 @@
+{
+  "demand": {
+    "queries": 8902,
+    "positions": 27950,
+    "winners": 0,
+    "rows": 62634
+  },
+  "bargain": {
+    "queries": 5674,
+    "positions": 16532,
+    "winners": 0,
+    "rows": 36832
+  },
+  "rich": {
+    "queries": 4574,
+    "positions": 12975,
+    "winners": 0,
+    "rows": 25802
+  },
+  "discount": {
+    "queries": 4823,
+    "positions": 14143,
+    "winners": 311,
+    "rows": 57471
+  }
+}

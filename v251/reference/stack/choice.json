@@ -1,0 +1,34 @@
+{
+  "primary": "majority",
+  "anchor": "V248 penalty, and separately V225 memory",
+  "candidates": [
+    "matched",
+    "majority",
+    "double"
+  ],
+  "source": {
+    "v251/stack.py": "3874bd479f2cd5a0ed3cb900b91dff553bf0aa8ce73ddc2ddefcc8a9bc4aad6e",
+    "v251/contacts.py": "e6c0467837061578b4564d0112121ebcc2091b31b8d532d11c5c4ace3d147c8c",
+    "v251/masked.py": "932f1d7e7b820a3186e5e939cf3084627fa953094fa37924dec7712912e99f17",
+    "v248/stack.py": "0e331e71c066410a41443260b2fcef7478674bb6d791c013928e9935eb1a94b7",
+    "v241/blocks.py": "d24f5baa4764273e25a7d9aed5c73bd8f18a95193387c5e911c3bc759ca6568b",
+    "v241/guard.py": "3938143c025fe378777ca0d61e2de48a9979d2415ca0097d6ecfce9fd7f9a1b2",
+    "v240/rules.py": "fa7ae50e6743365e907678c1e74abe6f9600a3ab0bb5664af12ad6b705f88d82",
+    "v237/diagnose.py": "90bdd165b22fbcb1562a74529d05be80133472e8c351edafc2a82bb5482fc309",
+    "v236/policy.py": "a5d047379c4fb886bf55e6a09a6e784962dd220b226a1376615a80470e0499cf",
+    "v236/predict.py": "8a5dcc311bddcb0d17fa5df15260c2424dffb14a7c4ca430679a19c506ccd55b",
+    "v235/rules.py": "e5f396fdc320ef397f0653d347e65a6c0499cd4857396b2c43adbe3161b68cd4",
+    "v233/base.py": "0203b724de49a460cb74b074a1c0c0632d9879c040ad1e694843e152ec268098",
+    "v233/masked.py": "85a84e43f8c122439a75f285b0a7ad3978a86d0fc4b877f2dc1d7b65edd61449",
+    "v247/paired.py": "d5cc553864cffbb79b1c9b9139764098d22f10f66db9263e1319dcdd909ecde7"
+  },
+  "inherited": {
+    "v240": "a8da435b24e95b7fe86cf97e28964c7714cc9c8ac81c38272c7280da678de122",
+    "v241": "b9704664dbb90460099950b72391bb51cad73edbda07b0622197e4a370e5a5ef",
+    "matched": "7bbe5f158f1f2f96dcd67bc2e1645c38a2ed0a30e16c0345c4eb1d2aedfe1876"
+  },
+  "design": "No new threshold or search. All dates in prior use for parent methods. Primary uses the V236 penalty review on the continuous V240 scores. Second candidate first applies V241 double to V240 changes, retains the original scale, then applies the same V236 review. Matched must reproduce V248 penalty.",
+  "criteria": "Against V248 and V225 assess early, D3 including at least three positive parts, D4, all, late, weighted all and late, D0 to D4. Require positive masked late and gap. Check direct discounted contacts all and late, slots, and compare to ordinary history. Dates repeatedly used. Compare to V248 for any claim of incremental improvement.",
+  "sha256": "3874bd479f2cd5a0ed3cb900b91dff553bf0aa8ce73ddc2ddefcc8a9bc4aad6e",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

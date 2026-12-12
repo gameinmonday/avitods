@@ -1,0 +1,31 @@
+{
+  "changed_top1": 40,
+  "changed_top9_positions": 1790,
+  "changed_top10_order": 719,
+  "changed_top10_set": 271,
+  "changed_positions": 2170,
+  "queries": 29368,
+  "changed_scores": 12123,
+  "by_day": {
+    "8": {
+      "n": 5965,
+      "changed": 182
+    },
+    "9": {
+      "n": 6255,
+      "changed": 144
+    },
+    "10": {
+      "n": 5627,
+      "changed": 144
+    },
+    "11": {
+      "n": 6107,
+      "changed": 132
+    },
+    "12": {
+      "n": 5414,
+      "changed": 117
+    }
+  }
+}

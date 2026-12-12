@@ -1,0 +1,51 @@
+{
+  "model": "b93701278a8fd1c1a71bf354b7f3dc960dcbf060d512a041d26af01db9eaa438",
+  "source": "bd204777c6d54bae49bec554687045bee1047ff58e3f529e5d2253812fae0d1a",
+  "audit": "d1b738a13b40731f926ddceadb5604150330c2d85d0ff69ee91b8159ebd343ab",
+  "independent_matching": true,
+  "rows": 979632,
+  "queries": 29368,
+  "changed_top1": 226,
+  "changed_top10_order": 6906,
+  "changed_top10_set": 0,
+  "exchanges": 7757,
+  "positions": [
+    226,
+    445,
+    618,
+    810,
+    910,
+    1089,
+    1122,
+    1205,
+    1332
+  ],
+  "by_day": {
+    "8": {
+      "queries": 5965,
+      "changed": 1376,
+      "first": 37
+    },
+    "9": {
+      "queries": 6255,
+      "changed": 1437,
+      "first": 48
+    },
+    "10": {
+      "queries": 5627,
+      "changed": 1393,
+      "first": 35
+    },
+    "11": {
+      "queries": 6107,
+      "changed": 1431,
+      "first": 48
+    },
+    "12": {
+      "queries": 5414,
+      "changed": 1269,
+      "first": 58
+    }
+  },
+  "peak_mib": 651.1796875
+}

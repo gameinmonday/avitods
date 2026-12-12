@@ -1,0 +1,10 @@
+{
+  "coverage": {
+    "affected_rows": 14296,
+    "rows": 650481,
+    "queries": 2104,
+    "total": 19048
+  },
+  "sha256": "0cfd19619491019b79f26cdd09c60c1f72814f246c70183d0356bdec69f5ceb5",
+  "source": "652419524ac3969d8086041a68a12391234215b95f46e2eeb381f852a3706ba9"
+}

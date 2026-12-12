@@ -1,0 +1,22 @@
+{
+  "blocks": 11340,
+  "positions": 27761,
+  "rejected": {
+    "direct": {
+      "blocks": 2346,
+      "rows": 5701
+    },
+    "double": {
+      "blocks": 322,
+      "rows": 722
+    },
+    "conditional": {
+      "blocks": 2166,
+      "rows": 5196
+    },
+    "majority": {
+      "blocks": 4711,
+      "rows": 11492
+    }
+  }
+}

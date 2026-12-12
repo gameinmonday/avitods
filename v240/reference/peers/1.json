@@ -1,0 +1,62 @@
+{
+  "name": "1",
+  "rows": 650481,
+  "fields": [
+    "n",
+    "found",
+    "maximum",
+    "average",
+    "equal",
+    "query",
+    "location",
+    "same_price",
+    "value",
+    "value_dev",
+    "value_pct",
+    "logit",
+    "logit_dev",
+    "logit_pct",
+    "center",
+    "center_dev",
+    "center_pct",
+    "age",
+    "age_dev",
+    "age_pct"
+  ],
+  "source": {
+    "v240/peers.cpp": "e6754874560f358a7b0ab5fb7ffddb1573119977fca7fb014a380255a328a71d",
+    "v240/build.py": "498824b7d46118e4cd6f4a0445c1315bc164bbe9d433fc5a4efd11250d5a8cb9",
+    "v190/tokens.py": "772dca41fa75d868a1a8b0fd14afa37292c9b853b30f04bf2c3bfe746e993cf1"
+  },
+  "train": {
+    "items": "9e4012d5403b93757390378480ab3da8238bcdfcc6c9a078ca93a9ac55ecd112",
+    "query": "e858f417343c1c2f71dc7ad898ec9823d8611a490fa9e2256d92b877c840d70c",
+    "tokens": "9308db84533d4dea244b71ac46a09e75ed62a42fd011d95863410fe58d40ed91",
+    "day": "94d269896dd92bff31c45351a6b94933c67aac5480b3284beb353bdd6420ae71",
+    "g": "242aa1713715f4449090758b5850f0e7581d39c8e78c8c4e910f6331c883abf5",
+    "X": "75331f12b5e46b66f39c607ef4b5fd415dd5b5b40be26a1eb89bab5251c7997d"
+  },
+  "target": {
+    "items": "9e4012d5403b93757390378480ab3da8238bcdfcc6c9a078ca93a9ac55ecd112",
+    "query": "e858f417343c1c2f71dc7ad898ec9823d8611a490fa9e2256d92b877c840d70c",
+    "tokens": "9308db84533d4dea244b71ac46a09e75ed62a42fd011d95863410fe58d40ed91",
+    "day": "94d269896dd92bff31c45351a6b94933c67aac5480b3284beb353bdd6420ae71",
+    "g": "242aa1713715f4449090758b5850f0e7581d39c8e78c8c4e910f6331c883abf5",
+    "X": "75331f12b5e46b66f39c607ef4b5fd415dd5b5b40be26a1eb89bab5251c7997d"
+  },
+  "training_dates": [
+    0
+  ],
+  "split": "earlier dates only",
+  "sha": "56c99ea9581f89d439155858ca32851f02b52763cbead4ee40105363ad1996aa",
+  "reference_listings": [
+    568231
+  ],
+  "coverage": {
+    "1": 513540,
+    "3": 433663,
+    "5": 388845,
+    "12": 303247,
+    "24": 225018
+  }
+}

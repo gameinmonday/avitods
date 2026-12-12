@@ -1,0 +1,66 @@
+{
+  "name": "test",
+  "rows": 979632,
+  "fields": [
+    "n",
+    "found",
+    "maximum",
+    "average",
+    "equal",
+    "query",
+    "location",
+    "same_price",
+    "value",
+    "value_dev",
+    "value_pct",
+    "logit",
+    "logit_dev",
+    "logit_pct",
+    "center",
+    "center_dev",
+    "center_pct",
+    "age",
+    "age_dev",
+    "age_pct"
+  ],
+  "source": {
+    "v240/peers.cpp": "e6754874560f358a7b0ab5fb7ffddb1573119977fca7fb014a380255a328a71d",
+    "v240/build.py": "498824b7d46118e4cd6f4a0445c1315bc164bbe9d433fc5a4efd11250d5a8cb9",
+    "v190/tokens.py": "772dca41fa75d868a1a8b0fd14afa37292c9b853b30f04bf2c3bfe746e993cf1"
+  },
+  "train": {
+    "items": "9e4012d5403b93757390378480ab3da8238bcdfcc6c9a078ca93a9ac55ecd112",
+    "query": "e858f417343c1c2f71dc7ad898ec9823d8611a490fa9e2256d92b877c840d70c",
+    "tokens": "9308db84533d4dea244b71ac46a09e75ed62a42fd011d95863410fe58d40ed91",
+    "day": "94d269896dd92bff31c45351a6b94933c67aac5480b3284beb353bdd6420ae71",
+    "g": "242aa1713715f4449090758b5850f0e7581d39c8e78c8c4e910f6331c883abf5",
+    "X": "75331f12b5e46b66f39c607ef4b5fd415dd5b5b40be26a1eb89bab5251c7997d"
+  },
+  "target": {
+    "items": "32c794f3384990b3795477e4f872f918740c45c3dd89fcb062524beb62eef1bb",
+    "query": "9f92966933e5938682d498ea3e3c98ffbb89bfb35dfde45667ff0eb8dce53089",
+    "tokens": "99d0a33c49536398299941a61b0b24c56262d42ee8847779bab121fdb573ddd0",
+    "day": "af75ebf6a62c44d6f76b65c30e1107cec81e6133778e364e2ff465455e98d593",
+    "g": "322b2c3890c8583fc00e0e09259b42a4cf36e65d368e82e841d68e042b876692",
+    "X": "44f916e0a9245d9fad97af931baa6a09d545890535b7835fa611b26dbade472d"
+  },
+  "training_dates": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "split": "earlier dates only",
+  "sha": "6dadb904bb0a8b1473a5a3da830f8ec2be84a6cb5a57d9b3c0c8129e62258711",
+  "reference_listings": [
+    2513730
+  ],
+  "coverage": {
+    "1": 875104,
+    "3": 787872,
+    "5": 729718,
+    "12": 597765,
+    "24": 459175
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "0": {
+    "hidden": 0,
+    "queries": 0,
+    "rows": 0,
+    "mean_abs_delta": 0.0
+  },
+  "24": {
+    "hidden": 313,
+    "queries": 177,
+    "rows": 6166,
+    "mean_abs_delta": 6.677640158159193e-06
+  },
+  "48": {
+    "hidden": 740,
+    "queries": 356,
+    "rows": 12345,
+    "mean_abs_delta": 1.4729141184943728e-05
+  },
+  "72": {
+    "hidden": 912,
+    "queries": 434,
+    "rows": 15000,
+    "mean_abs_delta": 1.7378826669300906e-05
+  },
+  "96": {
+    "hidden": 1031,
+    "queries": 494,
+    "rows": 17005,
+    "mean_abs_delta": 1.923717718455009e-05
+  }
+}

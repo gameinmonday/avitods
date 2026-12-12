@@ -1,0 +1,14 @@
+{
+  "version": 240,
+  "source": "isolated source snapshot",
+  "reused": "base component predictions before V225",
+  "verified": {
+    "240": {
+      "scores.npy": "2a34d6e2a6f7187e56bbee82324638978f12370a4273e4b9e9468afcf43cb441",
+      "submission.csv": "188afcf3162d60e0dc517e385f58891db1fb1c2380ce222d46604817ea433743",
+      "submission.csv.gz": "058892b7cde5de1f3089ae95c04f05cab508737520f6e17e2b9e7dea5a1cdf0e",
+      "submission-top10.txt": "cd16d93056bb3926dba3d08d53d259d0d065f8f7e12bcee5aed3a1cb856e20ce"
+    }
+  },
+  "roundtrip": 287393
+}

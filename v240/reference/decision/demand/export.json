@@ -1,0 +1,52 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "top_indices": 287393,
+  "queries_with_changed_top1_vs_v225": 0,
+  "queries_with_changed_top10_order_vs_v225": 12914,
+  "test_fingerprint": "e67d5baccf816b64fcfcd41adbb07da8ddbd851b570cc7ddff737dcf96ea066c",
+  "csv_sha256": "188afcf3162d60e0dc517e385f58891db1fb1c2380ce222d46604817ea433743",
+  "csv_gz_sha256": "058892b7cde5de1f3089ae95c04f05cab508737520f6e17e2b9e7dea5a1cdf0e",
+  "packed_bytes": 262191,
+  "packed_sha256": "cd16d93056bb3926dba3d08d53d259d0d065f8f7e12bcee5aed3a1cb856e20ce",
+  "v225_packed_sha256": "e5c5a6a5b61b2e7806041ca856f2656f7fb3fc0fb720afa6d2244b971d85d2f8",
+  "identical_to_v225_packed": false,
+  "choice_sha256": "2d8909c744c01fd689a9612690e6b65e88ceed0bca5feadc75469d29a1f5d47c",
+  "accepted": [
+    "demand"
+  ],
+  "score_vector_sha256": "2a34d6e2a6f7187e56bbee82324638978f12370a4273e4b9e9468afcf43cb441",
+  "parent": 225,
+  "rule": "Reorder positions 2 through 10 of V225 only. Unseen listings need price >0, at least five other archived peers and a contextual pCTR percentile >=.75. Adjust by +.10 in the lowest price quartile and -.10 in the highest. Keep scores per position.",
+  "parent_changes": {
+    "changed_top1": 0,
+    "changed_top9_positions": 35334,
+    "changed_top10_order": 12914,
+    "changed_top10_set": 0,
+    "changed_positions": 38232,
+    "queries": 29368,
+    "changed_scores": 38232,
+    "by_day": {
+      "8": {
+        "n": 5965,
+        "changed": 2605
+      },
+      "9": {
+        "n": 6255,
+        "changed": 2652
+      },
+      "10": {
+        "n": 5627,
+        "changed": 2508
+      },
+      "11": {
+        "n": 6107,
+        "changed": 2688
+      },
+      "12": {
+        "n": 5414,
+        "changed": 2461
+      }
+    }
+  }
+}

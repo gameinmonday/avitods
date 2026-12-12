@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "token_checks": 5,
+    "snapshot_checks": 7,
+    "fold_checks": 7,
+    "cap_checks": 41
+  },
+  "source": {
+    "v240/verify.py": "ae5d0aab227030f607cbaa27ef9d294bf99a456abc632f04599ebafdbb309941",
+    "v240/peers.cpp": "e6754874560f358a7b0ab5fb7ffddb1573119977fca7fb014a380255a328a71d",
+    "v240/build.py": "498824b7d46118e4cd6f4a0445c1315bc164bbe9d433fc5a4efd11250d5a8cb9",
+    "v240/rules.py": "fa7ae50e6743365e907678c1e74abe6f9600a3ab0bb5664af12ad6b705f88d82",
+    "v190/tokens.py": "772dca41fa75d868a1a8b0fd14afa37292c9b853b30f04bf2c3bfe746e993cf1"
+  }
+}
