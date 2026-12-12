@@ -1,0 +1,45 @@
+{
+  "primary": "inside",
+  "anchor": "V183 expensive",
+  "schedule": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      0,
+      1,
+      2
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ]
+  },
+  "test_days": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": {
+    "v192/pairs.py": "fd7348355a94483f7b4bb1403299ea60ff483674dc32d9bc620c06f7d22ede69",
+    "v192/choice.py": "28289cb44d2d8137a3415dc526aebb888534af62b2b822db010e2e130fc24622",
+    "v192/positions.py": "db4c67e94e1188c7785aae7c32f4f9ed44294514619f35e1b6cc853f2b2b1d17",
+    "v191/value.py": "756d2f3339cb21658a0c4a2e414950615360729e4960023ddd5de1c85025ba8c",
+    "v186/context.py": "58aa42b7893607f1f498512cd7c38cac4b99cd138a6bf571da490d771cf75296",
+    "v70/consensus.py": "6137c4b3ef4ee5b1f5faaca3aca5c3c0c4467d713478adfd02ec209fd871cb4c",
+    "v85/verify.py": "b7872eb036860e5e1f2b91e9761ac5cf0ebce65e98e8f7338c6b1ad1afcd7bf0"
+  },
+  "motivation": "The V192 guard had total losses of 1.262 and 1.970 raw normalized points among swaps at #1 and #10 and less than 0.30 loss for any other position. In the day-0-only transfer these two positions contributed most of its benefit. These findings use all evaluation days. Assess a new rule without the two jumps.",
+  "rule": "Use the V192 conditional-choice model and eligibility criteria of its open_guard among ranks 2 through 10 only. Independently re-select the highest-priority pair from this interior, preserving the leader and all top-ten members. Controls require action and contact support by all three V6 seeds, or a positive V85 expected normalized gain change. Direct contribution and D0→4 checked separately.",
+  "gate": "Positive D0-2, D3 (at least three of five parts), D4, late, all, weighted late and all and direct contact gain and transfer. Dates extensively reused.",
+  "sha256": "bf31fdf7d4d19e4b4c464b362197025937514e7cd1fe981cee8e24e2db9f5ce8",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

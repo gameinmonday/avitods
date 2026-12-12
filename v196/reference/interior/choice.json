@@ -1,0 +1,20 @@
+{
+  "primary": "middle",
+  "controls": [
+    "middle_supply",
+    "middle_gap"
+  ],
+  "anchor": "V183 expensive",
+  "sources": {
+    "v186/context.py": "58aa42b7893607f1f498512cd7c38cac4b99cd138a6bf571da490d771cf75296",
+    "v194/common.py": "46dd0e16edcdd2fe75e0b25f24efd63bbc1b17120d67f3f45b3a2bbe53cd25ba",
+    "v196/history.py": "a5e36489f68eb8a3a04b09b4ceef251445096beee15807d10faa8a96916ce11f",
+    "v196/scarcity.py": "396bece1b8468a96e4d081825bcdd87d755aaf2bc65d8c004042b9b930175cf3",
+    "v196/attribution.py": "3f6bc488a11ae53470d912109b73c72cfd71fdcf1637f0e6804d5de7a049014b"
+  },
+  "development": "Explicitly post-selected on reused validation and gap results. Prefix decomposition of V196 combined shows unstable first positions and top-ten membership. The contribution at boundaries 4–9 has a common direction on the early, late and D0→4 replays. Restrict changes to ranks 4–10 only, fixing the three leaders and membership. No coefficient adjusted.",
+  "rule": "Use exactly the three V196 history options as before. Preserve the order of every row except rows initially ranked 4–10. Reorder those seven or fewer rows by the continuous adjusted scores with lexical item tie breaks.",
+  "gate": "Positive D0–2 aggregate, D3 with 3 of 5 positive groups, D4, late, total and both weighted summaries vs V183. Inspect direct contact, D0→4 and censored histories. Historical dates reused for model selection.",
+  "sha256": "d4ee15c2940fdf45f079b0f9d53329b84fd0cee2d49ef469fe2cda2bd9dcd0a9",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

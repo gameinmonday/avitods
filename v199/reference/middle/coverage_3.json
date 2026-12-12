@@ -1,0 +1,18 @@
+{
+  "middle": {
+    "rows": 19332,
+    "queries": 3964
+  },
+  "moderate": {
+    "rows": 7855,
+    "queries": 2988
+  },
+  "high": {
+    "rows": 11477,
+    "queries": 2992
+  },
+  "common": {
+    "rows": 693,
+    "queries": 146
+  }
+}

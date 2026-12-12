@@ -1,0 +1,16 @@
+{
+  "primary": "conditional",
+  "anchor": "V183 expensive",
+  "source": {
+    "v190/tokens.py": "772dca41fa75d868a1a8b0fd14afa37292c9b853b30f04bf2c3bfe746e993cf1",
+    "v190/retrieval.py": "e48148f7b65ced78e02a06b3bedbe149264ee381a0c00365946ca7f48287f9b9",
+    "v190/diagnose.py": "0ddde8d8fd36174f9a6e62b5b8004448072a6b003a333ffd7b8077de01634386",
+    "v186/context.py": "58aa42b7893607f1f498512cd7c38cac4b99cd138a6bf571da490d771cf75296"
+  },
+  "fit": "Without target. For every sampled group predict its query in a categorical minibatch from a set of up to eight sampled titles and from one title. Predict its other titles from the first title. Auxiliary task predicting centered within-query pCTR from query and title representations.",
+  "plan": "Fit days D0→1, D0–1→2, D0–2→3,4, D0→4 independently. D0 unchanged. For D1–2 normalized action residuals among unseen rows positive on both days for conditional relevance (z=4.78), excess similarity to high-pCTR peers (z=4.86) and predicted relative pCTR (z=4.78). Slopes .618, 2.93, .264. Use approx. 1/5 of each fitted slope for fixed perturbations.",
+  "rules": "Center per slate, apply to unseen rows only. Clip to ±0.10. Conditional uses title-query cosine after projection onto the average of all other titles. Favorite compares other titles weighted by pCTR with all other titles. Teacher uses the predicted relative pCTR head.",
+  "gate": "Positive D1–2, D3 (3/5 groups), D4, late, all, weighted late/all vs V183. Check actions and full gap. D0–4 are reused.",
+  "sha256": "381cd7bffd1bd36390876a918fab86d7622de8b0403e029ccb2d441da198794d",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

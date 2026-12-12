@@ -1,0 +1,16 @@
+{
+  "primary": "sequence",
+  "anchor": "V183 expensive",
+  "sources": {
+    "v186/context.py": "58aa42b7893607f1f498512cd7c38cac4b99cd138a6bf571da490d771cf75296",
+    "v194/common.py": "46dd0e16edcdd2fe75e0b25f24efd63bbc1b17120d67f3f45b3a2bbe53cd25ba",
+    "v194/interval.py": "0889c68144501994222c1fa65af3ad89bef5dc5524ff9614c4df037899114942",
+    "v194/early.py": "c7871c3c689b927fd7553417cf8d8fdf2890d059ab0b65b94fd28c63e339fd20"
+  },
+  "development": "Top 16, D0–2 only. The normalized target on already viewed items preceded within 600s by a view of another item was 93.83 vs 73.82 expected. For viewed items followed by another known view in 600s, 100.71 vs 114.95 expected. Direction consistent across the three development dates. Many bins explored.",
+  "hypothesis": "If consecutive item clicks come in groups, a later item may be more likely to remain under consideration than the one the buyer left. The gap to another recorded view is only an upper bound on inter-click time, not measured dwell time.",
+  "rule": "Use only previously viewed items within this slate. Round the supplied view lags to seconds. For a strict 1..600 second gap from another item add .18 to the later item. For a subsequent known item or logical category view within 1..600 seconds subtract .12. A listing may receive both. Two controls separate the contributions.",
+  "gate": "Positive D0–2 aggregate, D3 with 3 of 5 positive groups, D4, late, total and both weighted summaries vs V183. Inspect direct contact, D0→4 and censored histories. Historical dates reused.",
+  "sha256": "f401eb9f9dcb2586d0627f803b920292bc2961c34ef0803d5e6ea6fed3f8f3cf",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

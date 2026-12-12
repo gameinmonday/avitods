@@ -1,0 +1,22 @@
+{
+  "primary": "combined",
+  "controls": [
+    "supply",
+    "pctr_gap"
+  ],
+  "anchor": "V183 expensive",
+  "sources": {
+    "v186/context.py": "58aa42b7893607f1f498512cd7c38cac4b99cd138a6bf571da490d771cf75296",
+    "v194/common.py": "46dd0e16edcdd2fe75e0b25f24efd63bbc1b17120d67f3f45b3a2bbe53cd25ba",
+    "v196/history.py": "a5e36489f68eb8a3a04b09b4ceef251445096beee15807d10faa8a96916ce11f",
+    "v196/early.py": "c0b3132b51791c8eb883eae47521e884af5a2241141f6bef699be4a42901b118",
+    "v196/local.py": "7a32ee2db676ab20ebb9d325235c6a00e34e8c97a92e968a5852520f0dbdd181"
+  },
+  "development": "D0–2 top 16 only. The available viewed items usually account for a tiny fraction of the category history, so exact prices are rarely identifiable. Scarcity and pCTR differential terms have consistent signs on the three dates and when comparing items within a small score gap. 143 initial diagnostics covering price and timing, then local discount-weighted checks.",
+  "hypothesis": "If a historical median splits viewed offers approximately in half, a side underrepresented among the currently available competitors can be underrated. Compare that estimate to the imbalance predicted by all the other offers’ pCTR values to capture the direction of their collective preference.",
+  "group": "Current search and shared category-history signature (count >=2, nonnegative hours, positive median). Require at least one hidden historical view, no more than half the total views already confirmed strictly above or below the median by visible items and at least four unseen priced offers. Use only those unseen offers for competitors and adjustments.",
+  "rule": "For each unseen priced listing, x=tanh(log(price/median)/.25). B = fraction of other unseen offers below median minus fraction above median, ties 0. W computes B weighted by pCTR clipped .001..1, missing .01. Supply=.10*x*B, pctr_gap=clip(.60*x*(B-W),−.20,.20). Combined is their sum clipped to ±.25.",
+  "gate": "Positive D0–2 aggregate, D3 with 3 of 5 positive groups, D4, late, total and both weighted summaries vs V183. Inspect direct contact, D0→4 and censored histories. Historical dates reused.",
+  "sha256": "396bece1b8468a96e4d081825bcdd87d755aaf2bc65d8c004042b9b930175cf3",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

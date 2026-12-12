@@ -1,0 +1,17 @@
+{
+  "primary": "middle",
+  "anchor": "V198 reordered",
+  "sources": {
+    "v187/units.py": "aa60fb3a638c9402e81bace02fecfab8053e56f53781ff312a02985623c937d8",
+    "v187/permuted.py": "359fdb7bf16e123afb5dc37cc1bce3b4ba388ead60611de426894cbc503e7326",
+    "v198/slate.py": "cc9b591c710c589f157335e83f6d4e8dcf6b26249403704ceb020c6357793b29",
+    "v199/evidence.py": "8b8fc2c7b9965b7788c4cfba517611e25179c0d7da7daa2521592e55d1fca18d",
+    "results_v199/evidence/early.csv": "c5c2538a365178c53bc9f90372ed7706cee7077c291a6380430adab038c6e69d"
+  },
+  "development": "Exploratory groups in D0–2 only under V198. For short exact triples with positive prices, unseen above-minimum items up to twice the minimum achieved 185.79 vs 165.92 units of expected normalized gain inside the ten. Above twice the minimum 206.59 vs 222.95. At a single common price 4.39 vs 9.18. Respective signs are +, -, - on each of the three early dates.",
+  "rule": "Titles with 3 or 4 words, at least two lexical anchors and no permutation variants in the display. For unseen items in groups with three or more listings and a positive minimum price, add .10 at prices above the minimum and at most twice it, or subtract .10 above twice the minimum. Preserve both the V198 penalty and V183 shortlist.",
+  "controls": "moderate or high use only one side of the price rule. common instead applies the V183 -.40 when all prices are the same in these short title groups.",
+  "gate": "Relative to V198 reordered require positive D0–2 pooled, D3 including at least 3 positive parts, D4, late, all, weighted late/all and D0 to D4. Check direct contacts before accepting. All dates reused.",
+  "sha256": "54881f08ea15d416e72ae238cb98364c9db9468079f3cccb12d0c20e77cf6e35",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

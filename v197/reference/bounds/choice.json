@@ -1,0 +1,15 @@
+{
+  "primary": "inside",
+  "anchor": "V183 expensive",
+  "sources": {
+    "v186/context.py": "58aa42b7893607f1f498512cd7c38cac4b99cd138a6bf571da490d771cf75296",
+    "v187/units.py": "aa60fb3a638c9402e81bace02fecfab8053e56f53781ff312a02985623c937d8",
+    "v187/permuted.py": "359fdb7bf16e123afb5dc37cc1bce3b4ba388ead60611de426894cbc503e7326",
+    "v197/cache.py": "31c00eadd847f2e785085e765b695bff9dd04035387a4781385e6cd982ed81f6"
+  },
+  "motivation": "Despite gains on five days, V187 reversed in the D0-only forecast of day 4. A single exchange at 1/2 or 10/11 has a discount jump above .28, larger than the changes in the interior. Before attributing the reversal, test a constraint on the V187 bag-of-words version which preserves numeric tokens and had the best direct contact contribution of the three.",
+  "rule": "Keep first place and first-ten membership of V183. Sort positions 2–10 by V187 reordered. Controls permit changes through the boundary only for direct substitution by a cheaper matching product with another word order and positive prices, or restrict movements to positions 4–10.",
+  "gate": "Positive D0–2, D3 with 3/5 groups, D4, late, all, weighted aggregate and late vs V183. Check D0-only transfer and contact effects. All dates already examined by V187.",
+  "sha256": "d57599f43e8365cb7b4f792adc74ff5aebe3227f49e13b28015d0f647b08f6a4",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

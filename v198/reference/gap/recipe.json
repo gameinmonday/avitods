@@ -1,0 +1,41 @@
+{
+  "primary": "reordered",
+  "verified_v183_rankings": 61,
+  "fit_dates": [
+    0
+  ],
+  "evaluation_day": 4,
+  "files": {
+    "reordered": "118ec2a61d741beaf2ce7ba4d565a769103e2a5362d667b448135b4f398a2958",
+    "measure": "0832603d4c83cacad6d5f46138fae5103c91df2190da132d0231faf04858fbe5",
+    "stems": "662923d6b20be6dfb027cbbd267e4f77ca0e76ac322ed8e91a71c1e45af4fb02"
+  },
+  "preserve_ten": true,
+  "source_sha256": {
+    "v198/masked.py": "2dc4d69aa014984129944e92e264718174c8e8f6fdae103f2b3af4eeb23e248d",
+    "v200/masks.py": "2bef3bcbadd606dee5aac56aed64a4631430a76649dd09b642ddf4de7432966c",
+    "v183/gap.py": "dd3b0c8978d5401568c705d025971ea6a78fdffdaa82cfdb987a4841043db281",
+    "v198/policy.py": "c3a480ddd9e042fc9bf92a5159db8efa117536ca5c3f5f50f6ac40f8026d41b3",
+    "v198/slate.py": "cc9b591c710c589f157335e83f6d4e8dcf6b26249403704ceb020c6357793b29",
+    "v197/cache.py": "31c00eadd847f2e785085e765b695bff9dd04035387a4781385e6cd982ed81f6",
+    "v187/permuted.py": "359fdb7bf16e123afb5dc37cc1bce3b4ba388ead60611de426894cbc503e7326",
+    "v187/units.py": "aa60fb3a638c9402e81bace02fecfab8053e56f53781ff312a02985623c937d8"
+  },
+  "scores_sha256": "c0b12f040c6ada7953b941ab400523edc892cb77155d0b46894e264769aee785",
+  "cutoffs": [
+    0,
+    24,
+    48,
+    72,
+    96
+  ],
+  "masks": 12,
+  "weights": [
+    0.20311223099972758,
+    0.21298692454372106,
+    0.19160310542086625,
+    0.20794742576954509,
+    0.18435031326614001
+  ],
+  "rules": "Calculate V183 and candidate rankings with censored views. Compare the same eligible day 4 searches under every cutoff. For each mask average over cutoff frequencies. For test_mix, average over the masks within query before paired intervals. Dates reused."
+}

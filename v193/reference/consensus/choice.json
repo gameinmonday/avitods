@@ -1,0 +1,50 @@
+{
+  "primary": "stable",
+  "anchor": "V183 expensive",
+  "schedule": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      0,
+      1,
+      2
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ]
+  },
+  "test_days": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": {
+    "v192/pairs.py": "fd7348355a94483f7b4bb1403299ea60ff483674dc32d9bc620c06f7d22ede69",
+    "v192/choice.py": "28289cb44d2d8137a3415dc526aebb888534af62b2b822db010e2e130fc24622",
+    "v193/protect.py": "bf31fdf7d4d19e4b4c464b362197025937514e7cd1fe981cee8e24e2db9f5ce8",
+    "v191/value.py": "756d2f3339cb21658a0c4a2e414950615360729e4960023ddd5de1c85025ba8c",
+    "v186/context.py": "58aa42b7893607f1f498512cd7c38cac4b99cd138a6bf571da490d771cf75296",
+    "v70/consensus.py": "6137c4b3ef4ee5b1f5faaca3aca5c3c0c4467d713478adfd02ec209fd871cb4c",
+    "v85/verify.py": "b7872eb036860e5e1f2b91e9761ac5cf0ebce65e98e8f7338c6b1ad1afcd7bf0"
+  },
+  "motivation": "The V193 interior score increases on D2 through D4, but drops on D1. With one day of training there are only 189 mixed-action slates for 29 coefficients, so a few high leverage observations can affect the decision. Measure fit stability when the weight of each training query changes while retaining every pair in that query jointly. D1 and all other days have been inspected.",
+  "bootstrap": {
+    "seed": 193007,
+    "replicates": 128,
+    "weights": "Independent Exp(1) weights per query, common to all its pairs; normalize within dates to preserve the effective number of slates per date. Refit V192 each time."
+  },
+  "rule": "Keep the V193 interior and action guard. Require the 10th percentile fitted log odds in favor of the challenger minus the original full-data posterior SD to exceed log(1.25). Select the best pair on this conservative margin. Controls require simultaneous action and contact support by all three V6 seeds, or a positive normalized gain change by V85.",
+  "gate": "Positive D0-2, D3 (at least three of five parts), D4, late, all, weighted late and all and direct contact gain and transfer. Dates extensively reused.",
+  "sha256": "7ce2b6302e461cdc679b7a48b40fd906694017244ac320b38c19cd4a8728b2fe",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

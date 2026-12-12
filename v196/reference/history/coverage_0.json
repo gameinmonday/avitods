@@ -1,0 +1,14 @@
+{
+  "combined": {
+    "rows": 375671,
+    "queries": 11720
+  },
+  "supply": {
+    "rows": 369402,
+    "queries": 11720
+  },
+  "pctr_gap": {
+    "rows": 337839,
+    "queries": 10434
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "counts": {
+    "queries": 29368,
+    "rows": 979632,
+    "short": 1119,
+    "positions": 287393,
+    "prior_ties": 0,
+    "score_ties": 0,
+    "history_rows": 590,
+    "discounted_rows": 12338,
+    "queries_history": 308,
+    "queries_discount": 4863,
+    "queries_both": 56
+  },
+  "vs_v183": {
+    "V198": {
+      "changed_top1": 71,
+      "changed_top10_order": 1626,
+      "changed_top10_set": 0,
+      "changed_top9_positions": 4228,
+      "changed_positions": 4670
+    },
+    "V194": {
+      "changed_top1": 28,
+      "changed_top10_order": 108,
+      "changed_top10_set": 15,
+      "changed_top9_positions": 296,
+      "changed_positions": 316
+    },
+    "V201": {
+      "changed_top1": 99,
+      "changed_top10_order": 1732,
+      "changed_top10_set": 15,
+      "changed_top9_positions": 4524,
+      "changed_positions": 4986
+    },
+    "V201_after_V194": {
+      "changed_top1": 71,
+      "changed_top10_order": 1626,
+      "changed_top10_set": 0,
+      "changed_top9_positions": 4228,
+      "changed_positions": 4670
+    }
+  },
+  "by_test_day": {
+    "11": {
+      "changed_top1": 24,
+      "changed_top10_order": 405,
+      "changed_top10_set": 0,
+      "changed_top9_positions": 1065,
+      "changed_positions": 1161
+    },
+    "10": {
+      "changed_top1": 13,
+      "changed_top10_order": 337,
+      "changed_top10_set": 3,
+      "changed_top9_positions": 873,
+      "changed_positions": 962
+    },
+    "9": {
+      "changed_top1": 18,
+      "changed_top10_order": 351,
+      "changed_top10_set": 2,
+      "changed_top9_positions": 902,
+      "changed_positions": 1000
+    },
+    "8": {
+      "changed_top1": 29,
+      "changed_top10_order": 339,
+      "changed_top10_set": 10,
+      "changed_top9_positions": 937,
+      "changed_positions": 1029
+    },
+    "12": {
+      "changed_top1": 15,
+      "changed_top10_order": 300,
+      "changed_top10_set": 0,
+      "changed_top9_positions": 747,
+      "changed_positions": 834
+    }
+  },
+  "verified_files": [
+    183
+  ],
+  "packed_sha256": {
+    "183": "390732b98615f321ab121b31e46d7d685eaf2ea127d9f98bebbab92aa2bbd451"
+  },
+  "order": "Lexical item ID at ties. The V201_after_V194 comparison uses the V194 ranking as its reference. All other comparisons use V183.",
+  "checks": "Rebuilt V183, V194, V198 reordered and V201 follow using independent per-query Python from raw CSV fields and V171/V178 scores. Compared all V201 signals, ranks and continuous score values to production code. For each version in verified_files also compared raw CSV IDs and scores to NPY and gzip output and all positions of the decoded official TXT."
+}

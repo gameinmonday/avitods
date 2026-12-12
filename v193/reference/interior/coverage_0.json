@@ -1,0 +1,10 @@
+{
+  "coverage": {
+    "inside": 0,
+    "unanimous": 0,
+    "normalized": 0
+  },
+  "train_days": [],
+  "observations": null,
+  "events": null
+}

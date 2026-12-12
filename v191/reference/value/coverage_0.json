@@ -1,0 +1,31 @@
+{
+  "coverage": {
+    "excess": {
+      "rows": 0,
+      "slates": 0,
+      "avg": 0.0,
+      "std": 0.0,
+      "q99": 0.0
+    },
+    "signed": {
+      "rows": 0,
+      "slates": 0,
+      "avg": 0.0,
+      "std": 0.0,
+      "q99": 0.0
+    },
+    "credible": {
+      "rows": 0,
+      "slates": 0,
+      "avg": 0.0,
+      "std": 0.0,
+      "q99": 0.0
+    }
+  },
+  "train_days": [],
+  "observations": null,
+  "events": null,
+  "with_competitors": null,
+  "classes": null,
+  "width": null
+}

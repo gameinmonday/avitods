@@ -1,0 +1,14 @@
+{
+  "sequence": {
+    "rows": 999,
+    "queries": 420
+  },
+  "following": {
+    "rows": 513,
+    "queries": 269
+  },
+  "preceding": {
+    "rows": 700,
+    "queries": 420
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "coverage": {
+    "pair_choice": 0,
+    "cutoff": 0,
+    "open_guard": 0
+  },
+  "train_days": [],
+  "observations": null,
+  "events": null,
+  "parameters": null
+}

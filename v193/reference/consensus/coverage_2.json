@@ -1,0 +1,13 @@
+{
+  "coverage": {
+    "stable": 339,
+    "unanimity": 210,
+    "paired": 295
+  },
+  "train_days": [
+    0,
+    1
+  ],
+  "observations": 382,
+  "events": 1256
+}

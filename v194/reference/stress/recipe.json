@@ -1,0 +1,356 @@
+{
+  "masks": 12,
+  "shares": [
+    0.20311223099972758,
+    0.21298692454372106,
+    0.19160310542086625,
+    0.20794742576954509,
+    0.18435031326614001
+  ],
+  "cutoffs": [
+    0,
+    24,
+    48,
+    72,
+    96
+  ],
+  "models": [
+    "following"
+  ],
+  "controls": [
+    "v178"
+  ],
+  "refs": [
+    "v183",
+    "v161",
+    "v150"
+  ],
+  "coefficients": {
+    "3": {
+      "dates": [
+        0,
+        1
+      ],
+      "coefficient": [
+        -0.3,
+        -0.11988432896152341
+      ],
+      "slope": 0.5481933908087229,
+      "effective_penalty": 0.44
+    },
+    "4": {
+      "dates": [
+        0,
+        1,
+        2
+      ],
+      "coefficient": [
+        -0.3,
+        -0.12880419022382097
+      ],
+      "slope": 0.5488742481998768,
+      "effective_penalty": 0.44
+    }
+  },
+  "coverage": {
+    "3": {
+      "cutoffs": {
+        "0": {
+          "hidden": 0,
+          "anchors": 2675,
+          "pairs": 89270,
+          "specific": {
+            "rows": 43892,
+            "queries": 1366,
+            "eligible": 612
+          },
+          "recent": {
+            "rows": 25212,
+            "queries": 788,
+            "eligible": 354
+          },
+          "penalties": {
+            "copies": {
+              "rows": 4222,
+              "queries": 705
+            },
+            "expensive": {
+              "rows": 16268,
+              "queries": 2647
+            }
+          }
+        },
+        "24": {
+          "hidden": 660,
+          "anchors": 2017,
+          "pairs": 67086,
+          "specific": {
+            "rows": 35888,
+            "queries": 1104,
+            "eligible": 502
+          },
+          "recent": {
+            "rows": 15921,
+            "queries": 486,
+            "eligible": 228
+          },
+          "penalties": {
+            "copies": {
+              "rows": 4222,
+              "queries": 705
+            },
+            "expensive": {
+              "rows": 16280,
+              "queries": 2647
+            }
+          }
+        },
+        "48": {
+          "hidden": 1507,
+          "anchors": 1170,
+          "pairs": 38345,
+          "specific": {
+            "rows": 24564,
+            "queries": 757,
+            "eligible": 350
+          },
+          "recent": {
+            "rows": 0,
+            "queries": 0,
+            "eligible": 0
+          },
+          "penalties": {
+            "copies": {
+              "rows": 4225,
+              "queries": 705
+            },
+            "expensive": {
+              "rows": 16288,
+              "queries": 2647
+            }
+          }
+        },
+        "72": {
+          "hidden": 1829,
+          "anchors": 848,
+          "pairs": 27575,
+          "specific": {
+            "rows": 19072,
+            "queries": 591,
+            "eligible": 274
+          },
+          "recent": {
+            "rows": 0,
+            "queries": 0,
+            "eligible": 0
+          },
+          "penalties": {
+            "copies": {
+              "rows": 4225,
+              "queries": 705
+            },
+            "expensive": {
+              "rows": 16294,
+              "queries": 2648
+            }
+          }
+        },
+        "96": {
+          "hidden": 2047,
+          "anchors": 630,
+          "pairs": 20520,
+          "specific": {
+            "rows": 14318,
+            "queries": 446,
+            "eligible": 200
+          },
+          "recent": {
+            "rows": 0,
+            "queries": 0,
+            "eligible": 0
+          },
+          "penalties": {
+            "copies": {
+              "rows": 4225,
+              "queries": 705
+            },
+            "expensive": {
+              "rows": 16297,
+              "queries": 2648
+            }
+          }
+        }
+      },
+      "passes": 61
+    },
+    "4": {
+      "cutoffs": {
+        "0": {
+          "hidden": 0,
+          "anchors": 3025,
+          "pairs": 97609,
+          "specific": {
+            "rows": 48012,
+            "queries": 1527,
+            "eligible": 671
+          },
+          "recent": {
+            "rows": 27173,
+            "queries": 881,
+            "eligible": 406
+          },
+          "penalties": {
+            "copies": {
+              "rows": 4489,
+              "queries": 739
+            },
+            "expensive": {
+              "rows": 16878,
+              "queries": 2771
+            }
+          }
+        },
+        "24": {
+          "hidden": 810,
+          "anchors": 2216,
+          "pairs": 71954,
+          "specific": {
+            "rows": 37889,
+            "queries": 1192,
+            "eligible": 525
+          },
+          "recent": {
+            "rows": 15222,
+            "queries": 489,
+            "eligible": 235
+          },
+          "penalties": {
+            "copies": {
+              "rows": 4493,
+              "queries": 739
+            },
+            "expensive": {
+              "rows": 16902,
+              "queries": 2771
+            }
+          }
+        },
+        "48": {
+          "hidden": 1562,
+          "anchors": 1464,
+          "pairs": 47900,
+          "specific": {
+            "rows": 27277,
+            "queries": 849,
+            "eligible": 369
+          },
+          "recent": {
+            "rows": 0,
+            "queries": 0,
+            "eligible": 0
+          },
+          "penalties": {
+            "copies": {
+              "rows": 4500,
+              "queries": 739
+            },
+            "expensive": {
+              "rows": 16948,
+              "queries": 2772
+            }
+          }
+        },
+        "72": {
+          "hidden": 2093,
+          "anchors": 935,
+          "pairs": 30293,
+          "specific": {
+            "rows": 19706,
+            "queries": 607,
+            "eligible": 260
+          },
+          "recent": {
+            "rows": 0,
+            "queries": 0,
+            "eligible": 0
+          },
+          "penalties": {
+            "copies": {
+              "rows": 4501,
+              "queries": 739
+            },
+            "expensive": {
+              "rows": 16973,
+              "queries": 2773
+            }
+          }
+        },
+        "96": {
+          "hidden": 2367,
+          "anchors": 662,
+          "pairs": 22022,
+          "specific": {
+            "rows": 15500,
+            "queries": 473,
+            "eligible": 199
+          },
+          "recent": {
+            "rows": 0,
+            "queries": 0,
+            "eligible": 0
+          },
+          "penalties": {
+            "copies": {
+              "rows": 4501,
+              "queries": 739
+            },
+            "expensive": {
+              "rows": 16986,
+              "queries": 2777
+            }
+          }
+        }
+      },
+      "passes": 61
+    }
+  },
+  "training_days": [
+    0,
+    1,
+    2
+  ],
+  "parameters": 216,
+  "checks": "Recalculate the interval using visible item views only. Additional category lags have no influence on following. Restore continuous V178, then add V183 and V194. Verify all eligible full-history slates and V183 versus V178 at each censoring horizon, including direct gains, counts and paired replicate effects.",
+  "source_sha256": {
+    "v176/stress.py": "9b8dcb7fbb91e85a624ca03342d7732b299dc129db24fdcd7c47bcba9826e54a",
+    "v176/guard.py": "5705224d0d8847a58b07e2a2a57a8bbb530cc55de76c81cee2dbd8d01ab9145e",
+    "v70/consensus.py": "6137c4b3ef4ee5b1f5faaca3aca5c3c0c4467d713478adfd02ec209fd871cb4c",
+    "v171/stress.py": "0b0d00c844a67c8e2c60f1a35a348e35d1a55b9c0b214b019995761d93f809c2",
+    "v171/contrast.py": "46196ee2b7659303cf96029584c3167c47cc694004d7a5baea4532362f720173",
+    "v168/stress.py": "11680a7b9f5a6a4d1cb3eea780e463cf5c959ac9724a78514f043c70b911361d",
+    "v168/recover.py": "f3f07707bc15ed8d26b91c3746225d9390889c67ac4007f8ba1d61acfff43695",
+    "v138/cache.py": "55077cc07726db8045d921d0a2d85272d3ab030d9973f09f7edc8243d52a9e24",
+    "v31/intent.py": "4852a666b1558f5e8d1afba896c0b7c31ace3fad0acbd823dc759bf3fba52043",
+    "v161/stress.py": "c6cea0625ca3eebd995be2cc8d1e63b0b7d2df4dfe5adfb22a052b6628f24572",
+    "v161/vintage.py": "d502ddc8fdb6ea90768b41c058c21a9a44eacc4ff96df9ec56751dba3ada1fde",
+    "v150/stress.py": "ac10a15b9699dfa0ae6fa7f71ffdd9465ec89b8c052891f919eb49dc5c66f814",
+    "v150/intent.py": "ee37ee4be8b3cf38b2e623e95b8902dc829dea52543e748e9d0bcd84ee3a13ed",
+    "v149/opaque.py": "5100f5fb065d8841dac0dda1c90530e24f74d1d5f34de4c41609245e289a6b9e",
+    "v148/rental.py": "f17f7df584bfe154171a64e2477ab8d3776912e926cfcf31bef5373fa1e2feb9",
+    "v146/fit.py": "2677c9cdebc7bcf83ab632b70bf7cd4cf3c6a9974c8506b8fc359cd0a896f888",
+    "v146/stress.py": "0259f515f1d984fe909dcc27d4338cc8b45cecc3875ce6ef3f7bbbb1f8276e1f",
+    "v142/stress.py": "cf6311d79c73bd84a242a2169bdb21edc272ed9e633c3666f607c9d494ed66d0",
+    "v131/stress.py": "9dd30c36eb89ad4662414f1ec04e5c6e0f80437d57e32eb258c95ccc719c4f23",
+    "v126/stress.py": "822bf965ce686f731b566c734fbe0dda310938ab19e3cec44584e81679c33fc9",
+    "v118/stress.py": "ed729cb55e07824836347e8c3bd47d186272c40e678bbae82edd7ea498c954b7",
+    "v109/stress.py": "164689d6f9eab1c68b6cba0d1f8f6c5f578382fc4ee71ebc160ed3b2e1df4ccf",
+    "v178/edge.py": "2ec76e0463d6f76f5097f1d4a11a666f3e5fafc5c4688943dfd2d888d597e7e9",
+    "v180/context.py": "724ebe6a933e7b74b21e824d27704afb252b53ed420961710c6d86ccad2b182e",
+    "v183/duplicate.py": "72c80c27332431f34d6d01480dcaef1a19c109a998e35c8887a4e0d0f3432a47",
+    "v183/stress.py": "ad97c61ba48f29413333ca49b9fad8f83db19009b780dae706c69143375ca411",
+    "v194/stress.py": "e39f315ad24b38145510eb3598e7d6510739f58e2642a315aabe3354d0033bf0",
+    "v194/compare_views.py": "f401eb9f9dcb2586d0627f803b920292bc2961c34ef0803d5e6ea6fed3f8f3cf",
+    "v194/interval.py": "0889c68144501994222c1fa65af3ad89bef5dc5524ff9614c4df037899114942"
+  },
+  "peak_mib": 2853.6875
+}

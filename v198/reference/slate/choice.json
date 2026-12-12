@@ -1,0 +1,16 @@
+{
+  "primary": "reordered",
+  "anchor": "V183 expensive",
+  "sources": {
+    "v186/context.py": "58aa42b7893607f1f498512cd7c38cac4b99cd138a6bf571da490d771cf75296",
+    "v187/units.py": "aa60fb3a638c9402e81bace02fecfab8053e56f53781ff312a02985623c937d8",
+    "v187/permuted.py": "359fdb7bf16e123afb5dc37cc1bce3b4ba388ead60611de426894cbc503e7326",
+    "v197/audit.py": "27475c3d86239acf17886ad55f263e073f92dd3cd92f997916b0325d552d5b1d",
+    "v197/cache.py": "31c00eadd847f2e785085e765b695bff9dd04035387a4781385e6cd982ed81f6"
+  },
+  "motivation": "Every V187 variant sacrifices direct contact gain in exchanges at the 10/11 cutoff on D0–2 pooled. For reordered, losses on two of three early dates at this edge and positive net first place effect. The cold D4 reversal was also traced to this edge. The cold period is a reused diagnostic, not independent validation.",
+  "rule": "Freeze the membership of the first ten under V183, including the original order of all positions after 10. Sort only the incumbent ten by their continuous V183 score with the corresponding V187 penalty. Preserve the lexical item tie break. Short queries retain all members.",
+  "gate": "Positive D0–2, D3 with 3/5 groups, D4, late, all, weighted aggregate and late vs V183. Check D0-only transfer, direct contact outcomes and sensitivity to missing histories before adopting. No tuning of the V187 penalty.",
+  "sha256": "cc9b591c710c589f157335e83f6d4e8dcf6b26249403704ceb020c6357793b29",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

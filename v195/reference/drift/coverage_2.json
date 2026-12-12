@@ -1,0 +1,14 @@
+{
+  "persistent": {
+    "rows": 7483,
+    "queries": 1577
+  },
+  "promotion": {
+    "rows": 224,
+    "queries": 192
+  },
+  "innovation": {
+    "rows": 3478,
+    "queries": 568
+  }
+}

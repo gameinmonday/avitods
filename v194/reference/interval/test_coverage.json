@@ -1,0 +1,50 @@
+{
+  "8": {
+    "total": 5965,
+    "affected": 144,
+    "rows": 345,
+    "order": 61,
+    "members": 10,
+    "winner": 17
+  },
+  "9": {
+    "total": 6255,
+    "affected": 47,
+    "rows": 63,
+    "order": 11,
+    "members": 2,
+    "winner": 4
+  },
+  "10": {
+    "total": 5627,
+    "affected": 46,
+    "rows": 79,
+    "order": 14,
+    "members": 3,
+    "winner": 3
+  },
+  "11": {
+    "total": 6107,
+    "affected": 40,
+    "rows": 60,
+    "order": 13,
+    "members": 0,
+    "winner": 1
+  },
+  "12": {
+    "total": 5414,
+    "affected": 31,
+    "rows": 43,
+    "order": 9,
+    "members": 0,
+    "winner": 3
+  },
+  "all": {
+    "total": 29368,
+    "affected": 308,
+    "rows": 590,
+    "order": 108,
+    "members": 15,
+    "winner": 28
+  }
+}

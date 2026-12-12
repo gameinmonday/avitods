@@ -1,0 +1,18 @@
+{
+  "selected": "follow",
+  "sha256": "6d340acd22e8f2241cab464d09d119ed137cb5739152194b1a8feefdea5c3e14",
+  "source_sha256": {
+    "v183/decision.py": "b9a2f399eee78f85bc125b61f75f7a140a8e8dcb0d38432d09cde668fb832fea",
+    "v187/units.py": "aa60fb3a638c9402e81bace02fecfab8053e56f53781ff312a02985623c937d8",
+    "v187/permuted.py": "359fdb7bf16e123afb5dc37cc1bce3b4ba388ead60611de426894cbc503e7326",
+    "v194/interval.py": "0889c68144501994222c1fa65af3ad89bef5dc5524ff9614c4df037899114942",
+    "v197/cache.py": "31c00eadd847f2e785085e765b695bff9dd04035387a4781385e6cd982ed81f6",
+    "v198/slate.py": "cc9b591c710c589f157335e83f6d4e8dcf6b26249403704ceb020c6357793b29",
+    "v201/sequence.py": "b0adf1a8b58775ef5f1cfc2c83e3fb5848e887093475086e82d47f14a302210e",
+    "v180/context.py": "724ebe6a933e7b74b21e824d27704afb252b53ed420961710c6d86ccad2b182e"
+  },
+  "prior": "010ec9aabc0a95a0d15bbd4692f9a651adf802cbb41a42ff7277ee6617f0aea0",
+  "v178": "721c95c53de2392a2f244d1317a9033a7fb98c5daa4675ae9de413da99442b24",
+  "scale": "a5450fb493fe5af6020630e18461bfc9358c5236abba1c08f860ab1aa85888d4",
+  "rule": "V183 in continuous V171 units. For a known view 1–600 seconds later than another visible item view add .18. Keep the resulting membership, then reorder the first ten by V187 reordered. Assign score magnitudes in sorted order before the internal permutation."
+}

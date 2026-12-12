@@ -1,0 +1,42 @@
+{
+  "primary": "excess",
+  "anchor": "V183 expensive",
+  "schedule": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      0,
+      1,
+      2
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ]
+  },
+  "test_days": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": {
+    "v191/diagnose.py": "b67ed5990d094df77167a889f1b45f62c03ba99cff55ccdc537c5ca166262c60",
+    "v186/context.py": "58aa42b7893607f1f498512cd7c38cac4b99cd138a6bf571da490d771cf75296",
+    "v70/consensus.py": "6137c4b3ef4ee5b1f5faaca3aca5c3c0c4467d713478adfd02ec209fd871cb4c"
+  },
+  "motivation": "If the listing is the sole action its normalized gain equals 1 for either action. Compute the counterfactual gain increment when a click changes to a contact and ideal DCG changes with it. D0–2 diagnostic: the 977 contacts had direct gain 726.67 and incremental gain 177.01. A V6 mean conditional contact forecast allocated 166.02 to that increment.",
+  "model": "Among engaged rows only, f=1/IDCG(y=1), h=3/IDCG(y=3), e=h-f. Fit two logistic regressions. Exposure head estimates E[e]/(2 E[f]) as e/(2f) with weight f. Contact head estimates E[e 1(contact)]/E[e] as the contact label with weight e and mean V6 contact-vs-open log odds offset. Category intercepts and price slopes use independent ridge penalties. Training uses rows from earlier days only.",
+  "scoring": "Product of the two heads times two gives conditional extra normalized gain relative to E[f]. Take log1p and subtract the same expression under the original contact forecast. Apply positive residuals only (cap .06). Signed control also applies negative residuals. Credible control requires posterior odds improve by at least 0.75 ridge standard errors over V6 and applies only positive differences. Same first 16 incumbent rows in each query. D0 unchanged.",
+  "gate": "Positive D0-2, D3 (at least three of five parts), D4, late, all, weighted late and all. Inspect direct contact gain and D0→4 before any adoption. Exploratory dates.",
+  "sha256": "756d2f3339cb21658a0c4a2e414950615360729e4960023ddd5de1c85025ba8c",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

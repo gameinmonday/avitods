@@ -1,0 +1,14 @@
+{
+  "coverage": {
+    "inside": 2337,
+    "unanimous": 1390,
+    "normalized": 1808
+  },
+  "train_days": [
+    0,
+    1,
+    2
+  ],
+  "observations": 562,
+  "events": 1911
+}

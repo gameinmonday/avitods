@@ -1,0 +1,10 @@
+{
+  "coverage": {
+    "stable": 0,
+    "unanimity": 0,
+    "paired": 0
+  },
+  "train_days": [],
+  "observations": null,
+  "events": null
+}
