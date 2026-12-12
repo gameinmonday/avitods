@@ -1,0 +1,9 @@
+{
+  "guard": "Support a synthetic fixture with zero linked displays. No ranking rule or parameters modified. Complete original and repeated OOF outputs identical after gzip decompression.",
+  "previous_signal_sha256": "3ab08dba92c3bdfdcaef6d04fda6ab6cf6bab509668a746ae486e1f9e57db72b",
+  "updated_signal_sha256": "13b59376e6f39760348086c4c547bc6cfd3ff4cdfe014c637e15368d88177a1b",
+  "original_and_repeated_sha256": {
+    "actions.csv": "fe6ef175e0f1657b5089358fcb849cd35b5db5112b5a7ad6f7ce832362b5bc00",
+    "per_query.csv.gz": "e07919f65f99d657ea2238595dc5e9d820e5f8d01a6fa6745939c3e3d10a1e75"
+  }
+}

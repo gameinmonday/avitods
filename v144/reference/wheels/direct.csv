@@ -1,0 +1,5 @@
+name,ref,open_gain,contact_gain,extra_contacts,extra_opens
+fit,v109,1.3525836490767722e-05,0.0,0,2
+conflict,v109,9.265931744907877e-06,0.0,0,1
+exact,v109,2.319403673494306e-06,0.0,0,0
+combined,purpose,1.4884186031015547e-05,0.0,0,2

@@ -1,0 +1,45 @@
+{
+  "purpose": {
+    "dates": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "coefficient": [
+      -0.3
+    ],
+    "slope": 0.5203446987370972,
+    "effective_penalty": 0.44
+  },
+  "separate": {
+    "dates": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "coefficient": [
+      -0.3,
+      -0.14
+    ],
+    "slope": 0.5202722946118098,
+    "effective_penalty": 0.44
+  },
+  "all_items": {
+    "dates": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "coefficient": [
+      -0.3
+    ],
+    "slope": 0.503879359886386,
+    "effective_penalty": 0.44
+  }
+}

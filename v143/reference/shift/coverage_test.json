@@ -1,0 +1,72 @@
+{
+  "8": {
+    "intent": {
+      "rows": 835,
+      "queries": 231
+    },
+    "focused": {
+      "rows": 770,
+      "queries": 222
+    },
+    "loyalty": {
+      "rows": 65,
+      "queries": 9
+    }
+  },
+  "9": {
+    "intent": {
+      "rows": 1008,
+      "queries": 226
+    },
+    "focused": {
+      "rows": 891,
+      "queries": 220
+    },
+    "loyalty": {
+      "rows": 117,
+      "queries": 6
+    }
+  },
+  "10": {
+    "intent": {
+      "rows": 972,
+      "queries": 283
+    },
+    "focused": {
+      "rows": 954,
+      "queries": 279
+    },
+    "loyalty": {
+      "rows": 18,
+      "queries": 4
+    }
+  },
+  "11": {
+    "intent": {
+      "rows": 860,
+      "queries": 214
+    },
+    "focused": {
+      "rows": 739,
+      "queries": 194
+    },
+    "loyalty": {
+      "rows": 121,
+      "queries": 20
+    }
+  },
+  "12": {
+    "intent": {
+      "rows": 791,
+      "queries": 192
+    },
+    "focused": {
+      "rows": 714,
+      "queries": 189
+    },
+    "loyalty": {
+      "rows": 77,
+      "queries": 3
+    }
+  }
+}

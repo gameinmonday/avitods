@@ -1,0 +1,18 @@
+{
+  "primary": "intent",
+  "anchor": "V109 veto",
+  "source": {
+    "v143/signal.py": "3ab08dba92c3bdfdcaef6d04fda6ab6cf6bab509668a746ae486e1f9e57db72b",
+    "v143/probe.py": "bee6140e37e4956a96944cbb34decd6874346a36d32465213e8ab0a7f894c351",
+    "v118/trajectory.py": "0d8e0677309876a7fa8f1a12ee37c97bd4ee616e88cc0a4bd31c6b5128d7c777",
+    "v20/recent.py": "71a2a0a8c9d145708606152c4d99b7709cbb055b4562206044c3587611069c63"
+  },
+  "hypothesis": "High historical category share suggests sustained focus. When the text repeats the buyer may want other listings. When text changes the buyer may still favor the earlier logical category.",
+  "development": "D0-2 only. On linked unchanged requests with over 60% historical view share, weighted action mass on unviewed repeats was 270.46, expected 301.00. Changed queries with item history share >25pp below their slate mean had 0.77 vs 2.30. Small subset. No clear general shift to a more represented group when its share of offers grows.",
+  "links": "Use the closest V118 link in the same date. Require positive user history and strictly ascending listing age with consistent elapsed time for all shared IDs. No identity assumption.",
+  "rule": "Exclude previously viewed items. On unchanged queries with a fresh unviewed choice penalize overlapping items by up to .18 for view share .25 to .75, scaled by category views/(category views + 3). When query changes penalize low historical share relative to the earlier slate mean by up to .16 over .30 share, if offers on both sides of or at that mean are available in a mixed current slate.",
+  "controls": "Focused and loyalty contributions separately. Their active slates are disjoint.",
+  "gate": "Early, D3 including at least three winning folds, D4, late and overall, shifted late and overall positive vs V109. Assess direct contact contribution, stress and temporal gap before release. Reused dates.",
+  "sha256": "02b8c25586ef80bf284b2ccd8b7bb9fd3b9d49d4ddeff33665fe470871f5d721",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

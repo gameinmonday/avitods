@@ -1,0 +1,14 @@
+{
+  "primary": "fit",
+  "anchor": "V109 veto",
+  "secondary": "V142 purpose plus fit",
+  "parser": "84fe6e3a2ffc6509b51be8405c6198e0fb9e6c534e244ee18e78d66b26256b2d",
+  "category": 10,
+  "penalty": 0.24,
+  "bonus": 0.08,
+  "hypothesis": "Typed tyre and wheel dimensions can expose an incompatible alternative despite similar shared digits or punctuation. V19 excluded wheel fitment.",
+  "rule": "Recognize width, aspect ratio, rim diameter, rim width, hole count and bolt circle. No penalty for missing or ambiguous dimensions. On a slate containing a complete match AND an explicit conflict add .08 for a complete match and subtract .24 for conflict. Partial evidence without contradiction is neutral. Controls isolate penalty and bonus on the same slates.",
+  "gate": "Positive early, D3 (including at least three parts), D4, late and total, also weighted late and total relative to V109. Inspect direct contacts. Compare the same primary adjustment to V142 purpose with no tuning. Require stress and temporal checks before release.",
+  "sha256": "ee7ebbbf4043ce2565b46bc9013d8318aead73557b4a150dd9d96c1e5d3aa895",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

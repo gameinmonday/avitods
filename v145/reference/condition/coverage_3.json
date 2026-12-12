@@ -1,0 +1,14 @@
+{
+  "match": {
+    "rows": 7886,
+    "queries": 719
+  },
+  "condition": {
+    "rows": 6817,
+    "queries": 650
+  },
+  "free": {
+    "rows": 1070,
+    "queries": 70
+  }
+}

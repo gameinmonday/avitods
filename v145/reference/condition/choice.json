@@ -1,0 +1,15 @@
+{
+  "primary": "match",
+  "anchor": "V109",
+  "patterns": [
+    "б[ /\\\\.\\-]*у|из рук в руки|с пробегом|с рук|подержанн(?:ый|ая|ое|ые)|с разбора|как нов(?:ый|ая|ое|ые)",
+    "нов(?:ый|ая|ое|ые)|запечатан\\w*|не распакован\\w*|не вскры\\w*|не использова\\w*|с бирк\\w*|не ношен\\w*",
+    "даром|отдам|в добрые руки|бесплатно|в хорошие руки|ищ\\w* дом|в дар|в заботливые руки|ищ\\w* хозя\\w*",
+    "на запчасти|под восстановление|на разбор|нерабочи\\w*|разбит\\w*|не включается|не работает|сломан\\w*|с дефект\\w*"
+  ],
+  "hypothesis": "When the shopper explicitly asks for pre-owned, new, free or defective goods an exact requested condition is stronger evidence than an implicit match. Unlike V29 ignore offers if the query does not specify condition.",
+  "rule": "Increase explicit shared condition by 0.1. Penalize direct new/used conflict by 0.14. Require a matching alternative for a conflict. Exempt new year, already viewed, and ambiguous conditions. Controls split free/adoption from condition.",
+  "gate": "Positive early D3, at least three D3 folds, D4, all, late, weighted late and all vs V109. Reused dates. Report direct contacts and stress before any selection.",
+  "sha256": "2b6d03ccc757084a576332f47be99a2f8a6a0aba6878c9d298abf985533e3ff6",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

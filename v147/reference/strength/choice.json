@@ -1,0 +1,33 @@
+{
+  "primary": "expanded",
+  "anchor": "V142 with paired V146 separate comparison",
+  "source": "2677c9cdebc7bcf83ab632b70bf7cd4cf3c6a9974c8506b8fc359cd0a896f888",
+  "hypothesis": "The V146 estimate consistently exceeds its constraints. Keep logit shrinkage, relax the clipping limits and test if stronger effects are justified on mature dates.",
+  "rule": "Use V146 top 16 softmax with sd .20 and bounds [−1,0] in score units on purpose and other licensed effects. Controls relax the purpose bound only or keep both at fixed V146 final limits. Constant is retrospective and has seen decisions on all dates.",
+  "schedule": {
+    "0": [],
+    "1": [],
+    "2": [
+      0
+    ],
+    "3": [
+      0,
+      1
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "gate": "Require positive D2, D3 3/5 folds, D4, late and all weighted and unweighted versus both V142 and V146. Check contacts. Dates reused. Constant descriptive only.",
+  "sha256": "671b173049d59287f5a42446f4fe2e03668113f790c45775e8bfdb866049dff2",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

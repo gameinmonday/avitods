@@ -1,0 +1,33 @@
+{
+  "primary": "purpose",
+  "anchor": "V142 purpose",
+  "base": "efdde29cd3468ebc7f7496cb94e049c8b5f0ccf7230553d44831981c44db6726",
+  "hypothesis": "A fixed discount for the purpose of another product can be calibrated from the target mass actually allocated to these titles on past slates.",
+  "rule": "Train softmax on target / IDCG with scores from V142 frozen. Use shared temperature on all eligible slates and one extra log odds shift on purpose. Controls split purpose and other compatible prepositions or fit all items. Center log odds shift at 0, sd .20. Absolute incremental correction clipped to .30 for purpose and .14 for other mentions. No positive boosts.",
+  "schedule": {
+    "0": [],
+    "1": [],
+    "2": [
+      0
+    ],
+    "3": [
+      0,
+      1
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "gate": "Positive relative to V142 on day 2, D3, D4, D3 in 3+ of 5, late, all, weighted late and all. Then check stress, gap, contacts. Reused historical dates.",
+  "sha256": "2677c9cdebc7bcf83ab632b70bf7cd4cf3c6a9974c8506b8fc359cd0a896f888",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

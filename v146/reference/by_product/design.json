@@ -1,0 +1,27 @@
+{
+  "groups": "First eligible query noun, pymorphy3 normal form. If none, exact normalized query. Five folds from the first four SHA-256 bytes modulo five.",
+  "schedule": {
+    "0": [],
+    "1": [],
+    "2": [
+      0
+    ],
+    "3": [
+      0,
+      1
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "scope": "Only V146 coefficients exclude the held-out fold. Underlying frozen scores are unchanged. Reused data, descriptive intervals clustered by product over days."
+}

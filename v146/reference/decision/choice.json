@@ -1,0 +1,15 @@
+{
+  "selected": "separate",
+  "sha256": "ec92abaa93c1f397cf593a571f65215b48c00668f60b3c21fed5cab6c9aae3a4",
+  "source_sha256": {
+    "v146/fit.py": "2677c9cdebc7bcf83ab632b70bf7cd4cf3c6a9974c8506b8fc359cd0a896f888",
+    "v146/baseline.py": "efdde29cd3468ebc7f7496cb94e049c8b5f0ccf7230553d44831981c44db6726",
+    "v142/decision.py": "11ce0bb39d33ecff3f2927a26864374e4a30759760d8147e957b6c7fe7bd10d8",
+    "v142/add.py": "bb36000ed75f64c8ee37eb1aadee196a2f86361de608c04cade66295071032fb",
+    "v134/grammar.py": "36862e032d30ebeb027ced374a1f69cff82dc5395bc591db9646c1af4445d421",
+    "v140/preposition.py": "4aa4996271d51bfd7c93dc449e41a632423c50c669899cb986ac60881b2af68b"
+  },
+  "prior": "8ef7af19374d25ec1628deda93355f232fe9cb1965a108157b75ba6b2d697f7d",
+  "coefficients": "dbc39b4269d53a9a243bc161825ef9176417d85f456a31c1af2e6451beaa1524",
+  "rule": "Apply V146 two bounded softmax shifts for purpose and other licensed prepositions from the five historical days. Start with V142 and keep the same view and competitor restrictions."
+}

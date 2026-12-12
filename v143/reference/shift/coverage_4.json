@@ -1,0 +1,14 @@
+{
+  "intent": {
+    "rows": 6006,
+    "queries": 1577
+  },
+  "focused": {
+    "rows": 5654,
+    "queries": 1528
+  },
+  "loyalty": {
+    "rows": 352,
+    "queries": 49
+  }
+}

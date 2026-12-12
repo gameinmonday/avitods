@@ -1,0 +1,296 @@
+"""D0→D4: a single-date V146 fit and a separate retrospective, fixed-penalty check."""
+import argparse
+import json
+from pathlib import Path
+import sys
+from unittest.mock import patch
+from v142.gap import s,np,pd,previous,replay_directory,text_delta
+
+NAMES=("separate","fixed_retrospective")
+OUT=s.PROJECT/"results_v146/gap"
+FIXED=(-.44,-.14)
+
+def columns(b,a,role,code):
+    head=np.repeat(np.logical_or.reduceat(role==1,b.starts),b.sizes)
+    eligible=(role==2)&head&(a[:,8]==0)
+    return np.column_stack((eligible&(code>=2),eligible&(code==1)))
+
+def validate(dst,scratch,work):
+    from v146.fit import training,fit
+    from v138.cache import dataset
+    from v146.baseline import arrays,adjustment
+    b,a,z=dataset(0)
+    np.testing.assert_array_equal(b.d.rows,np.load(work/"provenance/train_rows.npy"))
+    np.testing.assert_array_equal(b.d.y,np.load(dst/"cache/y_train.npy"))
+    role,code=arrays(b)
+    x=columns(b,a,role,code)
+    prior=z+adjustment(b,a)
+    v142=prior+text_delta(b,a,role,code)["purpose"]
+    np.testing.assert_array_equal(v142,prior-.14*x[:,0])
+    coef,slope=fit([training(b,v142,x,16)],2)
+    archived=s.PROJECT/"results_v146/calibration/fit_2.json"
+    if not archived.exists():archived=s.PROJECT/"v146/reference/calibration/fit_2.json"
+    chosen=json.loads(archived.read_text())["separate"]
+    assert chosen["dates"]==[0]
+    np.testing.assert_allclose(coef,chosen["coefficient"],atol=1e-10,rtol=0)
+    np.testing.assert_allclose(slope,chosen["slope"],atol=1e-9,rtol=0)
+    receipt=dict(coef=chosen["coefficient"],slope=float(slope),fitted_coefficient=coef.tolist(),dates=[0],
+                 fit_2_sha256=s.sha(archived),rows=len(b.d.rows),searches=len(b.starts),
+                 dose=[-.14+float(coef[0]),float(coef[1])],column_order=["purpose","other_licensed"])
+    s.write_json(scratch/"validated.json",receipt)
+    print("Verified fit_2 from D0",receipt,flush=True)
+
+def restore142(dst,ref118):
+    path=dst/"shift142"
+    baseline=json.loads((path/"trial.json").read_text())
+    assert baseline["files"]["purpose"]==s.sha(path/"purpose.npz")
+    assert baseline["v118_sha256"]==s.sha(dst/"shift118/intermittent.npy")
+    reference=np.array(ref118,copy=True)
+    with np.load(path/"purpose.npz") as sparse:
+        reference.reshape(-1,10)[sparse["slots"]]=sparse["ranks"]
+    return reference
+
+def freeze(dst,scratch,work):
+    from v27 import uncertainty as u
+    from v20 import recent
+    from v118.trajectory import keys
+    from v118.skip import adjustment
+    check=json.loads((scratch/"validated.json").read_text())
+    assert check["dates"]==[0] and check["coef"]==[-.30,0.]
+    d0=np.array(check["coef"])
+    root142=dst/"shift142"
+    lang=json.loads((root142/"text.json").read_text())
+    assert lang["input_sha256"]==s.sha(dst/"data/test.csv.gz")
+    def load(name):
+        file=root142/name/"test.npy"
+        assert s.sha(file)==lang[name]["sha256"]
+        return np.load(file)
+    role,code=load("grammar"),load("preposition")
+    assert u.ROOT==recent.ROOT==dst
+    old=dst/"shift109"
+    control=json.loads((old/"candidate.json").read_text())
+    assert control["sha256"]==s.sha(old/"veto.npy")
+    prior=json.loads((old/"frozen.json").read_text())
+    for file,h in prior["files"].items():assert s.sha(old/file)==h
+    ref=np.load(old/"veto.npy",mmap_mode="r")
+    assert ref.shape==(1+s.MASKS*len(s.CUTS),19084,10)
+    path118=dst/"shift118/intermittent.npy"
+    assert json.loads((path118.parent/"trial.json").read_text())["sha256"]==s.sha(path118)
+    ref118=np.load(path118,mmap_mode="r")
+    scratch.mkdir(parents=True,exist_ok=True)
+    ref142=restore142(dst,ref118)
+    tops={k:np.zeros_like(ref) for k in NAMES}
+    calls=set();masks=[];state={}
+    original_freeze,original_previous,rank=s.freeze,u.prior_rows,s.top_tens
+    def track(clock,keep):
+        result=original_previous(clock,keep)
+        state.update(links=result,retention=float(keep.mean()))
+        return result
+    def forward(dst,trial_folder,work,observer):
+        def collect(b,a,encoder,rep,j,base):
+            # The original observer first validates V102 and then ranks V109.
+            vectors=[]
+            def save(e,x):
+                assert e is encoder
+                vectors.append(x)
+                return rank(e,x)
+            with patch.object(s,"top_tens",new=save):
+                observer(b,a,encoder,rep,j,base)
+            assert len(vectors)==2
+            v109=vectors[-1]
+            i=0 if rep<0 else 1+len(s.CUTS)*rep+j
+            assert i not in calls
+            calls.add(i)
+            np.testing.assert_array_equal(rank(encoder,v109),ref[i])
+            if rep<0:state["items"]=keys("test")[b.d.rows]
+            x=a.copy()
+            cut=s.CUTS[j]
+            hidden=(x[:,8]>0)&(x[:,10]<cut)
+            x[hidden,8]=0
+            h=adjustment(b,x,prior=state["links"],item=state["items"])
+            v118=v109+h
+            np.testing.assert_array_equal(rank(encoder,v118),ref118[i])
+            flags=columns(b,x,role,code)
+            d=text_delta(b,x,role,code)
+            np.testing.assert_array_equal(d["purpose"],-.14*flags[:,0])
+            np.testing.assert_array_equal(d["licensed"],-.14*flags.any(axis=1))
+            v142=v118+d["purpose"]
+            np.testing.assert_array_equal(rank(encoder,v142),ref142[i])
+            # The first variant uses only the reconstructed D0 coefficients.
+            # The second is the stated post-hoc fixed rule, expressed as absolute penalties.
+            tested=dict(separate=v142+flags@d0,
+                        fixed_retrospective=v118+flags@np.array(FIXED))
+            # Use the feature contributions for diagnostics. Subtracting two
+            # scores can introduce cancellation noise as the history changes.
+            result=dict(separate=flags@d0,
+                        fixed_retrospective=flags@(np.array(FIXED)+[.14,0.]))
+            for k,value in tested.items():
+                np.testing.assert_allclose(value,v142+result[k],atol=1e-13,rtol=0)
+            if rep<0:np.testing.assert_array_equal(h,adjustment(b,a))
+            if j==0:
+                assert len(masks)==rep+1
+                assert control["masks"][rep+1]["retention"]==state["retention"]
+                state["fixed"]=result
+                masks.append(dict(rep=rep,retention=state["retention"],valid_prior=int(state["links"][1].sum()),horizons={}))
+            record=dict(hidden=int(hidden.sum()),purpose=int(flags[:,0].sum()),other_licensed=int(flags[:,1].sum()))
+            for name in NAMES:
+                delta=result[name]
+                assert np.isfinite(delta).all() and np.all(delta<=0.) and not (delta[x[:,8]>0]!=0).any()
+                active=np.logical_or.reduceat(delta!=0,b.starts)
+                tops[name][i]=rank(encoder,tested[name])
+                np.testing.assert_array_equal(tops[name][i,~active],ref142[i,~active])
+                changes=int((state["fixed"][name]!=delta).sum())
+                assert changes==int((delta!=0).sum()-(state["fixed"][name]!=0).sum())
+                record[name]=dict(affected=int(active.sum()),changed_scores=int((delta!=0).sum()),
+                     censoring_changes=changes,
+                     changed_top10=int(np.any(tops[name][i]!=ref[i],axis=1).sum()),
+                     changed_vs_v142=int(np.any(tops[name][i]!=ref142[i],axis=1).sum()))
+            masks[-1]["horizons"][str(cut)]=record
+        original_freeze(dst,trial_folder,work,observer=collect)
+    # Keep the verified V109 baseline as the sole control copy on disk.
+    with replay_directory(scratch) as trial:
+        with patch.object(u,"prior_rows",new=track),patch.object(s,"freeze",new=forward):
+            previous.freeze(dst,trial,work)
+        assert calls==set(range(len(ref)))
+        replay=json.loads((trial/"frozen.json").read_text())
+        for k in prior:
+            if k!="peak_freeze_rss_mib":assert replay[k]==prior[k],k
+        assert json.loads((trial/"candidate.json").read_text())==control
+    files={}
+    for name,arr in tops.items():
+        slot=np.flatnonzero(np.any(arr!=ref118,axis=2))
+        file=scratch/f"{name}.npz"
+        np.savez_compressed(file,slots=slot,ranks=arr.reshape(-1,10)[slot])
+        files[name]=s.sha(file)
+    s.write_json(scratch/"trial.json",dict(primary="separate",fitted=check,text=lang,
+        retrospective=dict(fixed_penalties=list(FIXED),note="External fixed configuration supplied after historical exploration, not an independent D0 choice."),verified_v142_rankings=len(calls),
+        v142_sha256=s.sha(root142/"purpose.npz"),files=files,shape=list(ref.shape),
+        v118_sha256=s.sha(path118),
+        v109_sha256=control["sha256"],verified_v109_rankings=len(calls),control_top10_sha256=replay["files"],
+        verified_v118_rankings=len(calls),
+        score_dates=[4],fit_dates=[0],checkpoint=control["checkpoint"],
+        original_swap_queries=control["original_swap_queries"],verified_all_v109_masks=True,
+        masks=masks,cutoffs=list(s.CUTS),weights=s.SHARES.tolist(),source_sha256={p:s.sha(s.PROJECT/p) for p in ("v142/add.py","v146/fit.py","v146/baseline.py","v118/trajectory.py","v118/skip.py")},
+        full_top10_changes={k:int(np.any(arr[0]!=ref[0],axis=1).sum()) for k,arr in tops.items()},
+        peak_freeze_rss_mib=replay["peak_freeze_rss_mib"],full_direct_features_verified=True))
+    print("V146 both variants frozen",flush=True)
+
+def measure(dst,scratch,work):
+    from evaluate import PreparedNDCG
+    from v27.uncertainty import ci
+    receipt=json.loads((scratch/"trial.json").read_text())
+    assert tuple(receipt["files"])==tuple(NAMES) and receipt["verified_v109_rankings"]==receipt["verified_v118_rankings"]==61
+    for k,h in receipt["files"].items():assert s.sha(scratch/f"{k}.npz")==h
+    assert receipt["v142_sha256"]==s.sha(dst/"shift142/purpose.npz")
+    assert receipt["verified_v142_rankings"]==61 and receipt["fitted"]["dates"]==[0]
+    old=dst/"shift109";control118=dst/"shift118/intermittent.npy"
+    assert receipt["v109_sha256"]==s.sha(old/"veto.npy") and receipt["v118_sha256"]==s.sha(control118)
+    assert receipt["control_top10_sha256"]==json.loads((old/"frozen.json").read_text())["files"]
+    def compare(values,original,by_cut,mix,contact,cluster):
+        # The V99 evaluator verifies row keys and outcomes before this callback.
+        y=np.load(s.PROJECT/"cache/y_train.npy",mmap_mode="r")[np.load(work/"provenance/test_rows.npy")]
+        m=PreparedNDCG(np.load(dst/"cache/g_test.npy"),np.load(dst/"cache/item_test.npy"),y)
+        eligible=m.ideal>0
+        np.testing.assert_array_equal(np.maximum.reduceat(y,m.starts)[eligible]==3,contact)
+        def split(x):
+            full=x[0]
+            masks=x[1:].reshape(s.MASKS,len(s.CUTS),len(full))
+            each=masks.mean(axis=0)
+            mixed=np.einsum("s,sq->q",s.SHARES,each)
+            per_mask=np.einsum("s,rsq->rq",s.SHARES,masks).mean(axis=1)
+            np.testing.assert_allclose(per_mask.mean(),mixed.mean(),atol=1e-14,rtol=0)
+            return dict(full=full,test_mix=mixed,**{str(t):each[j] for j,t in enumerate(s.CUTS)}),per_mask
+        def score(tops):
+            order=tops[:,eligible]
+            gain=np.where(order==s.ENC_PAD,0,y[m.starts[eligible,None]+np.where(order==s.ENC_PAD,0,order)])
+            scores=np.stack([values(x) for x in tops])
+            np.testing.assert_allclose(gain@m.discount/m.ideal[eligible],scores,rtol=0,atol=6e-16)
+            return *split(scores),gain
+        baseline=np.load(control118,mmap_mode='r')
+        refs={"v109":score(np.load(old/"veto.npy",mmap_mode="r")),"v118":score(baseline),"v142":score(restore142(dst,baseline)),
+              "blend99":score(np.broadcast_to(np.load(old/"plain.npy",mmap_mode="r")[0],baseline.shape))}
+        groups=dict(all=np.ones(len(contact),bool),contact=contact,no_contact=~contact)
+        rows=[];actions=[];replicates=[];checks={}
+        for v in (109,118,142):
+            folder=s.PROJECT/f"results_v{v}/gap"
+            if not (folder/"paired.csv").exists():folder=s.PROJECT/f"v{v}/reference/gap"
+            recorded=pd.read_csv(folder/"paired.csv",dtype={"scenario":str},float_precision="round_trip").query("reference=='blend99'")
+            if v==142:recorded=recorded.query("model=='purpose'")
+            assert len(recorded)==len(groups)*(len(s.CUTS)+2)
+            for record in recorded.itertuples():
+                mask=groups[record.stratum]
+                np.testing.assert_allclose(refs[f"v{v}"][0][record.scenario][mask].mean(),record.ndcg,atol=1e-14,rtol=0)
+                np.testing.assert_allclose(refs["blend99"][0][record.scenario][mask].mean(),record.reference_ndcg,atol=1e-14,rtol=0)
+            rep=pd.read_csv(folder/"replicates.csv",float_precision="round_trip")
+            if v==142:rep=rep.query("model=='purpose'")
+            np.testing.assert_allclose(refs[f"v{v}"][1],rep[{109:"veto",118:"intermittent",142:"ndcg"}[v]],atol=1e-14,rtol=0)
+        for model in NAMES:
+            tops=np.array(baseline,copy=True)
+            with np.load(scratch/f"{model}.npz") as sparse:
+                tops.reshape(-1,10)[sparse["slots"]]=sparse["ranks"]
+            assert int(np.any(tops[0]!=np.load(old/"veto.npy",mmap_mode="r")[0],axis=1).sum())==receipt["full_top10_changes"][model]
+            forecast,rep,right=score(tops)
+            checks[model]={}
+            for j,xx in enumerate(rep):
+                replicates.append(dict(model=model,replicate=j,ndcg=xx,v109=refs["v109"][1][j],v118=refs["v118"][1][j],
+                    v142=refs["v142"][1][j],delta=xx-refs["v142"][1][j],vs_v109=xx-refs["v109"][1][j],vs_v118=xx-refs["v118"][1][j],vs_blend99=xx-refs["blend99"][1][j]))
+            for label,(reference,_,left) in refs.items():
+                direct={}
+                for target,key in [(1,"open"),(3,"contact")]:
+                    present=right==target;before=left==target
+                    diff=present.astype(float)-before
+                    direct[key+"_delta"]=split((diff@m.discount)*target/m.ideal[eligible])[0]
+                    direct[key+"_in"]=split((present&~before).sum(axis=2))[0]
+                    direct[key+"_out"]=split((~present&before).sum(axis=2))[0]
+                move=(left==3)!=(right==3)
+                counts=(right[0]==1).sum(axis=1)-(left[0]==1).sum(axis=1)
+                checks[model][label]=dict(contact_rank_changed_any=int(move.any(axis=(0,2)).sum()),
+                    full_queries_gaining_open=int((counts>0).sum()),full_queries_losing_open=int((counts<0).sum()),
+                    full_net_open_slots=int(counts.sum()),full_net_contact_slots=int((right[0]==3).sum()-(left[0]==3).sum()))
+                for scenario,x in forecast.items():
+                    diff=x-reference[scenario]
+                    np.testing.assert_allclose(diff,direct["contact_delta"][scenario]+direct["open_delta"][scenario],atol=2e-15,rtol=0)
+                    for tag,where in groups.items():
+                        d=diff[where];w=np.ones(len(d));labels=cluster[where]
+                        c=ci(d,w,labels)
+                        key=dict(scenario=scenario,stratum=tag,model=model,reference=label,n=len(d))
+                        rows.append(dict(**key,clusters=c["clusters"],ndcg=x[where].mean(),reference_ndcg=reference[scenario][where].mean(),
+                            delta=c["mean"],low95=c["ci95"][0],high95=c["ci95"][1],wins=int((d>1e-14).sum()),losses=int((d< -1e-14).sum())))
+                        effect=dict(key)
+                        for k,z in direct.items():
+                            if k.endswith("_delta"):
+                                e=ci(z[scenario][where],w,labels)
+                                effect.update({k:e["mean"],k+"_low95":e["ci95"][0],k+"_high95":e["ci95"][1]})
+                            else:effect[k]=z[scenario][where].sum()
+                        actions.append(effect)
+        receipt.update(eligible=len(cluster),eligible_with_contact=int(contact.sum()),clusters=int(len(np.unique(cluster))),
+            verified_aggregate_controls=True,by_model=checks,
+            design="Apply the separate D0 calibration to V142 after censoring the corresponding view fields and rebuilding prior exposures under the same V99 masks. V109, V118 and V142 ranking arrays replayed exactly. fixed_retrospective is a separate post-hoc check of two fixed score penalties. No coefficients from later dates are read.",
+            direct_effects="Same full query IDCG for each contribution. Entries and exits count changes in positional action indicators, including moves inside the first ten.",
+            intervals="Pointwise 95% paired intervals clustered by full-history repeat component, masks and cutoffs averaged within query. Historical dates reused.")
+        OUT.mkdir(parents=True,exist_ok=True)
+        assert len(rows)==len(actions)==len(NAMES)*len(groups)*len(refs)*(len(s.CUTS)+2)
+        summary=pd.DataFrame(rows)
+        summary.to_csv(OUT/"paired.csv",index=False)
+        pd.DataFrame(actions).to_csv(OUT/"actions.csv",index=False)
+        pd.DataFrame(replicates).to_csv(OUT/"replicates.csv",index=False)
+        s.write_json(OUT/"audit.json",receipt)
+        print(summary.query("scenario in ['full','test_mix'] and stratum=='all'").to_string(index=False))
+    s.measure(dst,old,work,OUT,observer=compare)
+
+def main():
+    cli=argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("stage",choices=("validate","freeze","measure"))
+    cli.add_argument("--isolated",type=Path,default=Path("/tmp/scoring98"))
+    cli.add_argument("--work",type=Path,default=Path("/tmp/gap98"))
+    args=cli.parse_args();dst=args.isolated.resolve();work=args.work.resolve()
+    assert dst!=s.PROJECT and (dst/".isolated98").read_text()==str(work)
+    scratch=dst/"shift146";scratch.mkdir(exist_ok=True)
+    if args.stage=="validate":return validate(dst,scratch,work)
+    sys.path.insert(0,str(dst))
+    import v107,v108,v109,v118
+    for pkg in (v107,v108,v109,v118):
+        pkg.__path__=[str(s.PROJECT/pkg.__name__)]
+    (freeze if args.stage=="freeze" else measure)(dst,scratch,work)
+
+if __name__=="__main__":main()
