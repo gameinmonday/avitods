@@ -23,3 +23,5 @@ python -m v45.reproduce --version 79 --data-dir data --work-dir ../v79-clean
 ```
 
 Для повторного использования 25 исходных массивов можно добавить `--reuse-components ../v67-clean`. В обоих режимах прогноз V67 создаётся заново с тремя сохранёнными микромоделями. Сборщик проверяет его хеш, затем формирует TXT, CSV и CSV.GZ в каталоге `../v79-clean/results_v79/price_anchor/recent_budget/`. [Контрольные суммы](reference/price_anchor/recent_budget/export.json)
+
+В отдельной рабочей папке с 25 входными массивами заново рассчитана V67, после чего все три файла V79 совпали побитово. [Протокол проверки](reference/replay.json)

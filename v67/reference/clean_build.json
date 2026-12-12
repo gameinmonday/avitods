@@ -1,0 +1,195 @@
+{
+  "version": 67,
+  "source_commit": "d3db30aa7e8880c2ed0896ecf88b4d97b58d26dd",
+  "mode": "train V3, use published V6 weights, build V9 phrase features",
+  "commands": [
+    "python v3/submit.py",
+    "python -m v6.predict_release",
+    "python v9/text_features.py test",
+    "python -m v67.export"
+  ],
+  "python": "3.12.14",
+  "packages": {
+    "numpy": {
+      "installed": "2.3.5",
+      "reference": "2.3.5"
+    },
+    "pandas": {
+      "installed": "2.2.3",
+      "reference": "2.2.3"
+    },
+    "scipy": {
+      "installed": "1.17.0",
+      "reference": "1.17.0"
+    },
+    "scikit-learn": {
+      "installed": "1.8.0",
+      "reference": "1.8.0"
+    },
+    "lightgbm": {
+      "installed": "4.6.0",
+      "reference": "4.6.0"
+    },
+    "torch": {
+      "installed": "2.15.0+cpu",
+      "reference": "2.15.0+cpu"
+    },
+    "navec": {
+      "installed": "0.10.0",
+      "reference": "0.10.0"
+    },
+    "pymorphy3": {
+      "installed": "2.0.6",
+      "reference": "2.0.6"
+    },
+    "pymorphy3-dicts-ru": {
+      "installed": "2.4.417150.4580142",
+      "reference": "2.4.417150.4580142"
+    }
+  },
+  "frozen_upper_layers": [
+    "V6 tiny.pt",
+    "V22 production.pt",
+    "V24 fitted coefficients",
+    "V27 five routing classifiers",
+    "V67 two additional V6 networks"
+  ],
+  "score_array_sha256": "1f93005f0677d45425410dc34740a560a50f9c04e01c5c89d731615230c90c2a",
+  "sha256": {
+    "submission-top10.txt": "5d966ccca5b5c08cf8e87778cb68c67b25cfb45912a4cbd5de6ebece8a927a9f",
+    "submission.csv": "023862f908d4ee27d7cb4a35bdbba7a83a2a87643ed283101df3e847923a44cc",
+    "submission.csv.gz": "8495497bae7557421b6f8e27c4961671f671b6140e0eac922fa426efb56d637a"
+  },
+  "matches_frozen_release": {
+    "submission-top10.txt": true,
+    "submission.csv": true,
+    "submission.csv.gz": true
+  },
+  "compared_arrays": {
+    "cache/g_test.npy": {
+      "original_sha256": "322b2c3890c8583fc00e0e09259b42a4cf36e65d368e82e841d68e042b876692",
+      "rebuilt_sha256": "322b2c3890c8583fc00e0e09259b42a4cf36e65d368e82e841d68e042b876692",
+      "equal": true
+    },
+    "cache/item_test.npy": {
+      "original_sha256": "dffc16924ab77d7e8d1ef5e25e376cb96bdcb04ac4ef57883bdd88ad5616eda8",
+      "rebuilt_sha256": "dffc16924ab77d7e8d1ef5e25e376cb96bdcb04ac4ef57883bdd88ad5616eda8",
+      "equal": true
+    },
+    "cache/pred_boost_test.npy": {
+      "original_sha256": "e9b8a0ca57d6fd7a05e5018304b7c5a0827c2d8cf443f6d89e3caaa04db3acfc",
+      "rebuilt_sha256": "e9b8a0ca57d6fd7a05e5018304b7c5a0827c2d8cf443f6d89e3caaa04db3acfc",
+      "equal": true
+    },
+    "cache/pred_nn_test.npy": {
+      "original_sha256": "7b2f4b18d0bef6a9dc55ae0137322dbd1c91dba78e9200d1e078618f5cc3cbf5",
+      "rebuilt_sha256": "7b2f4b18d0bef6a9dc55ae0137322dbd1c91dba78e9200d1e078618f5cc3cbf5",
+      "equal": true
+    },
+    "results_v9/text/phrase_test.npy": {
+      "original_sha256": "cd2ef61d3998c948f6c05bed620c28329f464097335a72832fadf1ea08b153b8",
+      "rebuilt_sha256": "cd2ef61d3998c948f6c05bed620c28329f464097335a72832fadf1ea08b153b8",
+      "equal": true
+    },
+    "v2/models/vechistory_test.npy": {
+      "original_sha256": "3cc60956c8a6be861bd1de7c7beb40fc3eeb214144ea6a3f88aa7fb9b82f3260",
+      "rebuilt_sha256": "3cc60956c8a6be861bd1de7c7beb40fc3eeb214144ea6a3f88aa7fb9b82f3260",
+      "equal": true
+    },
+    "v2/models/veclambda_test.npy": {
+      "original_sha256": "4b58be9c60cb4a5ed91070c476c7777dcd6c31eca9d139db0ebb7c5cb7dc92e2",
+      "rebuilt_sha256": "4b58be9c60cb4a5ed91070c476c7777dcd6c31eca9d139db0ebb7c5cb7dc92e2",
+      "equal": true
+    },
+    "v2/neural/pred_test.npy": {
+      "original_sha256": "7c8e720214fc6f51fdfdda8083dc48c3446ae7df815531fa5d392541e2a3e21f",
+      "rebuilt_sha256": "7c8e720214fc6f51fdfdda8083dc48c3446ae7df815531fa5d392541e2a3e21f",
+      "equal": true
+    },
+    "v2/pctr_neural/teacher_test.npy": {
+      "original_sha256": "65ebf7b762c85472b29fa451d745b52c32dfd14bdd8b15b03bd9b5e6663f6391",
+      "rebuilt_sha256": "65ebf7b762c85472b29fa451d745b52c32dfd14bdd8b15b03bd9b5e6663f6391",
+      "equal": true
+    },
+    "v2/sparse_test.npy": {
+      "original_sha256": "83cfd83f6e88d8a51bc397550a7de2d8cca1350caf4a0c477fd2177160685343",
+      "rebuilt_sha256": "83cfd83f6e88d8a51bc397550a7de2d8cca1350caf4a0c477fd2177160685343",
+      "equal": true
+    },
+    "v3/final_test.npy": {
+      "original_sha256": "3c21abb4ad973c2e0236d8d0a2682f2e6f0699593b599037d728eb07fed970e2",
+      "rebuilt_sha256": "3c21abb4ad973c2e0236d8d0a2682f2e6f0699593b599037d728eb07fed970e2",
+      "equal": true
+    },
+    "v3/shortlist/family_test.npy": {
+      "original_sha256": "0827b700a97ac086325fa7b729d436eb173c652cb16a6165eac4e3abe65c369e",
+      "rebuilt_sha256": "0827b700a97ac086325fa7b729d436eb173c652cb16a6165eac4e3abe65c369e",
+      "equal": true
+    },
+    "v6/tiny/pred_test.npy": {
+      "original_sha256": "cc16ce18c95b882e4b4ff0f669b83b10ce658578f245927ef8b8b6763b6c70f2",
+      "rebuilt_sha256": "cc16ce18c95b882e4b4ff0f669b83b10ce658578f245927ef8b8b6763b6c70f2",
+      "equal": true
+    },
+    "v6/tiny/probs_test.npy": {
+      "original_sha256": "37af97e84cc9de7b04953387de210c18004b85c6df991d22199d4be2d84963e7",
+      "rebuilt_sha256": "37af97e84cc9de7b04953387de210c18004b85c6df991d22199d4be2d84963e7",
+      "equal": true
+    },
+    "cache/day_train.npy": {
+      "original_sha256": "94d269896dd92bff31c45351a6b94933c67aac5480b3284beb353bdd6420ae71",
+      "rebuilt_sha256": "94d269896dd92bff31c45351a6b94933c67aac5480b3284beb353bdd6420ae71",
+      "equal": true
+    },
+    "cache/g_train.npy": {
+      "original_sha256": "242aa1713715f4449090758b5850f0e7581d39c8e78c8c4e910f6331c883abf5",
+      "rebuilt_sha256": "242aa1713715f4449090758b5850f0e7581d39c8e78c8c4e910f6331c883abf5",
+      "equal": true
+    },
+    "cache/X_train.npy": {
+      "original_sha256": "75331f12b5e46b66f39c607ef4b5fd415dd5b5b40be26a1eb89bab5251c7997d",
+      "rebuilt_sha256": "75331f12b5e46b66f39c607ef4b5fd415dd5b5b40be26a1eb89bab5251c7997d",
+      "equal": true
+    },
+    "cache/day_test.npy": {
+      "original_sha256": "af75ebf6a62c44d6f76b65c30e1107cec81e6133778e364e2ff465455e98d593",
+      "rebuilt_sha256": "af75ebf6a62c44d6f76b65c30e1107cec81e6133778e364e2ff465455e98d593",
+      "equal": true
+    },
+    "cache/X_test.npy": {
+      "original_sha256": "44f916e0a9245d9fad97af931baa6a09d545890535b7835fa611b26dbade472d",
+      "rebuilt_sha256": "44f916e0a9245d9fad97af931baa6a09d545890535b7835fa611b26dbade472d",
+      "equal": true
+    },
+    "v3/baseline_test.npy": {
+      "original_sha256": "06e2ee386e57ce4f0db0f69ca71cd61441b893e235ebd9ceb7263ffcc846d374",
+      "rebuilt_sha256": "06e2ee386e57ce4f0db0f69ca71cd61441b893e235ebd9ceb7263ffcc846d374",
+      "equal": true
+    },
+    "cache/names.json": {
+      "original_sha256": "bf61d97450eeb9d1fff83660751b9b1e46c92f85f279723a728b4b82abad643e",
+      "rebuilt_sha256": "bf61d97450eeb9d1fff83660751b9b1e46c92f85f279723a728b4b82abad643e",
+      "equal": true
+    },
+    "cache/relative_test.npy": {
+      "original_sha256": "c68d029e473146b04cd36be1f258524ced6ad4c85541332ae873998f78e9d34c",
+      "rebuilt_sha256": "c68d029e473146b04cd36be1f258524ced6ad4c85541332ae873998f78e9d34c",
+      "equal": true
+    },
+    "cache/text_test.npy": {
+      "original_sha256": "6689a507059647d1f4a017e87590929c4409f756b40f786ad9ef9129af625d71",
+      "rebuilt_sha256": "6689a507059647d1f4a017e87590929c4409f756b40f786ad9ef9129af625d71",
+      "equal": true
+    },
+    "cache/context_test.npy": {
+      "original_sha256": "c9951ad4516cc61c91aec41b740b1e9dfac5190afddcf2a59748edc9ac6e2bc1",
+      "rebuilt_sha256": "c9951ad4516cc61c91aec41b740b1e9dfac5190afddcf2a59748edc9ac6e2bc1",
+      "equal": true
+    },
+    "v2/cache/history_context_test.npy": {
+      "original_sha256": "347ba1dc6e7abbc21681db98eae22d2f2fed376972bc17ad6988fab06b2e02c8",
+      "rebuilt_sha256": "347ba1dc6e7abbc21681db98eae22d2f2fed376972bc17ad6988fab06b2e02c8",
+      "equal": true
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "version": 81,
+  "source_commit": "7423d2cb1b5f2c520aa2dc3feb9a2d55914819bd",
+  "mode": "reuse explicit components",
+  "commands": [
+    "python -m v81.export"
+  ],
+  "python": "3.12.14",
+  "packages": {
+    "numpy": {
+      "installed": "2.3.5",
+      "reference": "2.3.5"
+    },
+    "pandas": {
+      "installed": "2.2.3",
+      "reference": "2.2.3"
+    },
+    "scipy": {
+      "installed": "1.17.0",
+      "reference": "1.17.0"
+    },
+    "scikit-learn": {
+      "installed": "1.8.0",
+      "reference": "1.8.0"
+    },
+    "lightgbm": {
+      "installed": "4.6.0",
+      "reference": "4.6.0"
+    },
+    "torch": {
+      "installed": "2.15.0+cpu",
+      "reference": "2.15.0+cpu"
+    }
+  },
+  "frozen_upper_layers": [
+    "V6 tiny.pt",
+    "V22 production.pt",
+    "V24 fitted coefficients",
+    "V27 five routing classifiers",
+    "V67 two additional V6 networks"
+  ],
+  "score_array_sha256": "e6b0d4114a02b215cf3a29e8dff9a50aa4bf7ef439e58b78d7102839c4b9fb5f",
+  "sha256": {
+    "submission-top10.txt": "5c3c6cad4f7a47ed6f09bc8fc7c34ac6ce5b5a75a92c17e2169c116bf2f944f5",
+    "submission.csv": "e059d816d38bd45ecae63ec00f696bcda51400b408bbd85054db781c0edea483",
+    "submission.csv.gz": "ea27020e86d07f7c65133cf1921746d5e2b85c60e4a305b389e6cd140bca0f89"
+  },
+  "matches_frozen_release": {
+    "submission-top10.txt": true,
+    "submission.csv": true,
+    "submission.csv.gz": true
+  },
+  "components": "25 arrays rebuilt from the original competition files in the V67 audit, see v67/reference/clean_build.json. No precomputed V67 or V79 scores used."
+}
