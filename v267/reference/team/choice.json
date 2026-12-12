@@ -1,0 +1,17 @@
+{
+  "anchor": "V248 penalty",
+  "primary": "teacher",
+  "source": {
+    "v260/fit.py": "610ffbc7a6d2bb59b99981c885af370f7331f34f8b5e8b09310d533ccc891931",
+    "v260/model.py": "c883c1c69088598b7db3f7820eb56e7d9109de1c48be60031730b2402ce8dd20",
+    "v263/stack.py": "e7efcfa66dfb3a1f4f0d66ed4eb1aacb2a0b4772eb82d6f3e8e16a32bfee92e1",
+    "v258/stack.py": "d49277890f6aa00b9fb5692fffc30d04ce8c2549a2f6aa202f9baa512d8b7c95",
+    "v222/guard.py": "3989183664abb7f1ce486f57f0f824efee17b21f20f45982541e834e43b97f12",
+    "v261/attend.py": "676655cfc5e7b6a1c6b25b8e58a423ac63abb800c82fba1bc429de4c230720cf",
+    "v250/base.py": "9d6dab23875d68d961aacb9763afd44a3e77c5e854fb3507dac3b3a1033416f7"
+  },
+  "rule": "Use V258 top-three review first, then three V260 ranking heads with V263 contact veto on the resulting 4-10 permutation. Test omitting the veto, requiring four or five of six with V254, voting on the average of each pair of seed predictions, four of six with no contact veto, applying both ensembles in succession or using the difference between families. Same strength .04 throughout. No weight search.",
+  "gate": "Assess V248, V261 and V263 increments, D0–2, D3 (at least three folds), D4, all and late with and without weights, D0->4 and contact gains. Reused validation dates.",
+  "sha256": "c568bfce4fa362ad6aef9ca18aedf42c2168645ce030319af05a892f0fb3c70b",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

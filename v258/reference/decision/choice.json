@@ -1,0 +1,22 @@
+{
+  "number": 258,
+  "method": "review",
+  "parent": [
+    248,
+    "penalty"
+  ],
+  "rule": "Reconsider V240 proposals to promote a row from places 4-10 to 2-3 by its archived price. Keep them if at least two of three V6 seeds predict no discounted contact loss relative to a price-capped prefix. Otherwise keep the capped top three and order the rest as in V240. Apply the identical V235 penalty afterwards.",
+  "parent_scores": "9a6129407d55d9cbc3255905e5b527ff6a284af422787972cc2837f213e302f4",
+  "source": {
+    "v178/decision.py": "185c89dbee0fd5b30f1c0705fe982ac479cecda08fccf98211c9cef644981ee0",
+    "v180/context.py": "724ebe6a933e7b74b21e824d27704afb252b53ed420961710c6d86ccad2b182e",
+    "v240/predict.py": "e0b464e99457f61d5ed188927eb7ddd544c372db86dcf87f85d71fdd16917b2b",
+    "v240/rules.py": "fa7ae50e6743365e907678c1e74abe6f9600a3ab0bb5664af12ad6b705f88d82",
+    "v247/release.py": "88bed203fc0294ecfe964500ec924655b1e5d2ace7f1c1bd6807bed8a8f94682",
+    "v258/decision.py": "0fbed41fdaef28b475176643397c1bef2260d89065f957b0b1e5aff8061cbd8c",
+    "v258/export.py": "83422feb8449f2e52e6f6ec08f4c6f1aadd25aa1a380cb7cc324e1a79b56f4fa",
+    "v258/predict.py": "f4460ee142000fcaba15e3a0fc9081464e491b9821bb1fbcdc0516e0f6dd8624",
+    "v6/tiny.py": "c4ba4bdd3f0d8e3728254f220b6ed6898c1f5f0a344745792bdadd970257f652",
+    "v67/export.py": "6b015f5365743855fb2165d374fc95eb5550d449e01c567d81a9021f33470a9d"
+  }
+}

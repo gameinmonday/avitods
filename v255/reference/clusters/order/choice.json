@@ -1,0 +1,30 @@
+{
+  "primary": "isolated",
+  "alternatives": [
+    "isolated",
+    "nearby",
+    "persistent",
+    "durable",
+    "cluster"
+  ],
+  "anchor": "V248 penalty",
+  "sources": {
+    "v240/peers.cpp": "e6754874560f358a7b0ab5fb7ffddb1573119977fca7fb014a380255a328a71d",
+    "v240/build.py": "498824b7d46118e4cd6f4a0445c1315bc164bbe9d433fc5a4efd11250d5a8cb9",
+    "v255/market.py": "236e8174ba4478ffd2582841962e7bd7cfd0874ce67810e0f40d08e16bd3df8f",
+    "v255/features.py": "fa6fb3eb998db9eb6968008819411f9e1aa31e86ddbcf88b7afc93797b01fd59",
+    "v255/cluster_index.py": "8d384397aa0d8cb4ec0b07811a95908bf33c93d71d0d65cf558781ae962b6038",
+    "v255/cluster_screen.py": "05edf04c12b90d766c97f5ccea87489ad18d58f55038de2f6152bce6310bd972",
+    "v246/directions.py": "f979bee9d13cb635961d648a129eb8f022af76b987e015bd4c5d529a877a9d4f",
+    "v250/base.py": "9d6dab23875d68d961aacb9763afd44a3e77c5e854fb3507dac3b3a1033416f7",
+    "results_v255/clusters/early/screen_summary.csv": "1a4ba0381b7eee24e8b772052da5a0350809297c195387d72d50bfc39534131f"
+  },
+  "schedule": "D0 opposite query text fold including a separate graph for each side. D1 D0, D2 D0-1, D3 and D4 D0-2, gap D0. No target column in retrieval or clustering.",
+  "graph": "An item displayed in d distinct markets contributes 1/(d-1) per pair. Require weight at least 5, sort links by shared weight divided by the geometric mean of market inventory sizes, merge greedily up to four locations per cluster. No links for unseen markets. In the new archive, deduplicate listings within market clusters and retrieve by category and title as before.",
+  "rules": "All shifts subtract .10 on previously unseen positive-price items. Require at least 5 peers for each reference used. A low price means bottom quartile while relative pCTR ranks in the top quartile. Isolated requires low price locally and nationally but not in an available wider cluster. Preserve first and all positions after 10.",
+  "controls": "Other variants rerank the first 10. Nearby requires low price locally and a higher local premium than the median among at least 3 rows with the same local-cluster comparisons. Persistent requires all three low-price conditions. Durable requires low price locally and in cluster with both premiums above their typical level. Cluster uses the wider market alone for low price and requires its premium above the typical level.",
+  "development": "Screened seven fixed shifts with and without protecting the winner. Isolated was the only candidate ahead on each early date, with +10.67 x 1e-6 from 21 wins and 11 losses. Persistent led on early pooled metric but D0 was negative. Tiny samples. Original unclustered V255 had negative cold transfer, so pay attention to gap checks.",
+  "gate": "Assess net gains over V248 in early, D3 with 3/5 groups, D4, late, all, weighted late/all and D0 to D4. Inspect contacts, masks and winner sensitivity. Multiple reuse of these validation dates.",
+  "sha256": "eb9c1cde848e79c9398955370d4346283297d6f23a61bb48f68666e7f4978217",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

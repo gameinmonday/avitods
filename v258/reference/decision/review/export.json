@@ -1,0 +1,52 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "top_indices": 287393,
+  "queries_with_changed_top1_vs_v248": 0,
+  "queries_with_changed_top10_order_vs_v248": 544,
+  "test_fingerprint": "e67d5baccf816b64fcfcd41adbb07da8ddbd851b570cc7ddff737dcf96ea066c",
+  "csv_sha256": "24bf23a95d0660f869838e395577657783988490879b61ed6a73bf5e17fb4344",
+  "csv_gz_sha256": "9494ec89941acea14b585fadd6ec1a231ecc1eb1cd490eb25e8ecd7bdb6d9062",
+  "packed_bytes": 262199,
+  "packed_sha256": "03354ffac97c7d2b06b7acf58bc523fc28ab37f3b9e80e28f4f6367a534817d1",
+  "v248_packed_sha256": "c9843a05e825a9e6a24411826fc67fdd4e0573536665dc6fa1178a76b53c0945",
+  "identical_to_v248_packed": false,
+  "choice_sha256": "898459d51e08dde62db87e26a63d96e6e4ba3f3cf1b77e44ca39814f4ef4fc1e",
+  "accepted": [
+    "review"
+  ],
+  "score_vector_sha256": "f97e5a4aa674fa9dddb459433744d20537e55de37e4409690b6240b83cba784e",
+  "parent": 248,
+  "rule": "Reconsider V240 proposals to promote a row from places 4-10 to 2-3 by its archived price. Keep them if at least two of three V6 seeds predict no discounted contact loss relative to a price-capped prefix. Otherwise keep the capped top three and order the rest as in V240. Apply the identical V235 penalty afterwards.",
+  "parent_changes": {
+    "changed_top1": 0,
+    "changed_top9_positions": 1205,
+    "changed_top10_order": 544,
+    "changed_top10_set": 0,
+    "changed_positions": 1205,
+    "queries": 29368,
+    "changed_scores": 1216,
+    "by_day": {
+      "8": {
+        "n": 5965,
+        "changed": 116
+      },
+      "9": {
+        "n": 6255,
+        "changed": 104
+      },
+      "10": {
+        "n": 5627,
+        "changed": 113
+      },
+      "11": {
+        "n": 6107,
+        "changed": 108
+      },
+      "12": {
+        "n": 5414,
+        "changed": 103
+      }
+    }
+  }
+}

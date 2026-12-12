@@ -1,0 +1,52 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "top_indices": 287393,
+  "queries_with_changed_top1_vs_v258": 0,
+  "queries_with_changed_top10_order_vs_v258": 6005,
+  "test_fingerprint": "e67d5baccf816b64fcfcd41adbb07da8ddbd851b570cc7ddff737dcf96ea066c",
+  "csv_sha256": "c8c77831c939faea3e4076ce6b6db484795cf18a1846769647f22e17d82ede6b",
+  "csv_gz_sha256": "dee800c4b5c80e88a565839129a8399c8687f46996fcbf1890ddc7ff656b275d",
+  "packed_bytes": 262251,
+  "packed_sha256": "dc570a24b8f0a2039e04eb42ff83cecc0a815efd74e14c88ddb0dc97957f226e",
+  "v258_packed_sha256": "03354ffac97c7d2b06b7acf58bc523fc28ab37f3b9e80e28f4f6367a534817d1",
+  "identical_to_v258_packed": false,
+  "choice_sha256": "e409426fc861290027f8dc4728a9e96ac8d0410a6bfafd50d1d5fa4369132745",
+  "accepted": [
+    "allow"
+  ],
+  "score_vector_sha256": "61a85898c754c63f257f37e38d72d79edf37ee67446bf8d8c2fc59f410270556",
+  "parent": 258,
+  "rule": "On V258 ranks 4 through 10, vote by three separately fitted self-attention networks. Each score averages predictions at native pCTR and its daily quantile transport. Add .04 times the within-slate standardized score. Require at least two votes plus their mean for each exchange. Require at least one of the three V6 forecasts to support the resulting total discounted contact utility, otherwise retain the V258 order.",
+  "parent_changes": {
+    "changed_top1": 0,
+    "changed_top9_positions": 12218,
+    "changed_top10_order": 6005,
+    "changed_top10_set": 0,
+    "changed_positions": 13673,
+    "queries": 29368,
+    "changed_scores": 13673,
+    "by_day": {
+      "8": {
+        "n": 5965,
+        "changed": 1231
+      },
+      "9": {
+        "n": 6255,
+        "changed": 1285
+      },
+      "10": {
+        "n": 5627,
+        "changed": 1091
+      },
+      "11": {
+        "n": 6107,
+        "changed": 1247
+      },
+      "12": {
+        "n": 5414,
+        "changed": 1151
+      }
+    }
+  }
+}

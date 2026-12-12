@@ -1,0 +1,31 @@
+{
+  "primary": "premium",
+  "alternatives": [
+    "undo",
+    "premium",
+    "covered",
+    "triple"
+  ],
+  "anchor": "V248 penalty",
+  "sources": {
+    "v240/peers.cpp": "e6754874560f358a7b0ab5fb7ffddb1573119977fca7fb014a380255a328a71d",
+    "v240/build.py": "498824b7d46118e4cd6f4a0445c1315bc164bbe9d433fc5a4efd11250d5a8cb9",
+    "v240/rules.py": "fa7ae50e6743365e907678c1e74abe6f9600a3ab0bb5664af12ad6b705f88d82",
+    "v255/market.py": "236e8174ba4478ffd2582841962e7bd7cfd0874ce67810e0f40d08e16bd3df8f",
+    "v255/features.py": "fa6fb3eb998db9eb6968008819411f9e1aa31e86ddbcf88b7afc93797b01fd59",
+    "v255/cluster_index.py": "8d384397aa0d8cb4ec0b07811a95908bf33c93d71d0d65cf558781ae962b6038",
+    "v255/cluster_screen.py": "05edf04c12b90d766c97f5ccea87489ad18d58f55038de2f6152bce6310bd972",
+    "v255/counter.py": "4608861bc5157e59ef01e3da32efc116e1460feb42ec3938877dc43d267b3d4f",
+    "v248/stack.py": "0e331e71c066410a41443260b2fcef7478674bb6d791c013928e9935eb1a94b7",
+    "v250/base.py": "9d6dab23875d68d961aacb9763afd44a3e77c5e854fb3507dac3b3a1033416f7",
+    "results_v255/counter/early/summary.csv": "3b13967fd504ca2b4381f00d3820deb90b8a66c8177e3990d223c6c9b37b2bf6"
+  },
+  "schedule": "D0 opposite query text fold, D1 D0, D2 D0-1, D3 and D4 D0-2, gap D0.",
+  "motivation": "Subtracting .10 after the final ranking can demote V248 winners that were never boosted by V240. Remove a bonus inside the original mechanism instead. Additional analysis after inspecting the unclustered and clustered V255 families. Historical dates heavily reused.",
+  "rule": "Use the local low price and high relative pCTR condition already screened, with the local premium above the matched-market median. If the national V240 correction is positive, suppress that bonus. Recompute the exact positions 2–10 by the original V240 procedure, allocate V225 scores by position, then reapply the frozen V235 penalty to the same rows. The last step may change a few winners and members.",
+  "controls": "Undo uses the local quartiles without the market premium. Covered only needs five local peers. Triple requires aligned V240, local and cluster low-price/high-pCTR tests.",
+  "development": "On D0–2 premium led the four choices, +39.86 x 1e-6 from V248, contacts +6.75 and positive on all three dates. Two winners and four membership replacements. No new weights.",
+  "gate": "Assess net gains over V248 in early, D3 with 3/5 groups, D4, late, all, weighted late/all and D0 to D4. Inspect contacts and masks. Exploratory, not a new independent holdout.",
+  "sha256": "07c01c49bc8f4ae7740db25d2a9a856469ff02983396e7e63722e3d7d25e9894",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

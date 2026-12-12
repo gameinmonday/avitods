@@ -1,0 +1,32 @@
+{
+  "repeated": {
+    "queries": 1672,
+    "positions": 5200,
+    "corrections": 6562,
+    "winners": 72
+  },
+  "pinned": {
+    "queries": 1627,
+    "positions": 5048,
+    "corrections": 6562,
+    "winners": 0
+  },
+  "high_market": {
+    "queries": 1375,
+    "positions": 4014,
+    "corrections": 6094,
+    "winners": 73
+  },
+  "index": {
+    "queries": 2920,
+    "positions": 7953,
+    "corrections": 103696,
+    "winners": 0
+  },
+  "active": {
+    "queries": 2277,
+    "positions": 7253,
+    "corrections": 12347,
+    "winners": 110
+  }
+}

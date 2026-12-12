@@ -1,0 +1,26 @@
+{
+  "version": 258,
+  "source": "isolated source snapshot",
+  "reused": "verified V225 and test arrays",
+  "verified": {
+    "240": {
+      "scores.npy": "2a34d6e2a6f7187e56bbee82324638978f12370a4273e4b9e9468afcf43cb441",
+      "submission.csv": "188afcf3162d60e0dc517e385f58891db1fb1c2380ce222d46604817ea433743",
+      "submission.csv.gz": "058892b7cde5de1f3089ae95c04f05cab508737520f6e17e2b9e7dea5a1cdf0e",
+      "submission-top10.txt": "cd16d93056bb3926dba3d08d53d259d0d065f8f7e12bcee5aed3a1cb856e20ce"
+    },
+    "248": {
+      "scores.npy": "9a6129407d55d9cbc3255905e5b527ff6a284af422787972cc2837f213e302f4",
+      "submission.csv": "1e2ad25b3c21d7ec99aa84381ce14709b7f3994ce0d7db1d68c29ef5d0054d87",
+      "submission.csv.gz": "dc513720b326ed895d344541601a1828e8b1376126f94068ab84a590046764e4",
+      "submission-top10.txt": "c9843a05e825a9e6a24411826fc67fdd4e0573536665dc6fa1178a76b53c0945"
+    },
+    "258": {
+      "scores.npy": "f97e5a4aa674fa9dddb459433744d20537e55de37e4409690b6240b83cba784e",
+      "submission.csv": "24bf23a95d0660f869838e395577657783988490879b61ed6a73bf5e17fb4344",
+      "submission.csv.gz": "9494ec89941acea14b585fadd6ec1a231ecc1eb1cd490eb25e8ecd7bdb6d9062",
+      "submission-top10.txt": "03354ffac97c7d2b06b7acf58bc523fc28ab37f3b9e80e28f4f6367a534817d1"
+    }
+  },
+  "roundtrip": 287393
+}

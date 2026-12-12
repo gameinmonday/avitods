@@ -1,0 +1,26 @@
+{
+  "undo": {
+    "queries": 822,
+    "positions": 2175,
+    "winners": 0,
+    "replacements": 0
+  },
+  "premium": {
+    "queries": 410,
+    "positions": 1037,
+    "winners": 0,
+    "replacements": 0
+  },
+  "covered": {
+    "queries": 1288,
+    "positions": 3467,
+    "winners": 0,
+    "replacements": 4
+  },
+  "triple": {
+    "queries": 699,
+    "positions": 1820,
+    "winners": 0,
+    "replacements": 0
+  }
+}

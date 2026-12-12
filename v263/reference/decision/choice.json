@@ -1,0 +1,31 @@
+{
+  "number": 263,
+  "method": "allow",
+  "parent": [
+    258,
+    "review"
+  ],
+  "rule": "On V258 ranks 4 through 10, vote by three separately fitted self-attention networks. Each score averages predictions at native pCTR and its daily quantile transport. Add .04 times the within-slate standardized score. Require at least two votes plus their mean for each exchange. Require at least one of the three V6 forecasts to support the resulting total discounted contact utility, otherwise retain the V258 order.",
+  "parent_scores": "f97e5a4aa674fa9dddb459433744d20537e55de37e4409690b6240b83cba784e",
+  "source": {
+    "v178/decision.py": "185c89dbee0fd5b30f1c0705fe982ac479cecda08fccf98211c9cef644981ee0",
+    "v190/tokens.py": "772dca41fa75d868a1a8b0fd14afa37292c9b853b30f04bf2c3bfe746e993cf1",
+    "v203/check.py": "81e60792fb0976b7d5301cb366757fcbf5f4dabeeb7efade1791562ba6aaa577",
+    "v203/data.py": "1b57d2b217eaa610ea65435ef707907255145864ab938ca22efca55b5f24b4fb",
+    "v203/model.py": "1ccc37a202c6391fe151435b1ab1d5d66c1fe5f36922b9e49cec4ab2a88fe531",
+    "v203/train.py": "2cdc46caed31e62836c40bee77c2b6b745ad93021e7234371d9a649037fd8c99",
+    "v222/guard.py": "3989183664abb7f1ce486f57f0f824efee17b21f20f45982541e834e43b97f12",
+    "v247/release.py": "88bed203fc0294ecfe964500ec924655b1e5d2ace7f1c1bd6807bed8a8f94682",
+    "v252/warp.py": "1ac7fcd80085e54207aac68bc834b2ea2f8dcec4dd6b326332279db6a935163d",
+    "v253/fit.py": "c3b415e1a8b787b833ed67e6d1d9eaa19b453d79eb49a0190644fb985854ac08",
+    "v258/decision.py": "0fbed41fdaef28b475176643397c1bef2260d89065f957b0b1e5aff8061cbd8c",
+    "v263/decision.py": "90cce58b7e5ae7d9230289e7ddff002b06ad3c1e7e6e5f3b1d955d61e6888d39",
+    "v263/export.py": "eb2df61c5c460041c88d1dbdcf5089a6fea93210d409c721b110aaef2f5aa871",
+    "v263/stack.py": "e7efcfa66dfb3a1f4f0d66ed4eb1aacb2a0b4772eb82d6f3e8e16a32bfee92e1"
+  },
+  "weights": {
+    "203101": "70d7ca283c6e81bb6b8d251ab21896f53e2731d2185c57b991b488bb6cd9d9f0",
+    "203102": "d987b77beaebd8eb5da4c0b998caa2e958d6c024094574eab0e7d22de898241f",
+    "203103": "25510cfc35355b6963f003a09f78330602f69b0718cc08e9b3bbec54f74eb7d0"
+  }
+}

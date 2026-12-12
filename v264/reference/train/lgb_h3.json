@@ -1,0 +1,119 @@
+{
+  "params": {
+    "alg": "lgb",
+    "tag": "h3",
+    "rounds": 150,
+    "seeds": [
+      264101,
+      264102,
+      264103
+    ],
+    "cols": [
+      0,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      36,
+      45
+    ],
+    "source": {
+      "v264/train.py": "c993ff0e1981bb3578009bd78ec3f9637fed957c0de778d9d89a95f63e3cbf17",
+      "v252/warp.py": "1ac7fcd80085e54207aac68bc834b2ea2f8dcec4dd6b326332279db6a935163d",
+      "v203/data.py": "1b57d2b217eaa610ea65435ef707907255145864ab938ca22efca55b5f24b4fb",
+      "v216/seed.py": "4e9baead2ead220e7bd9854a512753269c22db252eb549a38fc74cc7c3a1e7eb",
+      "v243/fit.py": "bcd81098fab91c8ac42970afe6422177b14790e4f507b91a002f75eda07556a8"
+    }
+  },
+  "rows": 636051,
+  "queries": 18957,
+  "hashes": {
+    "lgb_h3_3.npy": "963f1ea32bc8b297a89e728b226b1cd397882260a0460b02ab755009ea62911e",
+    "lgb_h3_4.npy": "04de38e4d437c521ecef13accedabdcb1fb05ef60569344e676b68e49e9f78ef"
+  },
+  "settings": [
+    {
+      "objective": "lambdarank",
+      "metric": "None",
+      "label_gain": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "learning_rate": 0.058,
+      "lambdarank_truncation_level": 13,
+      "num_leaves": 22,
+      "min_data_in_leaf": 200,
+      "min_sum_hessian_in_leaf": 8.0,
+      "lambda_l2": 12.0,
+      "feature_fraction": 0.72,
+      "bagging_fraction": 0.9,
+      "bagging_freq": 1,
+      "max_bin": 96,
+      "seed": 264101,
+      "num_threads": 1,
+      "verbosity": -1,
+      "deterministic": true,
+      "force_col_wise": true
+    },
+    {
+      "objective": "lambdarank",
+      "metric": "None",
+      "label_gain": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "learning_rate": 0.058,
+      "lambdarank_truncation_level": 13,
+      "num_leaves": 22,
+      "min_data_in_leaf": 200,
+      "min_sum_hessian_in_leaf": 8.0,
+      "lambda_l2": 12.0,
+      "feature_fraction": 0.72,
+      "bagging_fraction": 0.9,
+      "bagging_freq": 1,
+      "max_bin": 96,
+      "seed": 264102,
+      "num_threads": 1,
+      "verbosity": -1,
+      "deterministic": true,
+      "force_col_wise": true
+    },
+    {
+      "objective": "lambdarank",
+      "metric": "None",
+      "label_gain": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "learning_rate": 0.058,
+      "lambdarank_truncation_level": 13,
+      "num_leaves": 22,
+      "min_data_in_leaf": 200,
+      "min_sum_hessian_in_leaf": 8.0,
+      "lambda_l2": 12.0,
+      "feature_fraction": 0.72,
+      "bagging_fraction": 0.9,
+      "bagging_freq": 1,
+      "max_bin": 96,
+      "seed": 264103,
+      "num_threads": 1,
+      "verbosity": -1,
+      "deterministic": true,
+      "force_col_wise": true
+    }
+  ],
+  "in_sample": [
+    0.3868106798372624,
+    0.38372734159380667,
+    0.3856846899409316
+  ],
+  "package_version": "4.6.0"
+}

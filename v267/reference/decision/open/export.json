@@ -1,0 +1,52 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "top_indices": 287393,
+  "queries_with_changed_top1_vs_v258": 0,
+  "queries_with_changed_top10_order_vs_v258": 8009,
+  "test_fingerprint": "e67d5baccf816b64fcfcd41adbb07da8ddbd851b570cc7ddff737dcf96ea066c",
+  "csv_sha256": "aee0d1d0f3933be79a1cf60017112a94d6302eb78c9f5ea118ebc6e8e01886fb",
+  "csv_gz_sha256": "7203de48c3e83ba1f0d15009368f0da0943145f4de49a532d5c7a56bb3583a7d",
+  "packed_bytes": 262235,
+  "packed_sha256": "4ee45078019e086408186ebb433eab3a9802dcea650efd168a26bb2e6d670e7d",
+  "v258_packed_sha256": "03354ffac97c7d2b06b7acf58bc523fc28ab37f3b9e80e28f4f6367a534817d1",
+  "identical_to_v258_packed": false,
+  "choice_sha256": "9579da13e40132c9ed124fd9426f2563766adc19ab1ee7855df9f74111f1feba",
+  "accepted": [
+    "open"
+  ],
+  "score_vector_sha256": "d11d55a1465c535ca2a413986fea8ec88f875460797d333affe5a7efe1382d08",
+  "parent": 258,
+  "rule": "Use V258 with contact review of price promotions. For adjacent exchanges on places 4-10, require at least two of three V260 attention networks and their mean to prefer the exchange. Add .04 times the within-query standardized logit from each detached attention model. Do not apply another contact veto to this step.",
+  "parent_changes": {
+    "changed_top1": 0,
+    "changed_top9_positions": 16345,
+    "changed_top10_order": 8009,
+    "changed_top10_set": 0,
+    "changed_positions": 18331,
+    "queries": 29368,
+    "changed_scores": 18331,
+    "by_day": {
+      "8": {
+        "n": 5965,
+        "changed": 1586
+      },
+      "9": {
+        "n": 6255,
+        "changed": 1661
+      },
+      "10": {
+        "n": 5627,
+        "changed": 1532
+      },
+      "11": {
+        "n": 6107,
+        "changed": 1655
+      },
+      "12": {
+        "n": 5414,
+        "changed": 1575
+      }
+    }
+  }
+}

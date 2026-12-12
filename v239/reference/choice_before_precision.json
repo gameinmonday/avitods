@@ -1,0 +1,67 @@
+{
+  "anchor": "Continuous V225",
+  "primary": "joint",
+  "choices": [
+    "joint",
+    "control",
+    "affirm",
+    "decisive"
+  ],
+  "sources": {
+    "v239/diagnose.py": "3b110ab1380142700bfe23437411879bd9a49d7c744b7d47f64708cd30d661a7",
+    "v239/material.py": "f31d1fa8b68e3b4dcdc31d1d82d6ec18272f19511b6c70ea0cc40ffcb957c868",
+    "v239/model.py": "316dd224a6b27732de28e50bba9a99f2e0285e7f40b8e13b5da2993d0d120872",
+    "v239/policy.py": "3f1efc4de33a22cf47c12ca0ce09612159180781d1b9914a89cb8fcfb8c53430",
+    "v239/tests.py": "d70169b41d70918ae1c0aad9df3ceebd47a1bc9ab0d5a3434492dafe2d4e04dc",
+    "v239/train.py": "5d0fa140885c68d2beab6baa951e4bc6ee9cfd5f02303fbc8fa875ef2b434250",
+    "v239/early.py": "db0e9e72ba8296352657aa850c501ce76628bae35d904392d65d7a80299b0358",
+    "v239/hybrid.py": "eeb770f68d04e51f1b1f32fc43695379e96d2a0fe95e726b91b0a1861b825131",
+    "v238/checks.py": "a031ac8be0c309685bcf3db139bccf3b5acb0aa4052b6bd689fd99fa942fe3a2",
+    "v238/model.py": "5fdc4705c4fe880b21e2f7819f72edc2875658c450640e7ed6cfffc0c13845d7",
+    "v238/assign.cpp": "031c6eba2f83e33479fca1cc79936173a25e0a92aedbb0ceea80e98aaf7e7c43",
+    "v238/assign.py": "eb9bed2cc393daf0432623a32f9a5f874e8ab0fa996c71187ce52acb30c7e5b9",
+    "v238/refine.py": "f39f4b7c9249dfa8d156c6a21145163aa9826ba0df7abe5a630fe3c5af41366a",
+    "v238/material.py": "925491514dfd88561607ec1c614af5658949bfecef03837ff04291b0886b97a1",
+    "v237/model.py": "d8fa1dd51d2c25e3ab218343302ffbf5f75b46e736584b6d3de9244bac0d1265",
+    "v237/diagnose.py": "90bdd165b22fbcb1562a74529d05be80133472e8c351edafc2a82bb5482fc309",
+    "v233/base.py": "0203b724de49a460cb74b074a1c0c0632d9879c040ad1e694843e152ec268098",
+    "results_v239/screen.csv": "8cc07b368ae00f2bbb98037a5c19b3a4e2233357dc4f3b73cb2d0105460d0712",
+    "results_v239/hybrid.csv": "7f0499b484868324e1dd8e2a9b30f4acc58bfd7761687ad7a0cae29389e72ace",
+    "results_v238/slate/choice.json": "3c0ffbd5f557d9f795fe1f27a6eb792df534edb2c2de1b9866d4d17b18ffe01d",
+    "results_v239/learn/model_1.json": "f635ed7ad513f877b6c5c9197d8ca582d456937f5ab2f312354019daa404357c",
+    "results_v239/learn/model_2.json": "d70f14218250c593e646f0a287f072849fa3573ed144bc98cf5b89cc6455e59a",
+    "results_v239/learn/model_3.json": "48ef678d675ff355ea0bca0da9c4ed09f9eadbd55dc497b82438ed34c671ec44",
+    "results_v239/learn/subset_1.json": "116b1a507793f3ff3cb83a0a7da17132be58bffb75b3ed166ec723097ff64cbc",
+    "results_v239/learn/subset_2.json": "58c7b21853777abd09a8e280b53779fc05797167017c323c5bc4c2af2dd6be53",
+    "results_v239/learn/subset_3.json": "882a34953f1e04cb1a7ce3156222a5171473ce14bf66abc57fe8e77951da58c6"
+  },
+  "schedule": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      0,
+      1,
+      2
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ]
+  },
+  "gap": [
+    0
+  ],
+  "model": "Five paired random initializations, exponential query bootstrap. A 303-parameter encoder, SiLU hidden layer of width 10 and three bounded outputs. Joint conditional likelihood on the top ten, clicked-set contact allocation, auxiliary prior repeated-vs-once allocation among historically viewed items. Control drops the last loss. No direct view fields or model forecasts enter the shared encoder.",
+  "rationale": "D0–2 diagnostics: repeat-view and contact effects opposed on within-query price rank. Sixteen standalone comparisons and twelve neural reviews of V238 posterior on D1–2. Joint retains 1757 of 3006 swaps and gains 131.72e-6 against V225 vs 115.11e-6 for V238; control gains 123.90e-6. Late outcomes of V238 known when designing this new comparison.",
+  "rule": "Joint retains a V238 posterior swap only when both ensemble action log odds and contact log odds increase. Control is the identical policy without the repeat objective. Affirm tests contact agreement alone. Decisive is the standalone utility policy where contact evidence is positive by one ensemble SD and predicted repeated-view propensity is lower by one SD.",
+  "gate": "Positive D0–2, D3 including at least three parts, D4, full, late, weighted full and late, D0->4, contact and masking checks. All dates exploratory.",
+  "sha256": "d25239c9f4c2fe9049e2a59ca204af5e8b9caa1adc1629d7f757a7b60105ff02",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

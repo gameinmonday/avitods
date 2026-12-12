@@ -1,0 +1,26 @@
+{
+  "equal_every_score": true,
+  "code": {
+    "v258/audit.py": "a8b3bcce2e1ba8a5bf3c770f4162c88e3d3be860bb5c4095fd107f6a651a51b0",
+    "v258/predict.py": "f4460ee142000fcaba15e3a0fc9081464e491b9821bb1fbcdc0516e0f6dd8624",
+    "v258/rule.py": "ce70a31ea02c1017c09e957e87b920c6588d8892598604433b082e7c62b6a882",
+    "v235/predict.py": "df6447a044914c4ff2538fe304f237f52c96f9a75700f685ddf0c2f164989b0c",
+    "v235/parse.py": "632f402c25662c7b5a92c98a124d0574cbe844227b0543c5b27e4f3856aa9797",
+    "v223/measures.py": "d00d3302a19310d82ab88ab7dcd8837f1c8abc213cd24b0d24df06195ee26f18"
+  },
+  "test": {
+    "rows": 979632,
+    "queries": 29368,
+    "score_changes": 1216,
+    "changed_ten": 544,
+    "changed_first": 0,
+    "changed_positions": 1205,
+    "changed_members": 0,
+    "scores_npy_sha256": "f97e5a4aa674fa9dddb459433744d20537e55de37e4409690b6240b83cba784e",
+    "order_npy_sha256": "88b813a88643d95d769d95759d7bd7dac81d447567481f6ecc1ce06314753130"
+  },
+  "prior": "bd204777c6d54bae49bec554687045bee1047ff58e3f529e5d2253812fae0d1a",
+  "reference": "9a6129407d55d9cbc3255905e5b527ff6a284af422787972cc2837f213e302f4",
+  "forecasts": "7fe03fbe140106f980f708d8b258956344994ce1b559bdafdaa0fb4027378286",
+  "demand_int8": "6169195e7f6f88443d628028aa74f41e94a60cfdf0ea3aa5200a22f4cde0cdeb"
+}

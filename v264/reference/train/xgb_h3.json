@@ -1,0 +1,101 @@
+{
+  "params": {
+    "alg": "xgb",
+    "tag": "h3",
+    "rounds": 150,
+    "seeds": [
+      264101,
+      264102,
+      264103
+    ],
+    "cols": [
+      0,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      36,
+      45
+    ],
+    "source": {
+      "v264/train.py": "c993ff0e1981bb3578009bd78ec3f9637fed957c0de778d9d89a95f63e3cbf17",
+      "v252/warp.py": "1ac7fcd80085e54207aac68bc834b2ea2f8dcec4dd6b326332279db6a935163d",
+      "v203/data.py": "1b57d2b217eaa610ea65435ef707907255145864ab938ca22efca55b5f24b4fb",
+      "v216/seed.py": "4e9baead2ead220e7bd9854a512753269c22db252eb549a38fc74cc7c3a1e7eb",
+      "v243/fit.py": "bcd81098fab91c8ac42970afe6422177b14790e4f507b91a002f75eda07556a8"
+    }
+  },
+  "rows": 636051,
+  "queries": 18957,
+  "hashes": {
+    "xgb_h3_3.npy": "d00227e81eb91ce3a14edc2d0a375e074e3a99ba8ca3c5ceb7557bb3a4e5c2d4",
+    "xgb_h3_4.npy": "064aa35e5fc3597cd7af34de44b5daea99073277d2d861a0f7a63089c149f29f"
+  },
+  "settings": [
+    {
+      "objective": "rank:ndcg",
+      "eval_metric": "ndcg@10",
+      "ndcg_exp_gain": false,
+      "lambdarank_pair_method": "topk",
+      "lambdarank_num_pair_per_sample": 12,
+      "tree_method": "hist",
+      "max_bin": 96,
+      "eta": 0.058,
+      "max_depth": 5,
+      "min_child_weight": 12,
+      "reg_lambda": 12.0,
+      "colsample_bytree": 0.72,
+      "subsample": 0.9,
+      "seed": 264101,
+      "nthread": 1,
+      "device": "cpu",
+      "verbosity": 0
+    },
+    {
+      "objective": "rank:ndcg",
+      "eval_metric": "ndcg@10",
+      "ndcg_exp_gain": false,
+      "lambdarank_pair_method": "topk",
+      "lambdarank_num_pair_per_sample": 12,
+      "tree_method": "hist",
+      "max_bin": 96,
+      "eta": 0.058,
+      "max_depth": 5,
+      "min_child_weight": 12,
+      "reg_lambda": 12.0,
+      "colsample_bytree": 0.72,
+      "subsample": 0.9,
+      "seed": 264102,
+      "nthread": 1,
+      "device": "cpu",
+      "verbosity": 0
+    },
+    {
+      "objective": "rank:ndcg",
+      "eval_metric": "ndcg@10",
+      "ndcg_exp_gain": false,
+      "lambdarank_pair_method": "topk",
+      "lambdarank_num_pair_per_sample": 12,
+      "tree_method": "hist",
+      "max_bin": 96,
+      "eta": 0.058,
+      "max_depth": 5,
+      "min_child_weight": 12,
+      "reg_lambda": 12.0,
+      "colsample_bytree": 0.72,
+      "subsample": 0.9,
+      "seed": 264103,
+      "nthread": 1,
+      "device": "cpu",
+      "verbosity": 0
+    }
+  ],
+  "in_sample": [
+    0.3440650601662414,
+    0.34443740758046604,
+    0.34567816254157824
+  ],
+  "package_version": "3.4.1"
+}

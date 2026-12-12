@@ -1,0 +1,33 @@
+{
+  "primary": "withdraw",
+  "candidates": [
+    "withdraw",
+    "cap",
+    "broad",
+    "review"
+  ],
+  "anchor": "V248 penalty, also V225 memory",
+  "inputs": {
+    "v258/stack.py": "d49277890f6aa00b9fb5692fffc30d04ce8c2549a2f6aa202f9baa512d8b7c95",
+    "v258/rule.py": "ce70a31ea02c1017c09e957e87b920c6588d8892598604433b082e7c62b6a882",
+    "v258/diagnose.py": "511a8d2d387330a9ea810da48f538d22f204f4056f6c7e6b86687f3255b053aa",
+    "v258/masked.py": "2d51c1d4dfae896e5c29479c6566c3addf22724a192a8ac287fbd64de84be039",
+    "v258/summary.py": "9689ffb6bb96ac7afaf91487c00807937f10402a1127607880d65a3fff6a67dd",
+    "v250/base.py": "9d6dab23875d68d961aacb9763afd44a3e77c5e854fb3507dac3b3a1033416f7",
+    "v250/masked.py": "a592618016797598a92067606948e73669b8e18bb28e09c5decba33c73ecd2b6",
+    "v251/contacts.py": "e6c0467837061578b4564d0112121ebcc2091b31b8d532d11c5c4ace3d147c8c",
+    "v248/stack.py": "0e331e71c066410a41443260b2fcef7478674bb6d791c013928e9935eb1a94b7",
+    "v240/rules.py": "fa7ae50e6743365e907678c1e74abe6f9600a3ab0bb5664af12ad6b705f88d82",
+    "v235/rules.py": "e5f396fdc320ef397f0653d347e65a6c0499cd4857396b2c43adbe3161b68cd4",
+    "v237/diagnose.py": "90bdd165b22fbcb1562a74529d05be80133472e8c351edafc2a82bb5482fc309",
+    "v233/base.py": "0203b724de49a460cb74b074a1c0c0632d9879c040ad1e694843e152ec268098",
+    "v233/masked.py": "85a84e43f8c122439a75f285b0a7ad3978a86d0fc4b877f2dc1d7b65edd61449",
+    "v247/paired.py": "d5cc553864cffbb79b1c9b9139764098d22f10f66db9263e1319dcdd909ecde7"
+  },
+  "motivation": "6463c3df6f20a090855bef15c4b3b53607e5f4323a8c8e9a3b4e8fef95927719",
+  "prior": "V251 showed that four downward moves of contacts with unchanged V240 scores and at least one of places 2–3 contributed -20.19 per million on D3–4. This is an adaptive follow-up using known validation outcomes. No threshold fitting. Freeze before any V258 ranking, evaluate D0–2 first, and carry every candidate to D3, D4, gap and masks.",
+  "design": "V240 applies its exact +0.10 bonus or -0.10 penalty to positions 2–10. Withdraw removes the bonus once for entrants to places 2–3 from below. Cap selects places 2–3 without promotion bonuses from below, then keeps V240 order at 4–10 among the remaining members. Broad selects places 2–3 without any promotion bonuses and retains price order for 4–10. Review accepts the unrestricted order instead of cap if at least two of the three V6 forecasts expect nonnegative change in discounted contacts from its extra moves. Every stage restores V225 continuous score values by position, then subtracts the identical V235 penalty. No other changes.",
+  "criteria": "Against V248 and V225 positive early, D3 and at least three positive D3 parts, D4, all, late, weighted all and late, gap, masked late and gap. Direct contact gain nonnegative on all and late. Report movements and the price of changing the first three members. All comparisons are exploratory.",
+  "sha256": "d49277890f6aa00b9fb5692fffc30d04ce8c2549a2f6aa202f9baa512d8b7c95",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

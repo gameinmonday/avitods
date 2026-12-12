@@ -1,0 +1,14 @@
+{
+  "code": "124802e1677137e2672fdb1b0e4b02304795ddd70c630c4b25d1b8115a36723e",
+  "weights": "a1d0dee10f14bb8d83c9931df2cec9bcc2e41d9dc2b49c55f7df66064941dfc7",
+  "sha": "93398a973b643ec07a25825f3fb9cbebcfdffe2c510c98696967a1e8374a527f",
+  "base_max_error": {
+    "4": 9.5367431640625e-07
+  },
+  "counts": {
+    "d4_24": 15869,
+    "d4_48": 29200,
+    "d4_72": 36249,
+    "d4_96": 40238
+  }
+}

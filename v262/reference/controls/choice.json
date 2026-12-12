@@ -1,0 +1,14 @@
+{
+  "anchor": "V248 penalty",
+  "primary": "detached",
+  "seed": 260101,
+  "source": {
+    "v260/fit.py": "610ffbc7a6d2bb59b99981c885af370f7331f34f8b5e8b09310d533ccc891931",
+    "v260/model.py": "c883c1c69088598b7db3f7820eb56e7d9109de1c48be60031730b2402ce8dd20",
+    "v250/base.py": "9d6dab23875d68d961aacb9763afd44a3e77c5e854fb3507dac3b3a1033416f7"
+  },
+  "rule": "First V260 training seed. Compare a detached content vector, joint updates, 5 percent backpropagation through the content representation, disabling content features and disabling the censoring of recent views. In partial mode the explicit attention similarity uses detached word vectors. All modes preserve direct updates of category and location embeddings.",
+  "gate": "Ablation only. Results of the first seed do not establish superiority of a training strategy.",
+  "sha256": "05aa9257583e7705006f362d05db3ab1d8256e906d9e61e7c42614382bf97911",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

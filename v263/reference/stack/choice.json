@@ -1,0 +1,21 @@
+{
+  "anchor": "V248 penalty",
+  "primary": "joint",
+  "seeds": [
+    203101,
+    203102,
+    203103
+  ],
+  "source": {
+    "v258/stack.py": "d49277890f6aa00b9fb5692fffc30d04ce8c2549a2f6aa202f9baa512d8b7c95",
+    "v258/rule.py": "ce70a31ea02c1017c09e957e87b920c6588d8892598604433b082e7c62b6a882",
+    "v253/fit.py": "c3b415e1a8b787b833ed67e6d1d9eaa19b453d79eb49a0190644fb985854ac08",
+    "v254/stability.py": "9c0e7539b81ce8a70d0f469ae387e6dbea6dd927ddbb979a1f182aa2f0e8334a",
+    "v222/guard.py": "3989183664abb7f1ce486f57f0f824efee17b21f20f45982541e834e43b97f12",
+    "v250/base.py": "9d6dab23875d68d961aacb9763afd44a3e77c5e854fb3507dac3b3a1033416f7"
+  },
+  "rule": "First apply V258 review to positions 2-3, then V254 random votes on places 4-10 from the same three seeds at the original strength. Controls require unanimity, apply the review only for the final model, or also ask the V6 heads to veto moves within ranks 4-10 that lower the discounted contact probability. No tuning of weights.",
+  "gate": "Positive D0-2, D3 incl. three folds, D4, late and overall, weighted, full gap, contact contribution and stress versus V248. Show V254/V258 incremental effects separately. Selected on reused validation days.",
+  "sha256": "e7efcfa66dfb3a1f4f0d66ed4eb1aacb2a0b4772eb82d6f3e8e16a32bfee92e1",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

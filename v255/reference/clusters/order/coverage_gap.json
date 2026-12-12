@@ -1,0 +1,32 @@
+{
+  "isolated": {
+    "queries": 120,
+    "positions": 334,
+    "corrections": 470,
+    "winners": 0
+  },
+  "nearby": {
+    "queries": 545,
+    "positions": 1534,
+    "corrections": 2456,
+    "winners": 32
+  },
+  "persistent": {
+    "queries": 644,
+    "positions": 1892,
+    "corrections": 2402,
+    "winners": 43
+  },
+  "durable": {
+    "queries": 430,
+    "positions": 1164,
+    "corrections": 1800,
+    "winners": 18
+  },
+  "cluster": {
+    "queries": 910,
+    "positions": 2537,
+    "corrections": 4283,
+    "winners": 38
+  }
+}

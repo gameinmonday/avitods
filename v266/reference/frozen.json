@@ -1,0 +1,141 @@
+{
+  "primary": "allow minus V259 combined. No selection, no thresholds or weight changes.",
+  "base": "V224 memory then V240 demand and V235 penalty on the simplified historical base",
+  "random": "V254 on combined, three augmented networks averaged over two pCTR scales. Apply existing .04 two-of-three adjacent order at positions 4-10.",
+  "review": "V258 review of V240 using V6 probabilities before the same V235 penalty",
+  "joint": "Apply the same V254 vote to review instead of combined",
+  "allow": "Keep joint if any of three V6 seeds expects no loss of discounted contacts. Otherwise retain review. Use the existing tolerance of 1e-15.",
+  "chronology": "For h training days use only D0 to D(h-1) for fitting. V252 uses each evaluation day's unlabeled impression distribution separately. All dates were explored before this transfer check.",
+  "comparisons": [
+    [
+      "random",
+      "combined"
+    ],
+    [
+      "review",
+      "combined"
+    ],
+    [
+      "joint",
+      "review"
+    ],
+    [
+      "allow",
+      "joint"
+    ],
+    [
+      "allow",
+      "review"
+    ],
+    [
+      "allow",
+      "random"
+    ],
+    [
+      "allow",
+      "combined"
+    ]
+  ],
+  "seeds": [
+    203101,
+    203102,
+    203103
+  ],
+  "v6_seeds": [
+    20262,
+    67031,
+    67049
+  ],
+  "splits": [
+    {
+      "history": [
+        0
+      ],
+      "skipped": [
+        1
+      ],
+      "day": 2
+    },
+    {
+      "history": [
+        0
+      ],
+      "skipped": [
+        1,
+        2
+      ],
+      "day": 3
+    },
+    {
+      "history": [
+        0,
+        1
+      ],
+      "skipped": [
+        2
+      ],
+      "day": 3
+    },
+    {
+      "history": [
+        0,
+        1
+      ],
+      "skipped": [
+        2,
+        3
+      ],
+      "day": 4
+    },
+    {
+      "history": [
+        0,
+        1,
+        2
+      ],
+      "skipped": [
+        3
+      ],
+      "day": 4
+    },
+    {
+      "history": [
+        0
+      ],
+      "skipped": [
+        1,
+        2,
+        3
+      ],
+      "day": 4
+    }
+  ],
+  "checks": "Separate dates and within-gap pooling. Cluster by day and component. Report contact movement, direct gains, and leave one/five best queries out.",
+  "source": {
+    "v259/archive.py": "1205452b0e4d73e44b0da1e8c78359d086fb5a7f117e9afaa5b22c928a6a7d34",
+    "v259/measure.py": "d7be6c5b9c1bc652e9bfba11197f1c6a93cf80830947086da4a049928a2e9008",
+    "v252/warp.py": "1ac7fcd80085e54207aac68bc834b2ea2f8dcec4dd6b326332279db6a935163d",
+    "v253/fit.py": "c3b415e1a8b787b833ed67e6d1d9eaa19b453d79eb49a0190644fb985854ac08",
+    "v254/rescore.py": "2afcbe6560c03f70909721723ffbf73ac03e721e98c5b898f005c7a35d54bb41",
+    "v254/stability.py": "9c0e7539b81ce8a70d0f469ae387e6dbea6dd927ddbb979a1f182aa2f0e8334a",
+    "v203/data.py": "1b57d2b217eaa610ea65435ef707907255145864ab938ca22efca55b5f24b4fb",
+    "v203/model.py": "1ccc37a202c6391fe151435b1ab1d5d66c1fe5f36922b9e49cec4ab2a88fe531",
+    "v203/train.py": "2cdc46caed31e62836c40bee77c2b6b745ad93021e7234371d9a649037fd8c99",
+    "v203/check.py": "81e60792fb0976b7d5301cb366757fcbf5f4dabeeb7efade1791562ba6aaa577",
+    "v222/guard.py": "3989183664abb7f1ce486f57f0f824efee17b21f20f45982541e834e43b97f12",
+    "v258/rule.py": "ce70a31ea02c1017c09e957e87b920c6588d8892598604433b082e7c62b6a882",
+    "v258/predict.py": "f4460ee142000fcaba15e3a0fc9081464e491b9821bb1fbcdc0516e0f6dd8624",
+    "v263/stack.py": "e7efcfa66dfb3a1f4f0d66ed4eb1aacb2a0b4772eb82d6f3e8e16a32bfee92e1",
+    "v263/decision.py": "90cce58b7e5ae7d9230289e7ddff002b06ad3c1e7e6e5f3b1d955d61e6888d39",
+    "v241/rescore.py": "499d0c30ac0dfd9aa7faa5d77c17e090a3d463f20a022224ff5d8bfe723d2bc0",
+    "v6/tiny.py": "c4ba4bdd3f0d8e3728254f220b6ed6898c1f5f0a344745792bdadd970257f652",
+    "v67/bag.py": "5af71be7c7c8192bcc76b2d076eb4494e5ef5d84771211b9f41d24438292e1ea",
+    "v266/plan.py": "e64cf8bcc49e1da79906552f61f5516f441ca1d97e4b7331688220171769e4fa",
+    "v266/attention.py": "d44e6540e323837d141a5b4163f73dd66c58cf14bd03d5b69f26c282519e53dd",
+    "v266/contacts.py": "9c4c6a6295d1a7f3e120ca492da2c409aa8313ad66f4dbc06573d7c62db68e79",
+    "v266/stages.py": "0bed0e45cbc35f191c266ee33d6b7459b792d58970e0986dfb932896e8bbadf4",
+    "v266/measure.py": "b1b9ed648a423b0893c96eea0f37c71f4dd1f3f308a725cb09988a45011f490c",
+    "v266/transfer.py": "cf2df96da445d6aec4bb6832e26ba930e9b54b06cd5036b5c72526c86e62c77f"
+  },
+  "baseline_sha256": "0cd9048a2a31e40088f66374c41f1b4287e7007661aacc20ae8ac232b27cc4a5"
+}

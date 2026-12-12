@@ -1,0 +1,20 @@
+{
+  "anchor": "V248 penalty",
+  "primary": "votes",
+  "seeds": [
+    243101,
+    243102,
+    243103
+  ],
+  "source": {
+    "v243/fit.py": "bcd81098fab91c8ac42970afe6422177b14790e4f507b91a002f75eda07556a8",
+    "v243/model.py": "91256205cd948edf4bbabf585e307c07f10243686cb31dc0dcc085521a3bbffe",
+    "v222/guard.py": "3989183664abb7f1ce486f57f0f824efee17b21f20f45982541e834e43b97f12",
+    "v250/base.py": "9d6dab23875d68d961aacb9763afd44a3e77c5e854fb3507dac3b3a1033416f7"
+  },
+  "finding": "For the first seed in V245, detaching u from the ranking branch gave +.04103 standalone. The shared location and category embeddings still receive both gradients. Compare each matched seed and repeat all dates, including strict gap.",
+  "rule": "Average log ranking scores across three fits. Try each of the ranking and implied action utility heads separately or use the same normalized .04 contribution as V244. The primary candidate needs at least two of three votes and a positive mean at places 4-10. Controls try unanimous votes, the implied action utility, the pCTR shock, predicted relative level, difference of action and ranking predictions or low dispersion. No new parameter search.",
+  "gate": "D0-2, D3 (at least three folds), D4, weighted, contacts, D0->4 and history losses against V248. Previously used dates and selection on V245.",
+  "sha256": "5f01972ea81045a4f1b7f2a77f13ee26311f81ee731c51a72e1ba0508a5465c5",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

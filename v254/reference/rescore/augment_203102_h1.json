@@ -1,0 +1,15 @@
+{
+  "code": "2afcbe6560c03f70909721723ffbf73ac03e721e98c5b898f005c7a35d54bb41",
+  "weights": "0de8c4b6bebbf6671b18137f199400fd8a981d246bd20cb4aff563807ec1d822",
+  "sha": "7414fbf38484877567406520bde283a2e0f89c8df76e15a943c3b78395bac41f",
+  "forecasts": {
+    "augment_203102_h1_1.npy": "f8e35d1ea15661654aa39350727b3e2fbaa5bc54dc44f5bbf71fc2f87f4a069b",
+    "augment_203102_h1_4.npy": "dd0b449e7a483af635a055976f7f7c81d70c817fd8469414c5a7316c71c1b3b7"
+  },
+  "counts": {
+    "d4_24": 15869,
+    "d4_48": 29200,
+    "d4_72": 36249,
+    "d4_96": 40238
+  }
+}

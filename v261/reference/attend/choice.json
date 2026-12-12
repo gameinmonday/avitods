@@ -1,0 +1,19 @@
+{
+  "anchor": "V248 penalty",
+  "primary": "votes",
+  "seeds": [
+    260101,
+    260102,
+    260103
+  ],
+  "source": {
+    "v260/fit.py": "610ffbc7a6d2bb59b99981c885af370f7331f34f8b5e8b09310d533ccc891931",
+    "v260/model.py": "c883c1c69088598b7db3f7820eb56e7d9109de1c48be60031730b2402ce8dd20",
+    "v222/guard.py": "3989183664abb7f1ce486f57f0f824efee17b21f20f45982541e834e43b97f12",
+    "v250/base.py": "9d6dab23875d68d961aacb9763afd44a3e77c5e854fb3507dac3b3a1033416f7"
+  },
+  "rule": "Three V260 networks with a detached semantic branch, locally masked history while fitting and the same attention biases across runs. Majority vote by three training seeds at .04 within-query normalized score on positions 4-10, without a new coefficient search. Controls test either utility or ranking scores alone, utility votes, unanimity, first stage without word attention, residual effect of attention, votes supported by conditional contact probability, extension to ranks 2-10, unrestricted addition or a fixed sum with no seed votes.",
+  "gate": "Previously used dates. Require both D3 and D4, at least three D3 parts, positive all, early, late, weighted and gap and inspect contact gain. Stress test the finalists.",
+  "sha256": "676655cfc5e7b6a1c6b25b8e58a423ac63abb800c82fba1bc429de4c230720cf",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

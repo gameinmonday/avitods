@@ -1,0 +1,31 @@
+{
+  "primary": "repeated",
+  "alternatives": [
+    "repeated",
+    "pinned",
+    "high_market",
+    "index",
+    "active"
+  ],
+  "anchor": "V248 penalty",
+  "inputs": {
+    "v240/peers.cpp": "e6754874560f358a7b0ab5fb7ffddb1573119977fca7fb014a380255a328a71d",
+    "v240/build.py": "498824b7d46118e4cd6f4a0445c1315bc164bbe9d433fc5a4efd11250d5a8cb9",
+    "v255/market.py": "236e8174ba4478ffd2582841962e7bd7cfd0874ce67810e0f40d08e16bd3df8f",
+    "v255/features.py": "fa6fb3eb998db9eb6968008819411f9e1aa31e86ddbcf88b7afc93797b01fd59",
+    "v255/rules.py": "0e5b53bf3b8589b13b1529fe25333c1bf834bf1c1d0bd483cfb7f6688b406d0e",
+    "v255/screen.py": "1ae41c6b0c62c766e0be14ae846ff1270b101e80371a6133668d98dc6435bf45",
+    "v255/early.py": "62e6aad1438479028116d50f03fa2e54f76c75e60ba39a1e30f19a9656ca7e5b",
+    "v246/directions.py": "f979bee9d13cb635961d648a129eb8f022af76b987e015bd4c5d529a877a9d4f",
+    "v250/base.py": "9d6dab23875d68d961aacb9763afd44a3e77c5e854fb3507dac3b3a1033416f7",
+    "results_v255/early/screen_summary.csv": "8ae91edf708f324342e5e2433d1894729237545ba8b14f078ec0c4b9fa007b76"
+  },
+  "schedule": "D0 opposite query text fold. D1 D0, D2 D0-1, D3 and D4 D0-2, gap D0, test D0-4. No targets in archive.",
+  "mechanism": "All search locations are constant per display on D0–2. Estimate a location-specific log-price index by product type. Require other historical listings in the same category and location, with V240 title retrieval. Keep a distinct snapshot per listing in each location. Exclude the current ID. Compare the location-specific percentiles of price and relative pCTR with the national percentiles. Estimate the common market premium from the median matched log ratio in this display.",
+  "rule": "On unseen listings only, subtract .10 when both the V240 and local price ranks are <=.25 and both contextual pCTR ranks >=.75. Both reference sets must have at least five listings. Only reorder the first ten places of V248.",
+  "controls": "Pinned leaves the first place unchanged. Active uses the local rule without national corroboration. High market applies active when both references have support and the local premium exceeds the matched display median. Index subtracts .10 times tanh of the market-adjusted premium, on places 2–10.",
+  "development": "On D0–2, the cheapest local quartile among strong pCTR candidates had negative allocation residuals and negative near-tie gains each day under V248. Screened nine changes at the fixed .10 scale with 3 position scopes. Repeated inside the top ten led (+147.16 x 1e-6 from V248, contact +9.42). D0 negative, D1 and D2 positive. The observed gains may be driven by rare winner changes.",
+  "gate": "Assess net gains over V248 in early, D3 with 3/5 groups, D4, late, all, weighted late/all and D0 to D4. Inspect contacts, masks and winner sensitivity. Multiple reuse of these validation dates.",
+  "sha256": "150947cb59b8c8b8d24d2e87c5fcf621edcd9f2f97793c51ff38f10eb18a2511",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

@@ -1,0 +1,77 @@
+{
+  "equal_every_score": true,
+  "code": {
+    "v258/audit.py": "a8b3bcce2e1ba8a5bf3c770f4162c88e3d3be860bb5c4095fd107f6a651a51b0",
+    "v258/predict.py": "f4460ee142000fcaba15e3a0fc9081464e491b9821bb1fbcdc0516e0f6dd8624",
+    "v258/rule.py": "ce70a31ea02c1017c09e957e87b920c6588d8892598604433b082e7c62b6a882",
+    "v235/predict.py": "df6447a044914c4ff2538fe304f237f52c96f9a75700f685ddf0c2f164989b0c",
+    "v235/parse.py": "632f402c25662c7b5a92c98a124d0574cbe844227b0543c5b27e4f3856aa9797",
+    "v223/measures.py": "d00d3302a19310d82ab88ab7dcd8837f1c8abc213cd24b0d24df06195ee26f18"
+  },
+  "0": {
+    "rows": 696351,
+    "queries": 20258,
+    "score_changes": 1058,
+    "changed_ten": 472,
+    "changed_first": 0,
+    "changed_positions": 1039,
+    "changed_members": 0,
+    "scores_npy_sha256": "05b9040f00572c3feac33e4f79c49581b894812eb77d8883b9873c434d8efca2",
+    "order_npy_sha256": "1d296957d4968ed73992fa1b503a23a62db0770f56c065c98a1c143b69b7ad4e"
+  },
+  "1": {
+    "rows": 650481,
+    "queries": 19048,
+    "score_changes": 980,
+    "changed_ten": 431,
+    "changed_first": 0,
+    "changed_positions": 963,
+    "changed_members": 0,
+    "scores_npy_sha256": "9ae024aa62fd90c2c7a8f5c05c46c2a43b26eb2a90310af3455b9027aacecd39",
+    "order_npy_sha256": "c6a056498375327b59fdbc4a2bf91d04d982b7aa744a432b82cc948f4c9d60fd"
+  },
+  "2": {
+    "rows": 618995,
+    "queries": 18349,
+    "score_changes": 983,
+    "changed_ten": 435,
+    "changed_first": 1,
+    "changed_positions": 968,
+    "changed_members": 0,
+    "scores_npy_sha256": "ebec2f86a1c6e4ec867f982798871a2936edfa6241c0da5fddeb4b28ecdeb71d",
+    "order_npy_sha256": "dc75ddb461bdcc57a74e4e52e998f69f9f874f5fae0856b4f8dbc41f54b44934"
+  },
+  "3": {
+    "rows": 628634,
+    "queries": 18301,
+    "score_changes": 806,
+    "changed_ten": 359,
+    "changed_first": 0,
+    "changed_positions": 784,
+    "changed_members": 0,
+    "scores_npy_sha256": "aca3450dc08a4892f84f378a752d7dad61fcfa9673b0e51c207882c761e7e2e8",
+    "order_npy_sha256": "611557b55400ec9770c70359b1cf7384bb2114b3cf0b11886d4737dc8d5d6146"
+  },
+  "4": {
+    "rows": 646811,
+    "queries": 19084,
+    "score_changes": 729,
+    "changed_ten": 334,
+    "changed_first": 0,
+    "changed_positions": 730,
+    "changed_members": 0,
+    "scores_npy_sha256": "751b1ec784156aaa42e65079790a05b0bf8e5d22756875772ffe0703bd6822ad",
+    "order_npy_sha256": "935f695e314314d9938885d2b68033f7ec3f17cd92f6cccd9856e5d977c8a494"
+  },
+  "gap": {
+    "rows": 646811,
+    "queries": 19084,
+    "score_changes": 585,
+    "changed_ten": 268,
+    "changed_first": 0,
+    "changed_positions": 583,
+    "changed_members": 0,
+    "scores_npy_sha256": "22b91748577c66e551cde99ae179c70dae31c3907f770cb54999411c23863549",
+    "order_npy_sha256": "58084e39b97a664e9f42e4004e3c70f53ccb11a04056a9aed05653f8d73e7b40"
+  }
+}

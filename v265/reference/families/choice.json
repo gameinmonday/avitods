@@ -1,0 +1,25 @@
+{
+  "anchor": "V248 penalty",
+  "primary": "equal_vote",
+  "seeds": [
+    264101,
+    264102,
+    264103
+  ],
+  "attention": [
+    203101,
+    203102,
+    203103
+  ],
+  "source": {
+    "v264/train.py": "c993ff0e1981bb3578009bd78ec3f9637fed957c0de778d9d89a95f63e3cbf17",
+    "v253/fit.py": "c3b415e1a8b787b833ed67e6d1d9eaa19b453d79eb49a0190644fb985854ac08",
+    "v252/warp.py": "1ac7fcd80085e54207aac68bc834b2ea2f8dcec4dd6b326332279db6a935163d",
+    "v222/guard.py": "3989183664abb7f1ce486f57f0f824efee17b21f20f45982541e834e43b97f12",
+    "v250/base.py": "9d6dab23875d68d961aacb9763afd44a3e77c5e854fb3507dac3b3a1033416f7"
+  },
+  "rule": "Three boosted tree implementations each train three seeds with the same two pCTR scales and the V216 query splits. Average the within-query standardized logits, then give equal weight to the aggregate trees and the V253 attention models. Controls include standalone methods, equal weight per family, median of families, majority and strict agreement of adjacent improvements at places 4 through 10, using the same .04 strength as V254.",
+  "gate": "No weight search. Compare standalone and incremental scores. For incremental candidates check all, D0-2, D3 and at least three fold groups, D4, late, weighted and gap alongside direct contact contribution.",
+  "sha256": "87012a465e79074666b55ca0a3b593b9428bfadeb1f6f684a2fecec3c00f4f5e",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

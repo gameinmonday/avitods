@@ -1,0 +1,20 @@
+{
+  "primary": "random",
+  "anchor": "V248 penalty",
+  "seeds": [
+    203101,
+    203102,
+    203103
+  ],
+  "source": {
+    "v216/seed.py": "4e9baead2ead220e7bd9854a512753269c22db252eb549a38fc74cc7c3a1e7eb",
+    "v252/warp.py": "1ac7fcd80085e54207aac68bc834b2ea2f8dcec4dd6b326332279db6a935163d",
+    "v253/fit.py": "c3b415e1a8b787b833ed67e6d1d9eaa19b453d79eb49a0190644fb985854ac08",
+    "v222/guard.py": "3989183664abb7f1ce486f57f0f824efee17b21f20f45982541e834e43b97f12",
+    "v250/base.py": "9d6dab23875d68d961aacb9763afd44a3e77c5e854fb3507dac3b3a1033416f7"
+  },
+  "rule": "Use the first three V216 fits as raw controls. Keep the same splits, labels, optimizer, initialization and model class. Uniform transforms nine pCTR covariates in training and evaluation. Augment uses the same fixed transformation at 50 percent probability per training query. Natural is augmented training evaluated at original inputs. Both averages the two predictions. Random uses both with a two-of-three vote on .04 within-query standardized logits at places 4-10. Fixed and warped use original and uniform instead. Contrast ranks by the logit difference against unadjusted training. Agree requires all six adapted votes. Transfer uses uniform training at raw input scale. Tail uses the average adjusted logits without restricting ranks.",
+  "gate": "D0, D1, D2 report exploration. Check D3, D4, D3 splits, cluster intervals, contacts, weighted, D0->4 and history losses versus V248, all reused periods.",
+  "sha256": "9c0e7539b81ce8a70d0f469ae387e6dbea6dd927ddbb979a1f182aa2f0e8334a",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

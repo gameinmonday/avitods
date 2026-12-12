@@ -1,0 +1,184 @@
+{
+  "primary": "combined minus memory on the simplified V224 base",
+  "isolated_effects": [
+    "demand minus memory",
+    "combined minus demand",
+    "solo minus memory",
+    "combined minus solo",
+    "combined minus demand minus solo plus memory"
+  ],
+  "fixed": "V240 demand in positions 2-10, restore score scale, then V235 penalty on all rows",
+  "selection": "No fit, parameter changes, or selection. All evaluation days reused.",
+  "splits": [
+    {
+      "history": [
+        0
+      ],
+      "skipped": [
+        1
+      ],
+      "day": 2
+    },
+    {
+      "history": [
+        0
+      ],
+      "skipped": [
+        1,
+        2
+      ],
+      "day": 3
+    },
+    {
+      "history": [
+        0,
+        1
+      ],
+      "skipped": [
+        2
+      ],
+      "day": 3
+    },
+    {
+      "history": [
+        0,
+        1
+      ],
+      "skipped": [
+        2,
+        3
+      ],
+      "day": 4
+    },
+    {
+      "history": [
+        0,
+        1,
+        2
+      ],
+      "skipped": [
+        3
+      ],
+      "day": 4
+    },
+    {
+      "history": [
+        0
+      ],
+      "skipped": [
+        1,
+        2,
+        3
+      ],
+      "day": 4
+    }
+  ],
+  "pooling": "Within gap only. Every distinct eligible search has weight one.",
+  "source": {
+    "v259/archive.py": "1205452b0e4d73e44b0da1e8c78359d086fb5a7f117e9afaa5b22c928a6a7d34",
+    "v259/measure.py": "d7be6c5b9c1bc652e9bfba11197f1c6a93cf80830947086da4a049928a2e9008",
+    "v259/transport.py": "7259a3542b39853e60757ff51581d777384a105f54fc26e3312320a57435223c",
+    "evaluate.py": "9c728aeb6e193de670e583181b482555f6c2dfdf659535775be16b07485373fc",
+    "v27/uncertainty.py": "09ddf06dc56e61adb89e897940c18ed72be2929ddbd086cf52eef16a7bd43a3e",
+    "v180/context.py": "724ebe6a933e7b74b21e824d27704afb252b53ed420961710c6d86ccad2b182e",
+    "v213/measure.py": "b95f1faefd19d96d29559d17b1514770d93898fcc70ee27be389d511e09b8064",
+    "v213/proxy.py": "170256d00a6f60edec4ee898f6ba1d8e459dc0513c647da21e1f711c0450e6aa",
+    "v222/guard.py": "3989183664abb7f1ce486f57f0f824efee17b21f20f45982541e834e43b97f12",
+    "v223/rule.py": "e512e2e248b03064d3ca978cf428f0aa32c20369cf570dc1b1c155f9396f9a94",
+    "v224/measure.py": "0da161cc954f4138ed707a5bec250ea4ef12a9de5059ae3da2849efdcc2e7a53",
+    "v224/transport.py": "2387926207716dc2efd2f75a105303d6daa3f21b19d1f056d6036e58c0a7115e",
+    "v235/parse.py": "632f402c25662c7b5a92c98a124d0574cbe844227b0543c5b27e4f3856aa9797",
+    "v235/predict.py": "df6447a044914c4ff2538fe304f237f52c96f9a75700f685ddf0c2f164989b0c",
+    "v240/build.py": "498824b7d46118e4cd6f4a0445c1315bc164bbe9d433fc5a4efd11250d5a8cb9",
+    "v240/peers.cpp": "e6754874560f358a7b0ab5fb7ffddb1573119977fca7fb014a380255a328a71d",
+    "v240/rules.py": "fa7ae50e6743365e907678c1e74abe6f9600a3ab0bb5664af12ad6b705f88d82",
+    "v248/stack.py": "0e331e71c066410a41443260b2fcef7478674bb6d791c013928e9935eb1a94b7",
+    "v248/decision.py": "094a128efc970ddb7f7b5055bbe81a71b4beb449a04e5f0ae33945624f22524d"
+  },
+  "archives": [
+    {
+      "fit": 1,
+      "day": 2,
+      "skipped": 1,
+      "history_rows": 696351,
+      "target_rows": 618995,
+      "archive_listings": 568231,
+      "five_peers": 374976,
+      "promoted": 32957,
+      "demoted": 25343,
+      "features_sha256": "8e1bc98567eaf4e338323ce6ee73dc959d704decb8c4cbd95edeff4f7af0c6fd",
+      "v240": null
+    },
+    {
+      "fit": 1,
+      "day": 3,
+      "skipped": 2,
+      "history_rows": 696351,
+      "target_rows": 628634,
+      "archive_listings": 568231,
+      "five_peers": 384715,
+      "promoted": 26938,
+      "demoted": 22834,
+      "features_sha256": "061489e829a733ddc1ade7cf2c315ef0deac2fd5874c5363dc1687ef86732550",
+      "v240": null
+    },
+    {
+      "fit": 1,
+      "day": 4,
+      "skipped": 3,
+      "history_rows": 696351,
+      "target_rows": 646811,
+      "archive_listings": 568231,
+      "five_peers": 402693,
+      "promoted": 24608,
+      "demoted": 23744,
+      "features_sha256": "e5fa31f5490eaacffca24664c4a939c3259aaa6a345682fee88e9ef94a193f6e",
+      "v240": "gap"
+    },
+    {
+      "fit": 2,
+      "day": 3,
+      "skipped": 1,
+      "history_rows": 1346832,
+      "target_rows": 628634,
+      "archive_listings": 1084047,
+      "five_peers": 426521,
+      "promoted": 29659,
+      "demoted": 24740,
+      "features_sha256": "f479920bf45ff141f514c12f1bc4054bb59437e643134894d36fa23e027bcaa5",
+      "v240": null
+    },
+    {
+      "fit": 2,
+      "day": 4,
+      "skipped": 2,
+      "history_rows": 1346832,
+      "target_rows": 646811,
+      "archive_listings": 1084047,
+      "five_peers": 443326,
+      "promoted": 26571,
+      "demoted": 24942,
+      "features_sha256": "419b186ac896b01b161d88b1305209615a3eb120d76c4d435d697194277ff444",
+      "v240": null
+    },
+    {
+      "fit": 3,
+      "day": 4,
+      "skipped": 1,
+      "history_rows": 1965827,
+      "target_rows": 646811,
+      "archive_listings": 1567056,
+      "five_peers": 465114,
+      "promoted": 27778,
+      "demoted": 26220,
+      "features_sha256": "335666cb33b11467731a78f7c8c3634758483a3b4ac67ca46d473dd1e0df78dc",
+      "v240": "4"
+    }
+  ],
+  "penalty_sha256": "cf644b3593a6e3c23a5874a16902f85c244149ba4a78477a257dc2aed070eeb9",
+  "v224_verified": true,
+  "outputs": {
+    "summary.csv": "662a775417e6b8fd4d7218698c7c824738cc6b5d52abeeed1a637d06bbf7719e",
+    "effects.csv": "dd836214c0e35a73cc2b31c2b5ab30ac32f6a10c85bb91b907c7a4fc5ff47011"
+  }
+}

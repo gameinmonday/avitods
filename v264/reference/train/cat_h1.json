@@ -1,0 +1,86 @@
+{
+  "params": {
+    "alg": "cat",
+    "tag": "h1",
+    "rounds": 150,
+    "seeds": [
+      264101,
+      264102,
+      264103
+    ],
+    "cols": [
+      0,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      36,
+      45
+    ],
+    "source": {
+      "v264/train.py": "c993ff0e1981bb3578009bd78ec3f9637fed957c0de778d9d89a95f63e3cbf17",
+      "v252/warp.py": "1ac7fcd80085e54207aac68bc834b2ea2f8dcec4dd6b326332279db6a935163d",
+      "v203/data.py": "1b57d2b217eaa610ea65435ef707907255145864ab938ca22efca55b5f24b4fb",
+      "v216/seed.py": "4e9baead2ead220e7bd9854a512753269c22db252eb549a38fc74cc7c3a1e7eb",
+      "v243/fit.py": "bcd81098fab91c8ac42970afe6422177b14790e4f507b91a002f75eda07556a8"
+    }
+  },
+  "rows": 221231,
+  "queries": 6577,
+  "hashes": {
+    "cat_h1_1.npy": "fc58b5e076dd748005ffe521dba25b47e0402abb38503d061f2943b3db995b6d",
+    "cat_h1_4.npy": "aa047070fcecccdb79f1559badce6ab0479fb14043af444733a7a7b3141aee00"
+  },
+  "settings": [
+    {
+      "loss_function": "QuerySoftMax",
+      "depth": 6,
+      "border_count": 96,
+      "learning_rate": 0.058,
+      "iterations": 150,
+      "l2_leaf_reg": 12.0,
+      "rsm": 0.72,
+      "random_seed": 264101,
+      "thread_count": 1,
+      "task_type": "CPU",
+      "allow_writing_files": false,
+      "verbose": false
+    },
+    {
+      "loss_function": "QuerySoftMax",
+      "depth": 6,
+      "border_count": 96,
+      "learning_rate": 0.058,
+      "iterations": 150,
+      "l2_leaf_reg": 12.0,
+      "rsm": 0.72,
+      "random_seed": 264102,
+      "thread_count": 1,
+      "task_type": "CPU",
+      "allow_writing_files": false,
+      "verbose": false
+    },
+    {
+      "loss_function": "QuerySoftMax",
+      "depth": 6,
+      "border_count": 96,
+      "learning_rate": 0.058,
+      "iterations": 150,
+      "l2_leaf_reg": 12.0,
+      "rsm": 0.72,
+      "random_seed": 264103,
+      "thread_count": 1,
+      "task_type": "CPU",
+      "allow_writing_files": false,
+      "verbose": false
+    }
+  ],
+  "in_sample": [
+    0.33722201905390736,
+    0.33955313507615226,
+    0.3359566118720729
+  ],
+  "package_version": "1.2.10"
+}

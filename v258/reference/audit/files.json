@@ -1,0 +1,20 @@
+{
+  "version": 258,
+  "sha256": {
+    "scores.npy": "f97e5a4aa674fa9dddb459433744d20537e55de37e4409690b6240b83cba784e",
+    "submission.csv": "24bf23a95d0660f869838e395577657783988490879b61ed6a73bf5e17fb4344",
+    "submission.csv.gz": "9494ec89941acea14b585fadd6ec1a231ecc1eb1cd490eb25e8ecd7bdb6d9062",
+    "submission-top10.txt": "03354ffac97c7d2b06b7acf58bc523fc28ab37f3b9e80e28f4f6367a534817d1"
+  },
+  "rows": 979632,
+  "queries": 29368,
+  "packed_positions": 287393,
+  "parent": 248,
+  "effects": {
+    "changed_top1": 0,
+    "changed_top10_order": 544,
+    "changed_top10_set": 0,
+    "changed_positions": 1205
+  },
+  "source": "0c8c39ef6c912520b5dafc55faa32d23c09ba0937de5910762f031c7cb84d61a"
+}

@@ -9,7 +9,7 @@ import tempfile
 from v45.reproduce import sha, stage_sources, link, NAMES
 
 ROOT = Path(__file__).resolve().parents[1]
-STAGES = {240: ('demand', 225), 248: ('penalty', 240)}
+STAGES = {240: ('demand', 225), 248: ('penalty', 240), 258: ('review', 248), 263: ('allow', 258), 267: ('open', 258)}
 FILES = {'scores.npy': 'score_vector_sha256', 'submission.csv': 'csv_sha256',
          'submission.csv.gz': 'csv_gz_sha256', 'submission-top10.txt': 'packed_sha256'}
 
@@ -53,6 +53,11 @@ def run():
         for src, file_hash in choice['source'].items():
             if sha(ROOT/src) != file_hash:
                 raise RuntimeError(f'Unexpected file {src}')
+        if number in (263,267):
+            prefix = 'augment' if number == 263 else 'detached'
+            for seed,checksum in choice['weights'].items():
+                if sha(ROOT/f'v{number}/reference/weights/{prefix}_{seed}_h5.pt') != checksum:
+                    raise RuntimeError(f'Unexpected model weights for {seed}')
         expected[number] = json.loads((ref/name/'export.json').read_text())
     print('V225 followed by', path, flush=True)
     if args.plan:
@@ -70,10 +75,26 @@ def run():
         for file in ('cache/g_test.npy', 'cache/X_test.npy', 'cache/item_test.npy', 'cache/day_test.npy',
                      'results_v225/decision/memory/scores.npy'):
             link(args.reuse_v225/file, dst/file)
+        if 258 in path:
+            link(args.reuse_v225/'v6/tiny/probs_test.npy',dst/'v6/tiny/probs_test.npy')
+        if 263 in path or 267 in path:
+            for file in ('cache/text_test.npy','v2/cache/offer_shape_test.npy'):
+                link(args.reuse_v225/file,dst/file)
     else:
         subprocess.run(command, cwd=ROOT, check=True)
+    if 263 in path or 267 in path:
+        # The shared chronological utilities read the original history masking plan on import.
+        plan = dst/'v183/reference/stress/recipe.json'
+        if sha(plan) != '091ba15cbe0cd78ddd150f7dd842500bf39faf19761b36bb1b17c02adf13f39d':
+            raise RuntimeError('Unexpected masking plan')
+        copy = dst/'results_v183/stress/recipe.json'
+        if not copy.exists():
+            link(plan,copy)
+        assert sha(copy)==sha(plan)
     env = os.environ.copy()
     env['PYTHONPATH'] = str(dst)
+    env['AVITO_252'] = str(dst/'results_v252/inputs')
+    env['AVITO_253'] = str(dst/'results_v253/inputs')
     env['AVITO_TEXT_CACHE'] = str(dst/'results_v222/tokens')
     env.update({k:'1' for k in ('OPENBLAS_NUM_THREADS', 'OMP_NUM_THREADS', 'MKL_NUM_THREADS',
                                  'BLIS_NUM_THREADS', 'NUMEXPR_NUM_THREADS')})
