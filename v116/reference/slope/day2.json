@@ -1,0 +1,58 @@
+{
+  "dates": [
+    0
+  ],
+  "fits": {
+    "prior": {
+      "temperature": 0.5984540764833657,
+      "offset": {
+        "phrase": -0.2152426003150019,
+        "repeated": 0.25,
+        "batch": 0.25,
+        "revisit": 0.25,
+        "pairs": 0.0,
+        "fresh": 0.25,
+        "rewrite": 0.1452955656660994,
+        "related": 0.25,
+        "catalog": 0.0,
+        "rediscovery": 0.0,
+        "budget": -0.005635480091086714,
+        "seconds": 0.25
+      }
+    },
+    "pooled": {
+      "temperature": 0.5942250134490161,
+      "offset": {
+        "phrase": 0.25,
+        "repeated": 0.25,
+        "batch": 0.25,
+        "revisit": 0.25,
+        "pairs": 0.25,
+        "fresh": 0.25,
+        "rewrite": 0.25,
+        "related": 0.25,
+        "catalog": 0.25,
+        "rediscovery": 0.25,
+        "budget": 0.25,
+        "seconds": 0.25
+      }
+    },
+    "dominant": {
+      "temperature": 0.600266113552789,
+      "offset": {
+        "phrase": 0.0,
+        "repeated": 0.25,
+        "batch": 0.0,
+        "revisit": 0.0,
+        "pairs": 0.0,
+        "fresh": 0.0,
+        "rewrite": 0.0,
+        "related": 0.0,
+        "catalog": 0.0,
+        "rediscovery": 0.0,
+        "budget": 0.0,
+        "seconds": 0.0
+      }
+    }
+  }
+}

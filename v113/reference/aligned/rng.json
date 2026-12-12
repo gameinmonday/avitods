@@ -1,0 +1,47 @@
+{
+  "85": {
+    "parameters": "d7c10471b17a1c794e555ef437980f97fda7173a6481064f3bb307bea7daf6c1",
+    "rng": "3017a4490f123563245b1c741816ec2e7533e1a8ed4ea189db38e58cd2a3fabf",
+    "dropout": [
+      "36b0417e999acef48888e41f783f0975c9aecee1d139deb31a532051ad4cdc9a",
+      "d08f682cec649c9f0b30df305bb51790b18d2de5ceb20b18174fdf974c7ebfff",
+      "b44f85fabfb7b7cb04eb9911ca6f7c47cdf641f7372c3cd6ab29c02bc4eb3ece"
+    ]
+  },
+  "107": {
+    "parameters": "9ead86f730212d44abe2fbd45c5b6b2b4aa30c0045ba3bcae8e9a37b2667fba3",
+    "rng": "3017a4490f123563245b1c741816ec2e7533e1a8ed4ea189db38e58cd2a3fabf",
+    "dropout": [
+      "36b0417e999acef48888e41f783f0975c9aecee1d139deb31a532051ad4cdc9a",
+      "d08f682cec649c9f0b30df305bb51790b18d2de5ceb20b18174fdf974c7ebfff",
+      "b44f85fabfb7b7cb04eb9911ca6f7c47cdf641f7372c3cd6ab29c02bc4eb3ece"
+    ]
+  },
+  "108": {
+    "parameters": "d2cc19519e8626fd699c21035253b6375f6afc51b982eaa446effd12336f9500",
+    "rng": "3017a4490f123563245b1c741816ec2e7533e1a8ed4ea189db38e58cd2a3fabf",
+    "dropout": [
+      "36b0417e999acef48888e41f783f0975c9aecee1d139deb31a532051ad4cdc9a",
+      "d08f682cec649c9f0b30df305bb51790b18d2de5ceb20b18174fdf974c7ebfff",
+      "b44f85fabfb7b7cb04eb9911ca6f7c47cdf641f7372c3cd6ab29c02bc4eb3ece"
+    ]
+  },
+  "109": {
+    "parameters": "a2939d43405986e3fc64124c023f7aa342f8e1a2c4a5abbb278b28a21e1ca705",
+    "rng": "2b53ab8dffc21e4dacdb17e74e58679d17120e23d199824b9a2d70e7932dd806",
+    "dropout": [
+      "9f17592141df47b5dfff75f3bda9fe4a42e420be07eb9fc26bf716ea0cfaca13",
+      "9020f555e5036c98a79d0b2a6058bdf5b3fbefd30c0d51d81f509411fd0e9e82",
+      "d1bcf7399519a633fa73b64d581c29d2d4880048d5ffa1b0f5310f16abab8177"
+    ]
+  },
+  "113": {
+    "parameters": "a2939d43405986e3fc64124c023f7aa342f8e1a2c4a5abbb278b28a21e1ca705",
+    "rng": "3017a4490f123563245b1c741816ec2e7533e1a8ed4ea189db38e58cd2a3fabf",
+    "dropout": [
+      "36b0417e999acef48888e41f783f0975c9aecee1d139deb31a532051ad4cdc9a",
+      "d08f682cec649c9f0b30df305bb51790b18d2de5ceb20b18174fdf974c7ebfff",
+      "b44f85fabfb7b7cb04eb9911ca6f7c47cdf641f7372c3cd6ab29c02bc4eb3ece"
+    ]
+  }
+}

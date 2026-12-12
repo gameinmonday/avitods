@@ -1,0 +1,8 @@
+{
+  "anchor": "V109 veto",
+  "primary": "all 13 layer removals are diagnostic",
+  "rule": "Remove one additive contribution at a time after all decisions are frozen. The V6 one percent contribution stays. Cancelled exchanges remain cancelled. Disabling repeats removes V21 plus V25 dampening, leaving other features including past displays inside V109 unchanged. Do not interpret this as retraining without the feature.",
+  "intervals": "Clustered on the historical same-date repeat graph. Apply two-sided 13-way Bonferroni within each period and weight scheme. Dates repeatedly used for previous decisions.",
+  "gate": "Require early, both late dates and 3 D3 folds, pooled and late positive, weighted late and pooled positive. Stress and embargo required. The simultaneous interval measures evidence, not an unbiased holdout.",
+  "sha256": "0f4dadb4383ec989e1508f47faf396b52f11ac0cc19368bbeb3b5c4157e4f357"
+}

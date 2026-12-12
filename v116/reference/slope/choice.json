@@ -1,0 +1,44 @@
+{
+  "primary": "prior",
+  "anchor": "V109 veto",
+  "schedule": {
+    "0": [],
+    "1": [],
+    "2": [
+      0
+    ],
+    "3": [
+      0,
+      1
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "inputs": [
+    "phrase",
+    "repeated",
+    "batch",
+    "revisit",
+    "pairs",
+    "fresh",
+    "rewrite",
+    "related",
+    "catalog",
+    "rediscovery",
+    "budget",
+    "seconds"
+  ],
+  "rule": "Estimate regularized deviations from V109 on the continuous terms with the fixed V23 training pairs and mature chronological dates. Exclude the actual discrete exchange; keep V109 decisions fixed. Score corrections limited to 25 percent per contribution and 0.15 combined. Equal prior precision 16 on each coefficient in log odds. Controls share one coefficient, or only adjust repeat, pair and catalogue terms.",
+  "selection": "V114 ablations were evaluated on reused dates. Require positive D2, D3 and >=3 D3 folds, D4, late, pooled and weighted late and pooled, then stress and gap.",
+  "sha256": "ed6ad396d6d033904f7b2985054f69357187565c8a434f718ab8a9a2328fcb63"
+}

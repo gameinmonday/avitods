@@ -1,0 +1,36 @@
+{
+  "seed": 85011,
+  "batch": 4096,
+  "epochs": 3,
+  "lr": 0.0012,
+  "design": "Four logits p=P(action), c=P(contact|action), h1=E[1/IDCG|open only], h3=E[3/IDCG|contact]. Maximize full-slate expected gain using p*((1-c)*h1+c*h3). The contact classifier is trained on actions only. Full conditional BCE weight .75, no oversampling. Same otherwise as V109.",
+  "history": {
+    "half0": [
+      0
+    ],
+    "half1": [
+      0
+    ],
+    "day1": [
+      0
+    ],
+    "day2": [
+      0,
+      1
+    ],
+    "late": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "primary": "Compare utility to V109 standalone, and use this utility at the V109 veto point. Controls protect conditional contact contribution or use average utility with V109. Require positive total, early, late, each late date, weighted total and late, D3 >=3 parts vs V109. Inspect contacts separately.",
+  "sha256": "507d5e7651dc712ecf6697328bc261d0256ecfa90b76240b5dafb4dbe5dfae77"
+}

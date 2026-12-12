@@ -1,0 +1,27 @@
+{
+  "seed": 85011,
+  "history": {
+    "half0": [
+      0
+    ],
+    "half1": [
+      0
+    ],
+    "day1": [
+      0
+    ],
+    "day2": [
+      0,
+      1
+    ],
+    "late": [
+      0,
+      1,
+      2
+    ]
+  },
+  "primary": "aligned V109, paired comparison against original V109 and V102",
+  "design": "Keep V109 initialization and every learned parameter at width 73. Only the dummy V6 model used after reseeding to recreate the dropout stream has width 55, exactly matching V107 and V85. No training on test or scored rows.",
+  "gate": "Report both standalone and exchange-veto effects on all 5 original dates. Require positive early and late, D3 including three parts, D4, raw/weighted total and late vs V109 before considering any further release checks.",
+  "sha256": "41f21639a3bd48e4c885c0dec66e9373125a7e4d1c7af26c6689fe8c2c24ed93"
+}

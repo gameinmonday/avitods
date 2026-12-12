@@ -1,0 +1,8 @@
+{
+  "primary": "expected",
+  "anchor": "V109 veto",
+  "hypothesis": "On reused OOF dates V112 scored higher as p*(1+2c) than with the fitted conditional ideal divisor. See whether this carries over to a cutoff comparator, and whether the contribution from a contact alone is useful.",
+  "rule": "As in V109 veto, use expected gain on the same two rows. Alternatives veto only when both raw and normalized disagree, use estimated contact gain alone, or compare the arithmetic mean of V109 normalized gain and V112 raw gain.",
+  "gate": "Require early, D3 3/5 folds, D4, both shifted and pooled all and late positive. Check direct contributions, stress, and temporal shift prior to any release.",
+  "sha256": "bc09440984196441e92a3a26f3ffce82527f90b91d7faa739829bdcb6ccd8d08"
+}
