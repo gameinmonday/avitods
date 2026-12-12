@@ -1,0 +1,24 @@
+{
+  "primary": "bag",
+  "seeds": [
+    3141,
+    2718,
+    1618
+  ],
+  "epochs": [
+    3,
+    4
+  ],
+  "windows": {
+    "half0": "results_all_days/work/day0_fold0",
+    "half1": "results_all_days/work/day0_fold1",
+    "day1": "all_days/work/day1",
+    "day2": "fold2",
+    "late": ".",
+    "test": "."
+  },
+  "hypothesis": "Test if the V89 standalone improvement repeats with three unseen initializations. Evaluate the new 3-seed ensembles alone and as equal partners for the existing frozen DeepSets. Main uses 50% old original net and 50% three new price nets. Matched control mixes original and original with the new seeds. Also mix all 12 predictors equally.",
+  "training": "Same V2 schedule in paired branches. Only changed field in price branch is the redundant location group. New seeds, all feature shapes, widths and split assignments held equal.",
+  "gate": "Positive early and D3 including >=3 parts and D4. Overall, late, weighted overall and weighted late positive vs V81. Stress before release.",
+  "sha256": "e7729f1454d807e57a2a7f6b4a04f54843efc352e408655b723bc3cdf4357ad9"
+}

@@ -1,0 +1,14 @@
+{
+  "test": {
+    "queries": 29368,
+    "budget": 15898,
+    "missing": 13470,
+    "variety": 27751
+  },
+  "train": {
+    "queries": 95040,
+    "budget": 54782,
+    "missing": 40258,
+    "variety": 89006
+  }
+}

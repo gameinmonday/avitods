@@ -1,0 +1,37 @@
+{
+  "train_days": [
+    0
+  ],
+  "prediction_day": 4,
+  "skipped": [
+    1,
+    2,
+    3
+  ],
+  "training_rows": 696351,
+  "evaluation_rows": 646811,
+  "pin": "ca9a16b422c682f3afd48068e1b46a4cf7306a47",
+  "base_sha256": "46a796b44879c69e469a0c17ab5ee46b1f66205e3ce5d4895241a66f35d9c17e",
+  "stages": [
+    "base",
+    "history",
+    "tokens",
+    "text_features",
+    "relative",
+    "context_features",
+    "latent",
+    "anchor_boost",
+    "anchor_nn",
+    "pretrained",
+    "history_context",
+    "neural",
+    "vechistory",
+    "veclambda",
+    "pctr_neural",
+    "sparse",
+    "offer_shape",
+    "v2_blend",
+    "shortlist",
+    "v3_blend"
+  ]
+}

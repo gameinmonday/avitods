@@ -1,0 +1,10 @@
+{
+  "coverage": {
+    "train": 0.7975747862787589,
+    "test": 0.806164976379018
+  },
+  "stage": "day1",
+  "active_train": 6549,
+  "predicted": 650481,
+  "sha256": "c949b1f7434e6ac20a380ebcd07b72e0083adf7b1335c1fffdc2fbad7151bb33"
+}

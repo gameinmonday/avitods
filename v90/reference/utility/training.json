@@ -1,0 +1,25 @@
+{
+  "primary": "peer",
+  "idea": "Keep the V89 price pools. Replace the auxiliary contact head by a soft target of linear gain / ideal DCG conditional on action (V85). Its log prediction also enters the main ranking logit at 35 percent strength. The original query cross-entropy is unchanged. V2 active-query training and seeds retained.",
+  "schedule": {
+    "half0": "results_all_days/work/day0_fold0",
+    "half1": "results_all_days/work/day0_fold1",
+    "day1": "all_days/work/day1",
+    "day2": "fold2",
+    "late": ".",
+    "test": "."
+  },
+  "seeds": [
+    418,
+    971,
+    6082
+  ],
+  "epochs": [
+    3,
+    4
+  ],
+  "controls": "Rebuild the V81 score with a 50% share for the new DeepSets inside the DeepSets component, a full replacement, or only the ballot from the half blend. Compare standalone quality against both original and V89.",
+  "gate": "Positive early, D3 (3/5 parts), D4, both raw and shifted overall and late vs V81. Stress for release.",
+  "sha256": "eda7294d173d81b43729c9ad44d223c791caec9bbd2da825865882ccb221ea62",
+  "parent_sha256": "15781a96dc10d6fb301e1ec03d7149a858e92640ea6160468baa72e055c71c9b"
+}

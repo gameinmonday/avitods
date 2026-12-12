@@ -1,0 +1,7 @@
+{
+  "primary": "majority",
+  "idea": "V89 and V94 helped as single vote modifications on different dates. Compress the original, price-conditioned and token-conditioned DeepSets into a single pairwise majority ballot. Original score and 7 other votes unchanged.",
+  "controls": "Majority using original, paired seed correction for price grouping and single word correction. Average standardized logits across six OOF DeepSets ensembles (original twice with different seeds, price twice, utility and title).",
+  "gate": "Positive early and D3 >=3/5, D4 and pooled overall and late including weighted vs V81. Reused dates. No changes to mixture.",
+  "sha256": "63f9b46151aea350db87025a637312f4dec85e2bc8db9d02f257a4b63f8817d7"
+}

@@ -1,0 +1,6 @@
+{
+  "history": "For validation days 3 and 4 compare with train days 0 through 2. For test compare with train days 0 through 4.",
+  "phrase": "Exact search text vocabulary, including empty field, from nn.prepare_tokens.",
+  "inventory": "Fraction of slate items that appeared in the relevant archive: zero, positive but less than 25%, at least 25%.",
+  "limitations": "The validation dates were reused, and the training and test archives differ in coverage. Segment shares on late data and test use all slates. NDCGs and cluster intervals use eligible validation slates only."
+}

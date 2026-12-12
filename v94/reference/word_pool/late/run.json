@@ -1,0 +1,9 @@
+{
+  "coverage": {
+    "train": 0.8037020651151771
+  },
+  "stage": "late",
+  "active_train": 18882,
+  "predicted": 1275445,
+  "sha256": "48d84fd515884349b39297e20e4568ac8169efeac95f8dd53053369a40a9e50c"
+}

@@ -1,0 +1,9 @@
+{
+  "primary": "budget",
+  "motivation": "V89 as a separate DeepSets specialist improved on all days, but the 50-50 mixture lost on the first three. Test a defined population for which relative prices might actually matter.",
+  "rule": "Use the V89 half-blend across a whole search only if at least half its offers have a usable positive category price history based on at least three prior views. Otherwise keep V81.",
+  "controls": "Complement of the primary rule. Separately require at least two distinct log price levels of width ln(1.6) each with at least three offers. No fitted coefficients or target lookups to select a variant.",
+  "inference": "This is a whole-query switch between existing frozen OOF rankings. Their per-query NDCGs can be selected exactly without rescoring individual items.",
+  "gate": "Positive early, D3 3/5 parts, D4 and positive aggregate and late weighted and unweighted versus V81. Stress for release.",
+  "sha256": "5108c95b310fef5d1953c5cc44bf477a949eb7ccd3221caa4247f4e94fcff365"
+}

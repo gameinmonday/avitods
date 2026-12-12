@@ -1,0 +1,9 @@
+{
+  "total_test": 29368,
+  "selected_test": 3989,
+  "total_train": 95040,
+  "selected_train": 3524,
+  "selected_eligible": 1612,
+  "contact_rate_selected": 0.08436724565756824,
+  "contact_rate_rest": 0.042014824797843665
+}

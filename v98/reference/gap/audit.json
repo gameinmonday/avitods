@@ -1,0 +1,93 @@
+{
+  "rows": 646811,
+  "searches": 19084,
+  "eligible": 6397,
+  "contacts": 281,
+  "checked_all_keys": true,
+  "training_days": [
+    0
+  ],
+  "holdout": 4,
+  "embargo_dates": [
+    1,
+    2,
+    3
+  ],
+  "prediction_receipt": {
+    "files": {
+      "v3": "46a796b44879c69e469a0c17ab5ee46b1f66205e3ce5d4895241a66f35d9c17e",
+      "v6": "5a4aaa739fc1b22546dec67852c079909cd97cd00b715f41e88f846914eabdf0",
+      "v85": "079ab83f5b4d9c41717f5c081e796036cb730864a9320f40a11eb8dbf673c789",
+      "v86": "553b830bf085ac4c08232559fc18b9a30903a3357425564669a38defb6495cd8",
+      "blend99": "b6790a84829c6b25055c94485c6989172d6ac35d6aa39c9bd57a2a7648624c43",
+      "v15": "df681d17e30e05b46de7a59eec0fe54e2bf991ab162b3e7d22044780dfbde9aa",
+      "v21": "60e3685f85898419ea0d3dc698df043940f87d994dec25f8f9eb39edf545af91",
+      "v22": "8382af1ada36d35eed4ec4815753359cec1e669117024defeedb87b4887cc4b9",
+      "v23": "0ce34846f57a5a37aec2a0f0b34eaa50b722515d2477b64e09e89fa0585ad777",
+      "v25": "1939807e540acacee4189cc8d99a2c501abf8f2bb4294afd0f19aac3445b9157",
+      "rules_45": "7db4f0d89397310f8a3ddba29628dc10a4966bf6ef6c3c578644977dbd05f599",
+      "rules_59": "0e275a3c9ddd937c3c0042330dfd93ab0eeb4555474b94e71814646930ddfb22",
+      "rules_67": "b8ed1ae67cd1397b7f9386ad8ec35d01ffe5d07f8850e3a3608399220fc9d650",
+      "rules_79": "e38ea4b6baef922e872438d5e7e6b3ad2892fb7ff4da20c1623463e8e82ab4c2",
+      "rules_81": "3995cefe6eb170d697db7fa6cf4a8542a35ca839fc817365aa90ee45714bf44d",
+      "linear_45": "989fb4531b36099035c915c0ab0fc15d936af40c7a5c589e27f28b2cd82e9b18",
+      "linear_59": "63da19789238251d314c5761401cb2db6b895c75cc0f8d0772b863989401a4a6",
+      "linear_67": "09b46948541bf92abbb142b19c38d50bc211d408111cb77ae7be444ddbd2db93",
+      "linear_79": "207c53244c6a914adafd5c61f209e4351eea473db668b9d77cd036e0e14e4f57",
+      "linear_81": "f8408911bd83d08249e71699fcc300182622cddf00e6b4eda0fa22466e963f60",
+      "neural_45": "267ea22febb3313459e2c18fd9e0012c625a5143817c2a3882d78ad532f7d6ba",
+      "neural_59": "a5e46b96f382abb910a25db990084ba187a1fff2ed100cc923e08d7059eb3808",
+      "neural_67": "a11028f90e02929e599c858c50176f20a97bea1ffe244588cd44240f35286f5a",
+      "neural_79": "90c3f2a8365ef89cf9e73a6a563ec4f7437480bccc136e040eebc6edb3731753",
+      "neural_81": "1612cfeee005420cd4d4446bcd06808dfd6a2d0a463b840db7fbc3910be63fe5"
+    },
+    "through_day0_sha256": "4a9754639a6dc31067c919bab426475eb3380d242dd1d3481282d9968bda5273",
+    "neural": {
+      "active_rows": 41457,
+      "strength_quantiles": [
+        0.9253283739089966,
+        1.0085476875305175,
+        1.0661132335662842,
+        1.115604305267334,
+        1.1751415729522705
+      ]
+    }
+  },
+  "networks": {
+    "86": {
+      "rows": 696351,
+      "held_out": 646811,
+      "score_sha256": "68d5b1efd50000f096e53cea949b777f5691fb18df7809bd5aec3c58075fbbb7",
+      "weights": "575e754412fcbf39743c20956b2f1904c2f6d130c66577a01ec62ea51d0d0def",
+      "params": 77835
+    },
+    "20262": {
+      "rows": 696351,
+      "held_out": 646811,
+      "score_sha256": "2969705e76c3f04d689c17c8bc63c84afa605edcab24099882c39e238eb5bac2",
+      "weights": "2aaf4cff6588517aced614a56aa435ca96a5d040b726648cf16ef7365b7e19e6",
+      "params": 77835
+    },
+    "67049": {
+      "rows": 696351,
+      "held_out": 646811,
+      "score_sha256": "f90732bd47bb0a9505e8abef7b38aca603c9dc35a38bfb6e5db9a84ce3aa9dce",
+      "weights": "aabfa3586ee78f6e1d6e3ee948975d3f848845bfbc9547d2c1456a4dfbbf2415",
+      "params": 77835
+    },
+    "67031": {
+      "rows": 696351,
+      "held_out": 646811,
+      "score_sha256": "4178f0e74d33de60adbce9b883387348d4ad963de33f16a2d6c34695dc09681f",
+      "weights": "588062164f7d3a68692c2a3a3dc89f210da9f9e5b14b6cbfb313642ed3b84597",
+      "params": 77835
+    },
+    "85": {
+      "rows": 696351,
+      "held_out": 646811,
+      "score_sha256": "7bcac0b832e1434bb66660a024dc7803e16c8a6ece674dc08f08c1687e56bd6d",
+      "weights": "81d6be81b4ef611d54791235a147eb979116a6cc72a59717a97e798ba4af3281",
+      "params": 77835
+    }
+  }
+}

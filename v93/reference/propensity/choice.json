@@ -1,0 +1,8 @@
+{
+  "primary": "propensity",
+  "motivation": "V89 and V90 perform better on the small contact stratum. Estimate contact potential from the three frozen V67 networks before observing any actions.",
+  "rule": "For each query take the mean network probability for every outcome and compute probability of at least one contact divided by probability of at least one action assuming conditional independence between rows. If >=0.05, choose V89 half blend; otherwise V81. This is a complete-query switch, so selecting between cached per-query metrics is exact. Same chronological forecasts as V67.",
+  "controls": "Select V89 full replacement, or V90 half blend at the same fixed threshold.",
+  "gate": "Positive early, D3 >=3 folds, D4 and total and late weighted and unweighted vs V81. Contact case counts are only part of the evaluation.",
+  "sha256": "b245a3e80df1f7f5587c744e68c78167cc710f125ae5a8e75a70424177763040"
+}

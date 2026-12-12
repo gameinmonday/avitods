@@ -1,0 +1,7 @@
+{
+  "primary": "paired",
+  "idea": "The price model beats its own matched original in both seed sets. But the second set of seeds by itself lowers overall ensemble quality. Keep the released DeepSets score, add only paired changes in the standardized component from turning the location group into a price group. Average the two paired effects equally, apply with 50% damping.",
+  "controls": "Use only the second paired contrast with the same damping, or use the two-contrast forecast as a ballot only. Remap the shortlisting scores as in V89.",
+  "gate": "Early, D3 >=3 parts, D4, raw and shifted pooled and late positive vs V81. Confirm under stress.",
+  "sha256": "6c31ba4c6a995344d26251fe38a9c3c9e1d9184d874cd8d676a3c4d224921fff"
+}

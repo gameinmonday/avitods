@@ -1,0 +1,9 @@
+{
+  "sha256": {
+    "original": "90a9b6fb6883cb7a00147147e6d22615c3a54459d0d6bf7c86ee58634173e0e1",
+    "price": "6f539a4d568cc621d780d35dd12c264ade50fa592c03e42caf823a7f67c5e973"
+  },
+  "active_train": 3264,
+  "predicted": 349943,
+  "stage": "half1"
+}

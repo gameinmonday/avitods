@@ -1,0 +1,25 @@
+{
+  "primary": "peer",
+  "idea": "Choose within-query peers by one repeated title word beyond the query. Counts use distinct titles by row and are computed only in the current slate. For each seed choose the first, most frequent, or the most specific repeated extra detail. If no match, pool other offers with no qualifying detail. Use the frozen V2 word tables for the corresponding splits.",
+  "windows": {
+    "half0": "results_all_days/work/day0_fold0",
+    "half1": "results_all_days/work/day0_fold1",
+    "day1": "all_days/work/day1",
+    "day2": "fold2",
+    "late": ".",
+    "test": "."
+  },
+  "seeds": [
+    418,
+    971,
+    6082
+  ],
+  "epochs": [
+    3,
+    4
+  ],
+  "controls": "V89 protocol. Equal shares of V2 and V94 in the one DeepSets component, replace it fully, or replace only the one model vote. Keep other downstream adjustments as for V89.",
+  "gate": "Positive early, D3 3/5 parts, D4 and raw and shifted overall and late vs V81. Stress before release.",
+  "sha256": "d12f59729a0cb6d1967dc59260784d8c55a17c213d93be3a2c22de095536c15d",
+  "parent_sha256": "15781a96dc10d6fb301e1ec03d7149a858e92640ea6160468baa72e055c71c9b"
+}
