@@ -1,0 +1,23 @@
+{
+  "primary": "joint",
+  "anchor": "V209 joint",
+  "sources": {
+    "v210/against.py": "4f36f3de2d1cc2a2ab92733eb5ed278edab7f04abeb9514701f8dccf8fdcc15a",
+    "v219/prepare.py": "d3706eb9b07e886447f2a23d677183841429f774d23cbb59b09476509b09206d",
+    "v219/graph.cpp": "7685947dfadacf271642a39bb9356151c6a8f9dbedfe41bf17038a529f383cd7",
+    "v219/early.py": "dfbb240d314d630afc984e7375c182bd7b47de585224b91f6b341f1ed96e0c83",
+    "v219/rules.py": "426095d20afd382535975073c6d64e410c326107eb40741094d5b8ce7c8f0a63",
+    "v219/screen.py": "9d1c94eed489aa6e25e36b7200e580e0c3089149265f12f89f247a04e3e4c55d",
+    "v219/distant.py": "8c4987a9d61fa7d967d7f33ff86b5e637b88ca128087f716a690bdf978979f3b",
+    "results_v219/manifest.json": "7613b10b31a28e94a95f56e7a5e61a3c045a194a4ba9e284ecc48c64cc2f656b",
+    "results_v219/screen.csv": "2e41cb9b910145a8b71d4270aa276af9764da1e7f353dbed6c5fb7e2e5c26e28",
+    "results_v219/distant.csv": "b069d7a38ba829d39efb33c0b090302fd249a84390c37bd9ca77d9834caef18f",
+    "results_v219/overlaps.csv": "58893d36991c61c4f9cde9b9038a5732e921bd3467d617f07378f030fa4c310b"
+  },
+  "proxy": "Same chronological 48-feature logistic regressions as V209. Same-day means a difference greater than 90s and no greater than 86400s. Trusted means rounded logit >=1.5 or an identical normalized title with rounded logit >=0. Weak means rounded logit >=0. All graph edges are within the same slate.",
+  "development": "Exploratory D0–2 only. Close triangles lost stability at the membership cutoff. Keep V209 ten. Remote links lost at the first three places. Restrict them to 4–10. Triad and remote separately had positive deltas on every early date in their chosen bands. Missing-link paths and unconfirmed cheap rivals dropped after negative early results. No target in graph calculation.",
+  "rule": "Unseen only. Triad subtracts .30 for an edge to a trusted same-day peer if that peer has another co-post within (0,40] seconds that also has a weak link to the candidate. At the endpoint of a (0,40]s co-post with a shared weak neighbour subtract .20, or .30 if the co-post rival is cheaper. Take the larger penalty. Sort inside the incumbent ten. Remote subtracts .15 from candidates with a strong (>=1.5) link over 24h to a peer that has a trusted same-day edge to a weak neighbour of the candidate. Sort only places 4–10. Joint applies triad first, then remote in original score units. The uncoupled control uses a .05 penalty on places 4–10 with >=2 trusted distant peers but no requirement that they are related.",
+  "gate": "Positive D0–2 pooled, D3 (three of five parts), D4, late, all, weighted late/all and D0→4 vs V209. Check direct contacts before any promotion. Dates reused.",
+  "sha256": "b291ff0ce83cc5344d857ea264a95572f16e9d7c7ec7cae52ff2a049c35facfe",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

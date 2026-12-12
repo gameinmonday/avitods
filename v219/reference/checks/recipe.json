@@ -1,0 +1,23 @@
+{
+  "anchor": "V209 joint",
+  "variants": [
+    "joint",
+    "triad",
+    "remote",
+    "uncoupled"
+  ],
+  "cuts": [
+    0,
+    24,
+    48,
+    72,
+    96
+  ],
+  "sources": {
+    "v219/masked.py": "26a54b988eb402dffc8eb0c0682975ed1286237354c114ebffcb05743087d45d",
+    "v219/graph.py": "b291ff0ce83cc5344d857ea264a95572f16e9d7c7ec7cae52ff2a049c35facfe",
+    "v209/checks.py": "93ee39d22aa5df71e3020f37594526a86c7f9a3bac7dc5e94f588cb460692ac2",
+    "v200/evaluate.py": "b7d79ff323df11a4d1dd718272c55cadf89ec360a3c8b9de73543d55cf739965"
+  },
+  "rule": "Reset item-view flags and recompute V209, triad, remote, joint and uncoupled using identical V200 masks and full eligible slates. Graph edges require no user history."
+}

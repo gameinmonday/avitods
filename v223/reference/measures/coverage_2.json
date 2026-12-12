@@ -1,0 +1,18 @@
+{
+  "union": {
+    "rows": 13968,
+    "queries": 2246
+  },
+  "memory": {
+    "rows": 6134,
+    "queries": 1416
+  },
+  "pareto": {
+    "rows": 12072,
+    "queries": 2133
+  },
+  "sticker": {
+    "rows": 21431,
+    "queries": 3585
+  }
+}

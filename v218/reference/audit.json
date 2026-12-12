@@ -1,0 +1,50 @@
+{
+  "verified_queries": 31292,
+  "displayed_train": 95040,
+  "displayed_test": 29368,
+  "validation": "Every OOF metric checked against archived values. V209 test movements, historical and prior-V11 contrasts verified.",
+  "assumptions": "Fixed reused OOF days and unlabeled test. Conditional response stability is unverified. No target treatment or deployment change.",
+  "standard_peers": 5000,
+  "source_sha256": {
+    "v218/audit.py": "82898b3ca8c82203f8a0975a7117b4a5187b590349a22f4701c7b40f4ca7e3a0",
+    "v218/augmented.py": "9aca7f64d1967a248217ea46e88e7ec1327f70266b7916492c54d75fd6a0df9f",
+    "v218/bounds.py": "5d411daba4ceaf0cbffaef3bf6c765c85786c90f3c9af5c42a38f8089dff8bd5",
+    "v218/dependence.py": "379a1267d9c4a363b18a99c44e578811af3adf2a68ed76f68e01e61f5f347214",
+    "v218/leader.py": "bd36488fabe6c27fbb513b7def43cff3c665bccf1fd68ca7c3ca7f6c900de581",
+    "v218/metrics.py": "e551ecdef4f1d7c3c41aa7a317cdc67e4d279dda5c7c65ece68586374ecb4d40",
+    "v218/occupancy.py": "bb84b11b31f9d326b56ed0d153327cd22ea16d03ba49099f824d19d1e98bcc16",
+    "v218/panel.py": "68ea5ebde8c1a600ea7cff523664e64c1b1461fb54ca895a5d57198c51f74562",
+    "v218/segments.py": "f2d9e1e1dfa382ed1cca1dea0f12c65441e2b1c74b61810190bb636a26c3e29d",
+    "v218/support.py": "140244081a14a86bbb95468b098c919ddc9de56b5ea55b11606d90479da0c31b",
+    "v218/transfer.py": "a178f394356a6e45014d67e85d278afb584b69044f5801b1b1c0f300e7d3efe7",
+    "v218/weights.py": "a3d414adbc83a2e79cf4485d80ec70640a6dc3f4772f073ddd86c09a180549cf"
+  },
+  "input_sha256": {
+    "data/train.csv.gz": "fa744dbefb700509a3905f1f2f768541f71368846681ffa4083a590fe2b467d8",
+    "data/test.csv.gz": "77a09b9b08742985b896bce4761c7845cccf97dcf5a61f43bca470c36cefde48",
+    "results_v209/combined/per_query.csv.gz": "29a92ba9997914a23d713b1368331d9d9d143d4e4772d2cd62624b6d5809bfc7",
+    "results_v183/families/per_query.csv.gz": "3b2d1aa818c7afc030236a1e7f260784525f68c1779a921157218ce1089531eb",
+    "results_v21/audit/clusters.csv.gz": "8961ef2b55ec9d97d9c28188a48e7ae61a6bf5109ff7ba35bb7de1cc548f3b6b",
+    "results_v201/decision/follow/scores.npy": "1293dcba56b093a2157c6e6fa9ae07a3b085b856034a698de3553fac4cfb6fed",
+    "results_v183/decision/expensive/scores.npy": "010ec9aabc0a95a0d15bbd4692f9a651adf802cbb41a42ff7277ee6617f0aea0",
+    "results_v209/decision/joint/scores.npy": "537818f5d6a8a1ded0069222d5670620c782a0fcd82f880ad1123e5ea6ecaabb",
+    "results_v7/fixed01/submission-top10.txt": "c03684a4ae90b6f76c7d7a56952111160c80d0d48d613e6b017711d115838ec0"
+  },
+  "aggregates": {
+    "augmented.csv": "05278e4c1789bc953b6b22e33cf697324350fbac85caa2efe601724aa513a762",
+    "balance.csv": "b4392f332dc41717b80521a71ddef01d91d3885ea705f6f763196c9a0db0d3a3",
+    "clusters.csv": "c424d71d2acbd506afd01490a62f80460c93ae52b0cfad32f59f5c93b9d24135",
+    "coverage.csv": "190d21f75a2e41ab6c8979bbf7fb83cd77da4b1b4e05c519f13111d20d04dbc8",
+    "crossed.csv": "5041fb329d7ae5cd58f547a7707d071a21999bd5dd6c5ff6014e636429c3bcb4",
+    "first_positions.csv": "72fb8746d793425f4cb0dbc831309bac5f852fc7965f845ce67681a37d032d79",
+    "label_bounds.csv": "092469cf64cd04584fd14196c2dfc7c9bddf17cb4270b7f29fc6d256371cf088",
+    "leader.csv": "32cae55ba6908b7e28bd429dbc8034fd2af13bcddea226bdbeb23c3fa228663e",
+    "linked.csv": "9f0224cb43ff43ba6bdd1ba9d514edf79f405f9131688740c69416aeeb1e4893",
+    "placebo.csv": "b0ddfbeca259587d1e2d77eaf28b76df2a1686f31030b19e126a4426478adbfa",
+    "segments.csv": "a60c6d27b7c22318d591cb344267d8a42ce6ca9a80fdc8c838aa2cdcc6e8a288",
+    "support.csv": "3aeee8c5050abaf0d825320e1c482258fb7a1e62e227c532fe9782c219e2c8a5",
+    "support_balance.csv": "c8df9a80a950181fb7f7ac4329142788b9f860d44a06cedb6f7835494eabb87e",
+    "transport.csv": "6d5b6ed592bf9366a605dd96cbe418a9a341e607df42a82adc447bf14bd8637b"
+  },
+  "max_rss_kib": 1256756
+}

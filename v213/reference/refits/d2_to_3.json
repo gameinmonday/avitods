@@ -1,0 +1,40 @@
+{
+  "train_days": [
+    0,
+    1
+  ],
+  "day": 3,
+  "embargo": [
+    2
+  ],
+  "training": 1346832,
+  "valid": 628634,
+  "pin": "ca9a16b422c682f3afd48068e1b46a4cf7306a47",
+  "sha256": "4ab701c6a74222e44c9835a5444045a2c195a93f7c1ce991beba93bbbbe6210d",
+  "fold_code": "c5608eec4753ac01053027c36ceb3419020e0572646db8e8b9e6d152a52404ee",
+  "stages": [
+    "base",
+    "history",
+    "tokens",
+    "text_features",
+    "relative",
+    "context_features",
+    "latent",
+    "anchor_boost",
+    "anchor_nn",
+    "pretrained",
+    "history_context",
+    "neural",
+    "vechistory",
+    "veclambda",
+    "pctr_neural",
+    "sparse",
+    "offer_shape",
+    "v2_blend",
+    "shortlist",
+    "v3_blend"
+  ],
+  "calendar_gap": 1,
+  "n_groups": 18301,
+  "asset_sha256": "0a89ec8198d0ae9ee3bbb31bbf2c0115bf033e56a337b74d6ca1fe5623165446"
+}

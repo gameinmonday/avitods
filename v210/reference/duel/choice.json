@@ -1,0 +1,25 @@
+{
+  "primary": "exchange",
+  "anchor": "V209 joint",
+  "seeds": [
+    210101,
+    210102,
+    210103
+  ],
+  "modes": [
+    "duel",
+    "local",
+    "message"
+  ],
+  "source": {
+    "v210/train.py": "fa41743f6c5f18800c08d357862d62d11dd51bcd557ed7b3c91d2a923203ed8d",
+    "v210/graph.py": "f5ca0f153748a575dd5952a3102f5fb04a00bc3336e1a71a000e68f835a5fff3",
+    "v210/records.py": "983655f972d486850f89d8936bfd0c86e3294e28b642ab98901d4713347609e7",
+    "v210/against.py": "4f36f3de2d1cc2a2ab92733eb5ed278edab7f04abeb9514701f8dccf8fdcc15a"
+  },
+  "plan": "Use all three seeds for each mode and average parameters over epochs 3-5. D0 unchanged. D1,D2,D3+D4 are scored from D0,D0–1,D0–2 respectively, and again from D0 for the D4 gap test. Compare the conserved redistribution component to the full and local logits, and training with vs without the soft NDCG term.",
+  "rule": "Use .04 times centered and scaled duel logits or .025 times the centered pure exchange, inside top ten. Test unrestricted changes, inner places 4-10, and exchange when all seeds have the same sign. The expected variant uses the action logit plus the log contact bonus.",
+  "gate": "Positive D1+2, each late day and at least three D3 parts, full gap, normal and weighted late and all. Inspect contact contribution. Reused data.",
+  "sha256": "cdc0cdedc9cbd6bdd99ccb26243c33d1a4e9b710ccafb374c3feb73344cdbadd",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

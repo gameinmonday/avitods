@@ -1,0 +1,70 @@
+{
+  "source": {
+    "v209/verify.py": "566b065390edb7d718cb436f836d7dbb7002d24fdd5c5da8af05396c02dab584",
+    "v212/literal.py": "cc43f29c71bc66891c7e4d1e223d5cd87c714ad853e0d3f9a58c2b1e59fa59ac",
+    "v204/pairs.cpp": "051849221616dcd5380fbb8043cf0d7adf182c88adeb76df3d6e732da64c2cbd",
+    "v209/refit.py": "09c0cc18a6f09b94f28b19fb66b13a8f9c650c83a548da447b0492710ade8e79"
+  },
+  "rule": "IDs of the exact full token shape strings, without hashing. Keep the 48 variables and all other settings frozen.",
+  "refits": [
+    {
+      "fit": 0,
+      "pairs": 15964,
+      "iterations": 74,
+      "max_abs_change": 0.005476864682482083,
+      "l2_change": 0.00636832222997705
+    },
+    {
+      "fit": 1,
+      "pairs": 14354,
+      "iterations": 85,
+      "max_abs_change": 0.016608999409616534,
+      "l2_change": 0.018962527364280786
+    },
+    {
+      "fit": 2,
+      "pairs": 30318,
+      "iterations": 116,
+      "max_abs_change": 0.016010071870901643,
+      "l2_change": 0.018777636774557332
+    },
+    {
+      "fit": 3,
+      "pairs": 66896,
+      "iterations": 155,
+      "max_abs_change": 0.0030957885859294043,
+      "l2_change": 0.004373572134905767
+    },
+    {
+      "fit": 4,
+      "pairs": 93732,
+      "iterations": 183,
+      "max_abs_change": 0.006294451759438102,
+      "l2_change": 0.00916745260793724
+    },
+    {
+      "fit": 5,
+      "pairs": 151092,
+      "iterations": 183,
+      "max_abs_change": 0.015971993142962382,
+      "l2_change": 0.01986939180496004
+    }
+  ],
+  "train": {
+    "scored_pairs": 432422,
+    "changed_pairs": 461,
+    "old_rows": 64310,
+    "new_rows": 64305,
+    "different_offsets": 22,
+    "gap_different_offsets": 5
+  },
+  "test": {
+    "scored_pairs": 123453,
+    "changed_pairs": 141,
+    "old_rows": 17081,
+    "new_rows": 17085,
+    "different_offsets": 8
+  },
+  "coef_sha256": "16d5542f21a0930c8df03aa0e714c96a5b4162246f3ff12d0bd425e19c31f9bf",
+  "offsets_sha256": "86d137579a557e9b55e67d25059d5397f04f0c552cec52e493248b17bfbae681"
+}

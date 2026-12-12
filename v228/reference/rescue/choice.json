@@ -1,0 +1,16 @@
+{
+  "primary": "veto",
+  "anchor": "V225 memory",
+  "source": {
+    "v222/guard.py": "3989183664abb7f1ce486f57f0f824efee17b21f20f45982541e834e43b97f12",
+    "v219/graph.py": "b291ff0ce83cc5344d857ea264a95572f16e9d7c7ec7cae52ff2a049c35facfe",
+    "v223/rule.py": "e512e2e248b03064d3ca978cf428f0aa32c20369cf570dc1b1c155f9396f9a94",
+    "v176/guard.py": "5705224d0d8847a58b07e2a2a57a8bbb530cc55de76c81cee2dbd8d01ab9145e",
+    "v178/edge.py": "2ec76e0463d6f76f5097f1d4a11a666f3e5fafc5c4688943dfd2d888d597e7e9"
+  },
+  "rule": "Begin with V225 memory. Apply the remaining V223 union bonus only if one or more of three V6 micro-models expects nonnegative discounted contact gain. Controls require two votes, use the historical V178 edge-only veto, or freeze the entire top ten or first three positions plus top-ten membership. One further control guards memory itself. No training.",
+  "motivation": "The broad union bonus wins on the full panel, but fails D3 and the transfer test. All dates in prior use. A positive in-sample gain alone is not a reason to release.",
+  "gate": "Relative to V225 memory require positive early, both later days, three D3 parts, weighted late/all, gap, direct contacts on all and late. Exploratory.",
+  "sha256": "469be4bf05d6d6c1c93aa77639e02d72fcc555b26ef63d9267bc8a296a1542a7",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

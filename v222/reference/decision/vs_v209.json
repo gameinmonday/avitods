@@ -1,0 +1,49 @@
+{
+  "prior_packed_sha256": "fb7329c7c1785c31e7660eba5524bcee10f6ae9148d7cc32b040e0f0231abb56",
+  "prior_scores_sha256": "537818f5d6a8a1ded0069222d5670620c782a0fcd82f880ad1123e5ea6ecaabb",
+  "affected_searches": 2845,
+  "changed_scores": 7169,
+  "by_day": {
+    "8": {
+      "queries": 594,
+      "rows": 1536
+    },
+    "9": {
+      "queries": 602,
+      "rows": 1499
+    },
+    "10": {
+      "queries": 562,
+      "rows": 1394
+    },
+    "11": {
+      "queries": 599,
+      "rows": 1546
+    },
+    "12": {
+      "queries": 488,
+      "rows": 1194
+    }
+  },
+  "graph": {
+    "changed_top1": 12,
+    "changed_top9_positions": 2803,
+    "changed_top10_order": 981,
+    "changed_top10_set": 0,
+    "changed_positions": 3214
+  },
+  "networks": {
+    "changed_top1": 0,
+    "changed_top9_positions": 3656,
+    "changed_top10_order": 1944,
+    "changed_top10_set": 0,
+    "changed_positions": 4091
+  },
+  "unchanged_after10": true,
+  "unchanged_score_scale": true,
+  "changed_top1": 12,
+  "changed_top9_positions": 6343,
+  "changed_top10_order": 2845,
+  "changed_top10_set": 0,
+  "changed_positions": 7169
+}

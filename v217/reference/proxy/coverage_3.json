@@ -1,0 +1,26 @@
+{
+  "logistic": {
+    "active": 12642,
+    "relative": 0
+  },
+  "boost": {
+    "active": 12108,
+    "relative": 4600
+  },
+  "neural": {
+    "active": 14390,
+    "relative": 5648
+  },
+  "average": {
+    "active": 12988,
+    "relative": 3104
+  },
+  "median": {
+    "active": 12694,
+    "relative": 2987
+  },
+  "matched": {
+    "active": 13276,
+    "relative": 3085
+  }
+}

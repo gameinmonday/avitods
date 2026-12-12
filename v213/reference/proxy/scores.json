@@ -1,0 +1,47 @@
+{
+  "coefs": "379fce168ff40576d8a03638ac87729961121e9e0b4d91909faa721e20d89f82",
+  "scores": {
+    "1_2": {
+      "train_end": 0,
+      "day": 2,
+      "count": 618995,
+      "changed": 11158,
+      "sha": "0cee5e4dcd9d65e8a784148c00d504dadc43d21ab3f736b7c824ad9c60f924e3"
+    },
+    "1_3": {
+      "train_end": 0,
+      "day": 3,
+      "count": 628634,
+      "changed": 12795,
+      "sha": "4071ac44240131ec87bff4020390eb872427349f50dca7607a6bd4fa2ed47e71"
+    },
+    "2_3": {
+      "train_end": 1,
+      "day": 3,
+      "count": 628634,
+      "changed": 12979,
+      "sha": "45ea55f6bddf9f88268879d0f43ffeb5abd56c5c01589b1e9a1a84ed53cb89a5"
+    },
+    "2_4": {
+      "train_end": 1,
+      "day": 4,
+      "count": 646811,
+      "changed": 13096,
+      "sha": "d49f5f505e51533d9c4f16b5fe4884820505397259ca5222a5691e2bb9beb299"
+    },
+    "3_4": {
+      "train_end": 2,
+      "day": 4,
+      "count": 646811,
+      "changed": 12770,
+      "sha": "741e1bd1c64757b6c5519d8d737f1d2745448744707c4a68ab81e142e760aab1"
+    },
+    "1_4": {
+      "train_end": 0,
+      "day": 4,
+      "count": 646811,
+      "changed": 13077,
+      "sha": "3ef6a1c1b94f066ba118b81bfbd34b8457dd2bd2f345cd76150822d92a76c73b"
+    }
+  }
+}

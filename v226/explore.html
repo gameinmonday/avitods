@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Сравнение моделей поиска</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142c42;background:#f4f7fc;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:1230px;margin:auto;padding:clamp(15px,4vw,48px)}
+h1{font-size:clamp(25px,4vw,41px);line-height:1.13;letter-spacing:-.036em;margin:8px 0 15px}p{margin:8px 0 18px;color:#425674;max-width:78ch}.mark{font-size:12px;letter-spacing:.13em;color:#205db2;font-weight:800;text-transform:uppercase}
+.panel{padding:clamp(14px,2.4vw,25px);background:white;border:1px solid #d5e0ed;border-radius:20px;margin-top:20px}.tools{display:flex;align-items:end;gap:12px;flex-wrap:wrap}
+label{display:flex;flex-direction:column;gap:6px;min-width:0;color:#445974;font-size:14px;font-weight:600;flex:1 1 270px}select,input,button{font:inherit;color:inherit}input,select{width:100%;height:46px;background:#fff;border:1px solid #aebed0;border-radius:9px;padding:0 12px;color:#122c48;font-weight:500;min-width:0}
+button{border:none;cursor:pointer;background:transparent}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #2666c7;outline-offset:2px}
+#toggle{height:46px;padding:0 14px;font-weight:650;background:#e8f1ff;color:#174e94;border-radius:10px}
+#numbers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:22px 0 13px}#numbers small{font-size:14px;color:#536985}#numbers strong{display:block;font-size:clamp(21px,3vw,34px);line-height:1.38;letter-spacing:-.025em}
+.pos{color:#05765c}.neg{color:#ab3a36}.note{font-size:14px;color:#475f7d}#plot{padding:9px 0;display:grid;gap:10px;max-width:100%}.line{display:grid;grid-template-columns:5em 1fr 6em;gap:8px;align-items:center;font-size:14px}.line span:last-child{text-align:right;font-weight:650}.track{position:relative;height:13px;border-radius:4px;background:#f1f5fb}.track:before{content:'';position:absolute;left:50%;height:100%;border-left:1px solid #8092a7}.bar{position:absolute;background:#118574;height:100%;border-radius:3px}.down{background:#c7564e}
+h2{font-size:20px;margin:0 0 14px;letter-spacing:-.02em}#status{margin:16px 0 10px}.scroll{border:1px solid #dce5ef;border-radius:12px;max-height:68vh;overflow:auto}table{width:100%;border-spacing:0;font-size:14px;text-align:right}th{position:sticky;top:0;white-space:nowrap;background:#ecf2fa;z-index:2}th button{font-weight:650;padding:14px 9px;width:100%;text-align:right}
+td{padding:11px 9px;border-bottom:1px solid #e8eef5;white-space:nowrap;background:white}td:nth-child(2){min-width:230px;max-width:320px;white-space:normal;line-height:1.35}td:first-child,th:first-child{position:sticky;left:0;text-align:left;font-weight:750}th:first-child{z-index:3}td:nth-child(2),th:nth-child(2) button,th:first-child button{text-align:left}
+tr.active td{background:#e8f3ff}tr.reference td{background:#f2f4f8}td button{text-align:left;color:#174e94;padding:0;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#adc8e7}
+@media(max-width:600px){#numbers{grid-template-columns:1fr 1fr;gap:8px}#numbers div:first-child{grid-column:span 2}#numbers div:first-child strong{font-size:31px}td:nth-child(2){min-width:175px}.tools label{flex:1 1 100%}.line{grid-template-columns:3.7em 1fr 5.2em;font-size:13px}#toggle{width:100%}}
+</style></head>
+<body><main><div class="mark">Поиск объявлений · Локальная проверка</div>
+<h1>Как менялся NDCG@10</h1>
+<p>Итог учитывает 31 292 выдачи с действиями. У каждой выдачи одинаковый вес. Дни использовались для выбора вариантов, поэтому результат на Stepik может отличаться.</p>
+<section class="panel" id="detail">
+<div class="tools"><label>Вариант<select id="pick"></select></label><label>С чем сравнить<select id="ref"></select></label></div>
+<div id="numbers" aria-live="polite"></div><h2>Разница по дням</h2><div id="plot"></div>
+<div class="note">Зелёные полосы вправо означают прирост, красные влево означают снижение. Масштаб подстраивается под выбранную пару.</div>
+</section>
+<section class="panel"><h2>Все эксперименты</h2><div class="tools"><label>Поиск по версии или описанию<input id="query" type="search" placeholder="Например, V222 или гигабайт"></label><button id="toggle" aria-pressed="true"></button></div>
+<div id="status" class="note" aria-live="polite"></div>
+<div class="scroll"><table aria-label="Сравнение моделей за пять дней"><thead><tr id="cols"></tr></thead><tbody id="results"></tbody></table></div>
+<p class="note">Нажми на название модели, чтобы открыть сравнение сверху. Заголовки сортируют таблицу. На узком экране таблицу можно листать вправо.</p></section>
+</main><script>
+const {data,chosen,short}=/*TABLE*/;
+const $=s=>document.getElementById(s);
+const element=(tag,txt,cls='')=>{let e=document.createElement(tag);e.className=cls;if(txt!==null)e.textContent=txt;return e};
+const fmt=n=>n.toFixed(6).replace('.',',');
+const diff=n=>(Math.abs(n)<5e-7?'':n>0?'+':'−')+fmt(Math.abs(n));
+const text=i=>data[i][0]+' · '+data[i][1];
+function color(n){return Math.abs(n)<5e-7?'':n>0?'pos':'neg'}
+let main=true,col=7,asc=false;
+for (let key of ['pick','ref']){
+ const box=$(key);
+ for(let i of chosen)box.add(new Option(short[chosen.indexOf(i)]+' · '+data[i][1],i));
+ for(let i=0;i<data.length;i++)if(!chosen.includes(i))box.add(new Option(text(i),i));
+ box.value=key=='pick'?chosen[8]:1;box.onchange=draw;
+}
+const headers=['Версия','Алгоритм','День 0','День 1','День 2','День 3','День 4','Все дни','Дни 3–4','Разница'];
+const seq=[0,1,7,9,8,2,3,4,5,6];
+function draw(){
+ const a=+$('pick').value,b=+$('ref').value,r=data[a],s=data[b];
+ const delta=j=>r[j]-s[j];
+ const numbers=$('numbers');numbers.replaceChildren();
+ for(const [label,val,c] of [['NDCG@10',fmt(r[7]),''],['За пять дней',diff(delta(7)),color(delta(7))],['Дни 3–4',diff(delta(8)),color(delta(8))]]){
+ let e=element('div',null);e.append(element('small',label),element('strong',val,c));numbers.append(e)}
+ $('plot').replaceChildren();const max=Math.max(1e-10,...[2,3,4,5,6].map(j=>Math.abs(delta(j))));
+ for(let j=2;j<=6;j++){
+ const n=delta(j),w=49.99*Math.abs(n)/max,track=element('div',null,'track'),bar=element('div',null,n<0?'bar down':'bar');
+ bar.style.left=(n>=0?50:50-w)+'%';bar.style.width=w+'%';track.append(bar);
+ const line=element('div',null,'line');line.append(element('span',headers[j]),track,element('span',diff(n),color(n)));$('plot').append(line)}
+ list();
+}
+function list(){
+ const a=+$('pick').value,b=+$('ref').value,search=$('query').value.toLowerCase().trim();
+ $('toggle').textContent=main?'Показать все варианты':'Только ключевые';
+ $('toggle').setAttribute('aria-pressed',String(main));
+ const ids=data.map((_,i)=>i).filter(i=>(!main||search||chosen.includes(i)||i===a||i===b)&&text(i).toLowerCase().includes(search));
+ const value=(i,j)=>j===9?data[i][7]-data[b][7]:data[i][j];
+ ids.sort((i,j)=>(asc?1:-1)*(col<2?value(i,col).localeCompare(value(j,col),'ru',{numeric:true}):value(i,col)-value(j,col)));
+ $('status').textContent='Показано '+ids.length+' из '+data.length+' · Разница к '+(chosen.includes(b)?short[chosen.indexOf(b)]:text(b));
+ $('cols').replaceChildren();
+ for(const j of seq){
+  const cell=element('th',null);cell.scope='col';
+  if(j===col)cell.setAttribute('aria-sort',asc?'ascending':'descending');
+  const bt=element('button',headers[j]+(j===col?(asc?' ↑':' ↓'):''));
+  bt.onclick=()=>{asc=j===col?!asc:j<2;col=j;list()};cell.append(bt);$('cols').append(cell);
+ }
+ const tb=$('results');tb.replaceChildren();
+ for(const i of ids){
+  const tr=element('tr',null,i===a?'active':i===b?'reference':'');
+  for(const j of seq){
+   const x=value(i,j),td=element('td',j===1?null:j===0?x:j===9?diff(x):fmt(x),j===9?color(x):'');
+   if(j===1){const bt=element('button',x);bt.onclick=()=>{$('pick').value=i;draw();$('detail').scrollIntoView()};td.append(bt)}
+   tr.append(td)
+  }tb.append(tr)
+ }
+}
+$('query').oninput=list;$('toggle').onclick=()=>{main=!main;$('query').value='';list()};draw();
+</script></body></html>

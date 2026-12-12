@@ -1,0 +1,37 @@
+{
+  "selected": "six",
+  "sha256": "974204ae17f2612ad1cea1edfb29366a91dd48c96a1b27ae9af274d7fb5eccfa",
+  "source_sha256": {
+    "v209/decision.py": "4aeb5d7d167169398976ab972187746a495bd425065ecb35e67c4473c8328c45",
+    "v209/refit.py": "09c0cc18a6f09b94f28b19fb66b13a8f9c650c83a548da447b0492710ade8e79",
+    "v204/rules.py": "680c75902f40e5403a9b0f1d352d0e77edaffecfd9c79f469266752a73159f6b",
+    "v204/pairs.cpp": "051849221616dcd5380fbb8043cf0d7adf182c88adeb76df3d6e732da64c2cbd",
+    "v204/fit.py": "ab83b4c202654ae676225fbe34d5cc16228b3e7a129c074e7fed5b2d9cd71155",
+    "v219/predict.py": "217123507ab30b50b1caa646ab50dc01c1560a3e3a8ffbefce510bce9bd55b29",
+    "v219/prepare.py": "d3706eb9b07e886447f2a23d677183841429f774d23cbb59b09476509b09206d",
+    "v219/graph.cpp": "7685947dfadacf271642a39bb9356151c6a8f9dbedfe41bf17038a529f383cd7",
+    "v180/context.py": "724ebe6a933e7b74b21e824d27704afb252b53ed420961710c6d86ccad2b182e",
+    "v198/slate.py": "cc9b591c710c589f157335e83f6d4e8dcf6b26249403704ceb020c6357793b29",
+    "v206/decision.py": "304e7f603c7e38396b30c787da3d9ac5712d0e1aa85eeb0687d203351460e517",
+    "v190/tokens.py": "772dca41fa75d868a1a8b0fd14afa37292c9b853b30f04bf2c3bfe746e993cf1",
+    "v203/data.py": "1b57d2b217eaa610ea65435ef707907255145864ab938ca22efca55b5f24b4fb",
+    "v203/train.py": "2cdc46caed31e62836c40bee77c2b6b745ad93021e7234371d9a649037fd8c99",
+    "v203/model.py": "1ccc37a202c6391fe151435b1ab1d5d66c1fe5f36922b9e49cec4ab2a88fe531",
+    "v216/seed.py": "4e9baead2ead220e7bd9854a512753269c22db252eb549a38fc74cc7c3a1e7eb",
+    "v222/guard.py": "3989183664abb7f1ce486f57f0f824efee17b21f20f45982541e834e43b97f12",
+    "v222/export.py": "1319937ccf56db9310b042c68f67f8993326212c1337ec42eb379fa2cfbb8b94"
+  },
+  "prior": "537818f5d6a8a1ded0069222d5670620c782a0fcd82f880ad1123e5ea6ecaabb",
+  "prior_packed": "fb7329c7c1785c31e7660eba5524bcee10f6ae9148d7cc32b040e0f0231abb56",
+  "graph": "1aaba3c1d90d642a09db4d830d166425fadd53942e11ba7e88dd1807ab43f0cc",
+  "weights_sha256": {
+    "203101": "a81462b11314c456bd19f8356ae62ad05d88527a2dd4fd863d7954e5ea0b06ce",
+    "203102": "9a816779322dd42106f686ec9adcfcd2296f9a858a116f789a7de0568184bc1a",
+    "203103": "709d669a41299819d4e5d3eed35bc7cdd3be5ffa430f65fb5c882d13e8f19b5c",
+    "216101": "d3712ae105e4f6cdc321000825a98c7f7a765bb7911432716abe4ada2a1f3e86",
+    "216102": "d60f52c132e15b28f48a33bb5bc2c1d0a4cb49849dcddfa06a5693b874e7f9a7",
+    "216103": "b66101c64acc06c08ae7238b553045174b6a5b75245612aee26b760cad6a4fa7",
+    "216104": "0e771b7c93fdba5c29a556384697bd3335f59ceee9fb8fc68dc3799769407ff3"
+  },
+  "rule": "Apply the V219 graph to V209. On positions 4 to 10 only, compare adjacent items in 7 alternating phases. Exchange only if six of seven blends and the mean strictly prefer the exchange. Score = original continuous V219 score + 0.04 times within-list standardized neural logit. Preserve the previous score magnitudes."
+}

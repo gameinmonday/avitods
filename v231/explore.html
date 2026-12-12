@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Какие объявления V225 подняла в десятку</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#122c43;background:#f4f7fc;font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1000px;margin:auto;padding:clamp(16px,4vw,48px) clamp(13px,3vw,30px) 55px}
+header{display:flex;justify-content:space-between;align-items:center;color:#455f7b;font-size:13px;font-weight:650;gap:14px}
+h1{font-size:clamp(26px,4.2vw,42px);line-height:1.13;letter-spacing:-.036em;margin:19px 0 12px}
+h2{font-size:clamp(19px,2.4vw,23px);line-height:1.22;letter-spacing:-.025em;margin:0 0 12px}
+p{margin:0 0 15px;color:#425674;max-width:76ch}p:last-child{margin-bottom:0}
+.panel{padding:clamp(14px,2.4vw,25px);background:white;border:1px solid #d5e0ed;border-radius:20px;margin-top:18px}
+label{min-width:0;color:#445974;font-size:14px;font-weight:600;display:grid;gap:6px;flex:1 1 200px}
+select,button{font:inherit;color:inherit;background:white;cursor:pointer}
+select{max-width:100%;border:1px solid #bfcede;border-radius:10px;padding:10px;height:45px}
+:focus-visible{outline:3px solid #2163c0;outline-offset:2px}
+.controls{display:flex;gap:12px;flex-wrap:wrap}
+#ranks{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin:12px 0 18px}
+#ranks button{border:1px solid #c8d6e6;color:#195390;font-weight:680;min-height:44px;background:#f7faff;border-radius:10px}
+#ranks button[aria-pressed=true]{color:white;background:#1859a5;border-color:#1859a5}
+.eyebrow{letter-spacing:.08em;text-transform:uppercase;font-size:12px;font-weight:700;color:#255a97}
+#detail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:15px 0 0}
+#detail div{border-radius:13px;padding:13px 15px;background:#f4f7fb;display:flex;flex-direction:column;justify-content:space-between}
+#detail strong{font-size:clamp(24px,3.8vw,33px);letter-spacing:-.025em}
+#detail small{font-size:14px;color:#455977}#detail span{font-size:14px}
+.up{color:#037259}.down{color:#ac3433}.sub{color:#536986;font-size:14px}
+#bars{margin:20px 0}.bar{display:grid;grid-template-columns:3em 1fr 6em;gap:12px;align-items:center;padding:5px 8px;border-radius:8px;font-size:14px}
+.track{height:13px;position:relative;background:#eff3f9;border-radius:3px}
+.track:after{content:'';position:absolute;left:50%;height:100%;width:1px;background:#9baec4}
+.track i{position:absolute;height:100%;border-radius:3px;background:#0d8c6e}
+.track i.neg{background:#ce6253}
+.bar b{text-align:right;font-size:14px}.active{background:#e5efff}
+#ndcg{display:flex;gap:9px;flex-wrap:wrap;justify-content:space-between;border-top:1px solid #e1e9f2;margin-top:15px;padding-top:15px;font-size:15px}
+#ndcg strong{display:block;font-size:20px}
+summary{cursor:pointer;color:#194e8b;font-weight:650}details p{margin:12px 0}
+@media(max-width:620px){#detail{grid-template-columns:1fr 1fr;gap:8px}#detail div{padding:12px}#detail div:last-child{grid-column:span 2}#ranks{grid-template-columns:repeat(5,1fr)}.bar{gap:7px;padding:5px}#ndcg{font-size:13px}#ndcg strong{font-size:16px}}
+</style></head>
+<body><main>
+<header><span class="eyebrow">Поиск объявлений</span><span>Проверка V225</span></header>
+<h1>Что изменилось в первой десятке</h1>
+<p>По порядку объявлений в каждой версии считаем, сколько среди них открытий и контактов из истории. Эти данные не позволяют узнать, как повели бы себя покупатели после перестановки.</p>
+<section class="panel">
+<div class="controls">
+<label>С чем сравнить V225<select id="reference"><option value="99/1">99% V3 + 1% V6</option><option>V209</option><option>V222</option></select></label>
+<label>Период<select id="period"><option value="all">Все пять дней</option><option value="0">День 0</option><option value="1">День 1</option><option value="2">День 2</option><option value="3">День 3</option><option value="4">День 4</option></select></label>
+</div></section>
+<section class="panel">
+<h2 id="what"></h2>
+<p class="sub">Выбери, сколько первых мест учитывать</p>
+<div id="ranks" role="group" aria-label="Число первых мест"></div>
+<div class="sub" id="sample"></div>
+<div id="detail" aria-live="polite"></div>
+</section>
+<section class="panel"><h2>Откуда взялась разница NDCG@10</h2>
+<p>Каждая полоса показывает вклад одной границы списка. Их сумма равна разнице NDCG@10 за выбранный период. Зелёный цвет означает выигрыш, красный означает потерю.</p>
+<div id="bars"></div><div id="ndcg"></div></section>
+<section class="panel"><details><summary>Как это считается</summary>
+<p>В знаменатель входят только выдачи, где в истории было действие. Открытия без контакта весят 1, контакты весят 3. Одна строка относится только к одной группе. Стрелка показывает переход от выбранной версии к V225.</p>
+<p>Берём сумму меток на первых k местах и делим её на идеальный DCG@10 своей выдачи. Умножаем на разницу дисконтов мест k и k + 1. Для 11-го места дисконт равен нулю. Получаем вклад границы k. Складывая десять таких чисел, восстанавливаем обычный NDCG@10.</p>
+<p>Усредняем по выдачам отдельно для каждой модели, затем вычитаем. Вклады на графике округлены. Кнопки с номерами меняют счётчики сверху и подсвечивают соответствующую границу. Метрика внизу всегда учитывает десять мест.</p>
+</details></section>
+</main><script>
+const D=/*DATA*/;
+const $=id=>document.getElementById(id);
+const fmt=n=>n.toLocaleString('ru-RU');
+const sign=n=>n>0?'+':n<0?'−':'';
+const color=n=>n>0?'up':n<0?'down':'';
+const dec=n=>Math.abs(n).toFixed(6).replace('.',',');
+const diff=n=>(Math.abs(n)<5e-7?'':sign(n))+dec(n);
+let k=10;
+for (let i=1;i<=10;i++) {
+  let b=document.createElement('button');b.textContent=i;b.onclick=()=>{k=i;draw()};$('ranks').append(b);
+}
+function draw(){
+  const data=D[$('period').value],ref=$('reference').value;
+  const a=data[ref],b=data.V225;
+  $('what').textContent=k===1?'На первом месте':'На местах с 1 по '+k;
+  [...$('ranks').children].forEach((el,i)=>el.setAttribute('aria-pressed',String(i===k-1)));
+  $('sample').textContent=fmt(b[0].eligible)+' зачётных выдач. Слева '+ref+', справа V225.';
+  $('detail').innerHTML=[['opens','Открытия без контакта'],['contacts','Контакты'],['with_action','Выдачи с действием на выбранных местах']].map(([key,title])=>{
+    let x=a[k-1][key],y=b[k-1][key],delta=y-x;
+    return '<div><small>'+title+'</small><strong class="'+color(delta)+'">'+sign(delta)+fmt(Math.abs(delta))+'</strong><span>'+fmt(x)+' → '+fmt(y)+'</span></div>';
+  }).join('');
+  const cuts=b.map((v,i)=>v.boundary_contribution-a[i].boundary_contribution);
+  const max=Math.max(1.e-12,...cuts.map(Math.abs));
+  $('bars').innerHTML=cuts.map((n,i)=>{
+    const w=50*Math.abs(n)/max;
+    return '<div class="bar '+(i===k-1?'active':'')+'"><span>≤ '+(i+1)+'</span><div class="track"><i class="'+(n<0?'neg':'')+'" style="left:'+(n<0?50-w:50)+'%;width:'+w+'%"></i></div><b class="'+color(n)+'">'+diff(n)+'</b></div>';
+  }).join('');
+  const x=b[9].opens_contribution-a[9].opens_contribution,y=b[9].contacts_contribution-a[9].contacts_contribution;
+  $('ndcg').innerHTML=[['Открытия',x],['Контакты',y],['Δ NDCG@10',x+y]].map(([t,n])=>'<span>'+t+'<strong class="'+color(n)+'">'+diff(n)+'</strong></span>').join('');
+}
+$('reference').onchange=draw;$('period').onchange=draw;draw();
+</script></body></html>

@@ -1,0 +1,24 @@
+{
+  "primary": "average",
+  "anchor": "V209 joint",
+  "seeds": [
+    203101,
+    203102,
+    203103,
+    216101,
+    216102,
+    216103,
+    216104
+  ],
+  "source": {
+    "v216/seed.py": "4e9baead2ead220e7bd9854a512753269c22db252eb549a38fc74cc7c3a1e7eb",
+    "v215/position.py": "b2f12a7efa8ec79ee3205335860e5364caf4721001698fc7732bff9fee8d5564",
+    "v203/model.py": "1ccc37a202c6391fe151435b1ab1d5d66c1fe5f36922b9e49cec4ab2a88fe531",
+    "v203/train.py": "2cdc46caed31e62836c40bee77c2b6b745ad93021e7234371d9a649037fd8c99",
+    "v210/against.py": "4f36f3de2d1cc2a2ab92733eb5ed278edab7f04abeb9514701f8dccf8fdcc15a"
+  },
+  "rule": "Seven fixed initializations, no seed selection. D0 two complementary folds by query signature. Other days chronological V203. Add .04 times z of mean logit within V209 places 4-10, or do this jointly with the price adjustment. Controls for pure mean of z values, all signs agreeing, and the original three-network mean. Days reused.",
+  "gate": "Positive D0-2, both D3 and D4, 3/5 D3 groups, weighted late/all and D0 to D4. Check actions and mask propagation.",
+  "sha256": "477fc300089850a28cd2411923aea2063964d9d91306853950123c44ca717191",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

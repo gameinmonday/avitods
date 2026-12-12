@@ -1,0 +1,11 @@
+{
+  "source": "670050dfe1f4438e973b0b4fdad43fbae9d04e99037c31dbe130bce5fae11445",
+  "weights": "80cb6070f8769fbd13851798d243dc9c005b6c3106be6d70935dc4f084b66eb4",
+  "sha": "91feecf38607f35425b968ae76aeca08e083f1ce0489be14535d101c1059cf4e",
+  "counts": {
+    "d4_24": 15869,
+    "d4_48": 29200,
+    "d4_72": 36249,
+    "d4_96": 40238
+  }
+}

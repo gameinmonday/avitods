@@ -1,0 +1,32 @@
+{
+  "primary": "union",
+  "anchor": "V209 joint",
+  "variants": [
+    "union",
+    "inside",
+    "protected",
+    "memory",
+    "pareto",
+    "sticker"
+  ],
+  "files": {
+    "v223/measures.py": "d00d3302a19310d82ab88ab7dcd8837f1c8abc213cd24b0d24df06195ee26f18",
+    "v223/context.py": "905b6eb7541700f85575b03c1c7d9f31a87b4bde967609a386a8c84f64eedb62",
+    "v223/check.py": "dd8ac198cc0d7e8f6e89db6250154c323ea3a2b0c9955e2b3cd5734d4832ed54",
+    "v223/screen.py": "cd93b82d2a12292306a1c3d67f66d14b0b0ed1ec8097a3c25cbbf5192b17ccbf",
+    "v223/detail.py": "4f659f299a6b495fc51d25795457ff98c5f60ff892c6347fbd00402fbe4582d0",
+    "v223/value.py": "b1b08545c84bfa4b67c622a9b4e610eb87d1beb78a8a0da550fd498471ffeaab",
+    "v223/early_ndcg.py": "4210ccbfb22a5bc442a9c26c57c4eebcdf091403f352e7a07e21bdaacb530df9",
+    "v223/memory.py": "e44f2591dc81e2653c67045c1a405b578fd8230b6dce4bea93f6a4d1613aba3d",
+    "v223/rule.py": "e512e2e248b03064d3ca978cf428f0aa32c20369cf570dc1b1c155f9396f9a94",
+    "v210/against.py": "4f36f3de2d1cc2a2ab92733eb5ed278edab7f04abeb9514701f8dccf8fdcc15a",
+    "v209/combine.py": "1d2aa5a6bf4c4339d3fdbb97ba60bbc7a27d57da6e848c48cdd10f4d07d54acf",
+    "v194/common.py": "46dd0e16edcdd2fe75e0b25f24efd63bbc1b17120d67f3f45b3a2bbe53cd25ba"
+  },
+  "early": "D0–2 top 16 only. 68 exploratory features and 67 follow-up cells. 42 early NDCG comparisons including control combinations. Cheap price and low normalized rate z=4.51, memory z=4.84. More quantity at same or lower price in capacity, weight, volume, count and charge z=3.69. Early union +0.000485, 182 improved and 142 worse. Direct contact change -0.00000026.",
+  "rule": "Require no parsed query amount, >=3 one-quantity positive-price candidates and >=2 distinct amounts in the same display and unit family. Add 0.15 once for either storage below 90% of the median unit rate and no dearer than median total or for strictly more quantity at no higher cost than a smaller-item offer (storage, charge, weight, volume or count). Do not freeze top-ten membership for the primary. No history inputs to the offset.",
+  "controls": "inside and protected apply union only at 1-10 and 4-10. memory and pareto use one branch each. sticker uses median total only on all detected unit families, a broader control.",
+  "gate": "Relative to V209 require positive D0–2, D3 with at least 3 positive parts, D4, late and all, weighted late and all, and D0 to D4. Report contact gain separately, intervals and robustness. Historical dates reused. Do not select alternative thresholds on D3–4.",
+  "sha256": "e512e2e248b03064d3ca978cf428f0aa32c20369cf570dc1b1c155f9396f9a94",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

@@ -1,0 +1,47 @@
+{
+  "inputs": "379fce168ff40576d8a03638ac87729961121e9e0b4d91909faa721e20d89f82",
+  "scores": {
+    "1_2": {
+      "sha": "ec0645d9ac2b4c71f1e86507eae1e86a95b0f74e6cdc5e327ef36efd62277288",
+      "active": [
+        8583,
+        10710
+      ]
+    },
+    "1_3": {
+      "sha": "80989662a0eac2fe36dfdfb60d494550badfc5a607438d0f26160057b6c39305",
+      "active": [
+        10086,
+        12254
+      ]
+    },
+    "2_3": {
+      "sha": "4683452be6cddbcaee08ed621d9c978553ba529dd17ca81784da5e7b685ba3d6",
+      "active": [
+        10174,
+        13714
+      ]
+    },
+    "2_4": {
+      "sha": "a863869b22feada2255fdb9f6f85de8de833ac52fbc24a6475463dc7df4cbfc7",
+      "active": [
+        9549,
+        13591
+      ]
+    },
+    "3_4": {
+      "sha": "fcf4a6ccae969ab1f7f507f8a0ee4c324c5ae064d01d76c4ccbf6d894387a2f3",
+      "active": [
+        9364,
+        11807
+      ]
+    },
+    "1_4": {
+      "sha": "01fbf3bf2367eafe596a73c734617dfdccdceb77362ed90ed83089bdb03e26e3",
+      "active": [
+        9469,
+        12296
+      ]
+    }
+  }
+}

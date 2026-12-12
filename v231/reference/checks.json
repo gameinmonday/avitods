@@ -1,0 +1,26 @@
+{
+  "test": {
+    "rows": 979632,
+    "queries": 29368,
+    "offsets_in_lexical_order": true
+  },
+  "train": {
+    "rows": 3241272,
+    "queries": 95040,
+    "offsets_in_lexical_order": true
+  },
+  "test_99_vs_v225": {
+    "sha256": [
+      "c03684a4ae90b6f76c7d7a56952111160c80d0d48d613e6b017711d115838ec0",
+      "e5c5a6a5b61b2e7806041ca856f2656f7fb3fc0fb720afa6d2244b971d85d2f8"
+    ],
+    "positions": 287393,
+    "changed_positions": 87927,
+    "changed_winners": 1455,
+    "changed_order_or_set": 22271,
+    "changed_set": 9684
+  },
+  "queries_compared": 31292,
+  "models": 4,
+  "max_abs_error_bound": 2e-15
+}

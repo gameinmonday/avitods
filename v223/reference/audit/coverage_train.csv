@@ -1,0 +1,35 @@
+part,model,family,total,affected
+train,memory,Consoles,177,85
+train,memory,Graphics,1430,1067
+train,memory,Notebook,667,423
+train,memory,Other,85392,1325
+train,memory,PC,836,435
+train,memory,Phones,615,424
+train,memory,PlayStation,2259,1508
+train,memory,RAM,488,153
+train,memory,Samsung,535,287
+train,memory,Steam Deck,63,46
+train,memory,Storage,264,161
+train,memory,Switch,300,193
+train,memory,Tablets,226,182
+train,memory,VR,82,38
+train,memory,Xbox,891,645
+train,memory,Xiaomi,325,166
+train,memory,iPhone,490,269
+train,union,Consoles,177,88
+train,union,Graphics,1430,1082
+train,union,Notebook,667,457
+train,union,Other,85392,5415
+train,union,PC,836,451
+train,union,Phones,615,429
+train,union,PlayStation,2259,1668
+train,union,RAM,488,155
+train,union,Samsung,535,313
+train,union,Steam Deck,63,48
+train,union,Storage,264,166
+train,union,Switch,300,204
+train,union,Tablets,226,184
+train,union,VR,82,39
+train,union,Xbox,891,667
+train,union,Xiaomi,325,171
+train,union,iPhone,490,277

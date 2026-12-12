@@ -1,0 +1,15 @@
+{
+  "train_queries": 6577,
+  "train_rows": 221231,
+  "seeds": [
+    229001,
+    229002,
+    229003
+  ],
+  "predictions": {
+    "1": "3ccba57bda30d25bc2c91052943df124a5c3b5eb6e82ddc27582eb1945f08a42",
+    "4": "e6f7fdf23f2717333d5f559c08e07695f0e10c55baf9fa0603d184bc0f7f5d97"
+  },
+  "source": "13f096ce83a54c841b8a7375926cb047238c90203e8353d8520a5969beb9eed8",
+  "train_mask_hash": "5ee4f334ad337f642cc6c941fcb3090dd8f275aa87241ab93a075d1743c42c3a"
+}

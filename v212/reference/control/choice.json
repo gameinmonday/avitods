@@ -1,0 +1,14 @@
+{
+  "primary": "literal",
+  "anchor": "V209 joint",
+  "sources": {
+    "v212/literal.py": "cc43f29c71bc66891c7e4d1e223d5cd87c714ad853e0d3f9a58c2b1e59fa59ac",
+    "v209/verify.py": "566b065390edb7d718cb436f836d7dbb7002d24fdd5c5da8af05396c02dab584",
+    "v209/combine.py": "1d2aa5a6bf4c4339d3fdbb97ba60bbc7a27d57da6e848c48cdd10f4d07d54acf",
+    "results_v212/refit.json": "968532a7d59bb9fc0b48ab152b3c9d6cb3aa1e3786b0dd31a330439a041d99fb"
+  },
+  "rule": "Repeat V209 with all rules unchanged and the six regressions refit using literal token shape equality. No additional tuning.",
+  "check": "Positive and comparable deltas against V201. Confirm historical V209 scores. Report order sensitivity on test without writing a submission.",
+  "sha256": "5d6514fc88349bd49010dd0b67d637ccd1d9240cb7f736adc8ffd3441c5a5e0e",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

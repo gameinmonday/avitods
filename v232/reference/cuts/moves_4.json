@@ -1,0 +1,26 @@
+{
+  "both": {
+    "changed": 411,
+    "pairs": 416
+  },
+  "winner": {
+    "changed": 58,
+    "pairs": 58
+  },
+  "cut": {
+    "changed": 358,
+    "pairs": 358
+  },
+  "contact": {
+    "changed": 364,
+    "pairs": 369
+  },
+  "strict": {
+    "changed": 18,
+    "pairs": 18
+  },
+  "plurality": {
+    "changed": 1431,
+    "pairs": 1449
+  }
+}

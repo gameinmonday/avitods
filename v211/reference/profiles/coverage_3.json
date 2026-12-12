@@ -1,0 +1,27 @@
+{
+  "balanced": {
+    "queries": 218,
+    "positions": 609,
+    "winners": 20
+  },
+  "level": {
+    "queries": 192,
+    "positions": 514,
+    "winners": 15
+  },
+  "personal": {
+    "queries": 173,
+    "positions": 485,
+    "winners": 9
+  },
+  "guard": {
+    "queries": 205,
+    "positions": 571,
+    "winners": 0
+  },
+  "history": {
+    "queries": 212,
+    "positions": 591,
+    "winners": 20
+  }
+}

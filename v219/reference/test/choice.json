@@ -1,0 +1,17 @@
+{
+  "selected": "joint",
+  "sha256": "217123507ab30b50b1caa646ab50dc01c1560a3e3a8ffbefce510bce9bd55b29",
+  "source_sha256": {
+    "v204/fit.py": "ab83b4c202654ae676225fbe34d5cc16228b3e7a129c074e7fed5b2d9cd71155",
+    "v204/pairs.cpp": "051849221616dcd5380fbb8043cf0d7adf182c88adeb76df3d6e732da64c2cbd",
+    "v219/prepare.py": "d3706eb9b07e886447f2a23d677183841429f774d23cbb59b09476509b09206d",
+    "v219/graph.cpp": "7685947dfadacf271642a39bb9356151c6a8f9dbedfe41bf17038a529f383cd7",
+    "v180/context.py": "724ebe6a933e7b74b21e824d27704afb252b53ed420961710c6d86ccad2b182e",
+    "v198/slate.py": "cc9b591c710c589f157335e83f6d4e8dcf6b26249403704ceb020c6357793b29",
+    "v206/decision.py": "304e7f603c7e38396b30c787da3d9ac5712d0e1aa85eeb0687d203351460e517"
+  },
+  "prior": "537818f5d6a8a1ded0069222d5670620c782a0fcd82f880ad1123e5ea6ecaabb",
+  "prior_packed": "fb7329c7c1785c31e7660eba5524bcee10f6ae9148d7cc32b040e0f0231abb56",
+  "weights_sha256": "6b6f9b102ef010cdc45903dc2c0a4d113e72457d0f7e1e4f0d4bb76f181e304a",
+  "rule": "Use V209 joint continuous scores. Triad only inside its ten. Reassign previous score magnitudes. Reorder places 4 through 10 with the distant-triangle correction. Preserve the original magnitudes again."
+}

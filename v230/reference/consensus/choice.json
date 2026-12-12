@@ -1,0 +1,15 @@
+{
+  "primary": "blend",
+  "anchor": "V225 memory",
+  "source": {
+    "v222/guard.py": "3989183664abb7f1ce486f57f0f824efee17b21f20f45982541e834e43b97f12",
+    "v219/graph.py": "b291ff0ce83cc5344d857ea264a95572f16e9d7c7ec7cae52ff2a049c35facfe",
+    "v223/rule.py": "e512e2e248b03064d3ca978cf428f0aa32c20369cf570dc1b1c155f9396f9a94",
+    "v229/matched.py": "13f096ce83a54c841b8a7375926cb047238c90203e8353d8520a5969beb9eed8",
+    "v230/guard.py": "16ab6cf2aa64154165940e2067b84ddc33432f1e36fcad0a12e56b88c315d53e"
+  },
+  "rule": "Keep the graph, six-vote threshold and price per GB. Average each individual V216 vote with the independent V229 tree ensemble. Controls: an eighth vote before memory using the averaged tree, with either six or seven votes required, apply trees after memory, or give all seven votes to the trees. All position interventions restricted to 4-10, .04 coefficient as in V222.",
+  "gate": "Relative to V225 memory require positive early, both later days, three D3 parts, weighted late/all, gap, direct contacts on all and late. Exploratory, dates were reused.",
+  "sha256": "16ab6cf2aa64154165940e2067b84ddc33432f1e36fcad0a12e56b88c315d53e",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

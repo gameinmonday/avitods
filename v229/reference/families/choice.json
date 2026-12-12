@@ -1,0 +1,7 @@
+{
+  "primary": "blend",
+  "source": "13f096ce83a54c841b8a7375926cb047238c90203e8353d8520a5969beb9eed8",
+  "design": "Unweighted mean of the standardized primary logits of the seven V216 networks and the three V229 boosters. No upper ranking stages. The three systems share date splits and D0 text halves. Also show raw pCTR and the historical small model, which uses its own original splits.",
+  "sha256": "ba652130cceacc67b3ceaf86d25c91417d561da3bcd2d337f97a4c42a7f16f7c",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

@@ -1,0 +1,10 @@
+{
+  "sampled_queries": 1729,
+  "sampled_rows": 60089,
+  "checked_boolean_values": 1682492,
+  "all_test_scores_match_independent_replay": true,
+  "rows": 979632,
+  "scores_sha256": "5f8cc3661dac8f076f75174d00e42f8b0ae5772df609e426eb95aae62adf03b8",
+  "audit_sha256": "b66e2d8cd80387c6a4baddc4004f49334937dabafd324418c82f13fc500b7b80",
+  "matrix_sha256": "0d5b004640e112a9db8b5e572d10f659723cc4ac19f6a092e38656f834a1864b"
+}

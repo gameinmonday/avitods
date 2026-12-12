@@ -1,0 +1,14 @@
+{
+  "train_queries": 3319,
+  "train_rows": 111714,
+  "seeds": [
+    229001,
+    229002,
+    229003
+  ],
+  "predictions": {
+    "0": "eed56341a233da47870f0ff19be7bfc7252847f6c19cd6c8274d5a0d8616bd83"
+  },
+  "source": "13f096ce83a54c841b8a7375926cb047238c90203e8353d8520a5969beb9eed8",
+  "train_mask_hash": "5496eae013f08d5a7333ce5b6d92e30a2683236a49202fd5d5c653f3eb0ca0de"
+}

@@ -1,0 +1,18 @@
+{
+  "primary": "between",
+  "anchor": "V209 joint",
+  "sources": {
+    "v209/combine.py": "1d2aa5a6bf4c4339d3fdbb97ba60bbc7a27d57da6e848c48cdd10f4d07d54acf",
+    "v211/context.py": "f8e430bcfa4aba1851e74b012161ebfc0e41f731e142e5f202a8676b3c072650",
+    "v211/profiles.py": "f9be1b31ad59308bc83fd9f879ca005e14589099d51a063cb4e8e061376aab41",
+    "v207/boost.py": "25455de737f1c374c17f231981285365bfbae753dc696ed847edbcd74ba9ccb1",
+    "v207/nested.py": "224099fc93cce4073e2ad42c3257406607693ed633ea719454c8be666af7221a",
+    "results_v211/profiles/per_query.csv.gz": "1984fbdd3ff4c85c32930051b9797e64374b3b407c46615ad2a53b91a0ebacb8"
+  },
+  "motivation": "The same V207 adjustment has a different incremental contribution before and after V209 on only 36 positive displays. Some changes repeat or undo V206 price-side reorderings. Preserve V206 as the final stage and test insertion of the fixed profile terms beforehand.",
+  "rule": "V201, V204 directed inside ten, V207 history inside ten, V206 middle on places 4 to 10. Assign the sorted continuous V201 values to the current ranking between each step.",
+  "controls": "first instead applies V207 before both V204 and V206. level and balanced insert the corresponding unchanged V211 terms immediately before V206. No new coefficients. Verify exact V207 and V211 evaluations on their original anchors.",
+  "gate": "Relative to V209 require D0–2 aggregate, D3 including at least three positive groups, D4, late, all, weighted late/all and D0→4 positive. Check masked outcomes if promising. All dates already used by V211.",
+  "sha256": "a827572620e9caba389f02367039d8c3b9e76de3dc90acdd79ceb6eb4da35c65",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

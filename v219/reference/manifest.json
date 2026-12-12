@@ -1,0 +1,13 @@
+{
+  "source": {
+    "v204/pairs.cpp": "051849221616dcd5380fbb8043cf0d7adf182c88adeb76df3d6e732da64c2cbd",
+    "v204/fit.py": "ab83b4c202654ae676225fbe34d5cc16228b3e7a129c074e7fed5b2d9cd71155",
+    "results_v204/coefs.csv": "379fce168ff40576d8a03638ac87729961121e9e0b4d91909faa721e20d89f82",
+    "v219/graph.cpp": "7685947dfadacf271642a39bb9356151c6a8f9dbedfe41bf17038a529f383cd7",
+    "v219/prepare.py": "d3706eb9b07e886447f2a23d677183841429f774d23cbb59b09476509b09206d"
+  },
+  "data": {
+    "train": "c58be67bbf28dedf46f345b2a0b9e60a91c3a4466eed91e7223b54af2b114390",
+    "gap": "dbfb50abb164608db9b8c0a731d46e8e2e70b7fd3f013ccabbbbedff364cfa2f"
+  }
+}

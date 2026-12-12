@@ -1,0 +1,170 @@
+{
+  "0": {
+    "rows": 696351,
+    "queries": 20258,
+    "different_offsets": 3,
+    "offsets_on_queries": 2,
+    "first": {
+      "changed_top1": 0,
+      "changed_top10_order": 1,
+      "changed_positions": 5,
+      "changed_top10_set": 0
+    },
+    "full": {
+      "changed_top1": 0,
+      "changed_top10_order": 1,
+      "changed_positions": 4,
+      "changed_top10_set": 0
+    },
+    "vs_v201": {
+      "changed_top1": 77,
+      "changed_top10_order": 6272,
+      "changed_positions": 19730,
+      "changed_top10_set": 0
+    }
+  },
+  "1": {
+    "rows": 650481,
+    "queries": 19048,
+    "different_offsets": 6,
+    "offsets_on_queries": 6,
+    "first": {
+      "changed_top1": 0,
+      "changed_top10_order": 0,
+      "changed_positions": 0,
+      "changed_top10_set": 0
+    },
+    "full": {
+      "changed_top1": 0,
+      "changed_top10_order": 0,
+      "changed_positions": 0,
+      "changed_top10_set": 0
+    },
+    "vs_v201": {
+      "changed_top1": 66,
+      "changed_top10_order": 6026,
+      "changed_positions": 18768,
+      "changed_top10_set": 0
+    }
+  },
+  "2": {
+    "rows": 618995,
+    "queries": 18349,
+    "different_offsets": 2,
+    "offsets_on_queries": 1,
+    "first": {
+      "changed_top1": 0,
+      "changed_top10_order": 0,
+      "changed_positions": 0,
+      "changed_top10_set": 0
+    },
+    "full": {
+      "changed_top1": 0,
+      "changed_top10_order": 0,
+      "changed_positions": 0,
+      "changed_top10_set": 0
+    },
+    "vs_v201": {
+      "changed_top1": 41,
+      "changed_top10_order": 5646,
+      "changed_positions": 17440,
+      "changed_top10_set": 0
+    }
+  },
+  "3": {
+    "rows": 628634,
+    "queries": 18301,
+    "different_offsets": 5,
+    "offsets_on_queries": 4,
+    "first": {
+      "changed_top1": 0,
+      "changed_top10_order": 0,
+      "changed_positions": 0,
+      "changed_top10_set": 0
+    },
+    "full": {
+      "changed_top1": 0,
+      "changed_top10_order": 0,
+      "changed_positions": 0,
+      "changed_top10_set": 0
+    },
+    "vs_v201": {
+      "changed_top1": 40,
+      "changed_top10_order": 5579,
+      "changed_positions": 16672,
+      "changed_top10_set": 0
+    }
+  },
+  "4": {
+    "rows": 646811,
+    "queries": 19084,
+    "different_offsets": 6,
+    "offsets_on_queries": 4,
+    "first": {
+      "changed_top1": 0,
+      "changed_top10_order": 0,
+      "changed_positions": 0,
+      "changed_top10_set": 0
+    },
+    "full": {
+      "changed_top1": 0,
+      "changed_top10_order": 0,
+      "changed_positions": 0,
+      "changed_top10_set": 0
+    },
+    "vs_v201": {
+      "changed_top1": 50,
+      "changed_top10_order": 5788,
+      "changed_positions": 17314,
+      "changed_top10_set": 0
+    }
+  },
+  "gap": {
+    "rows": 646811,
+    "queries": 19084,
+    "different_offsets": 5,
+    "offsets_on_queries": 5,
+    "first": {
+      "changed_top1": 0,
+      "changed_top10_order": 1,
+      "changed_positions": 2,
+      "changed_top10_set": 0
+    },
+    "full": {
+      "changed_top1": 0,
+      "changed_top10_order": 1,
+      "changed_positions": 2,
+      "changed_top10_set": 0
+    },
+    "vs_v201": {
+      "changed_top1": 45,
+      "changed_top10_order": 5977,
+      "changed_positions": 18228,
+      "changed_top10_set": 0
+    }
+  },
+  "test": {
+    "rows": 979632,
+    "queries": 29368,
+    "different_offsets": 8,
+    "offsets_on_queries": 8,
+    "first": {
+      "changed_top1": 0,
+      "changed_top10_order": 1,
+      "changed_positions": 4,
+      "changed_top10_set": 0
+    },
+    "full": {
+      "changed_top1": 0,
+      "changed_top10_order": 1,
+      "changed_positions": 4,
+      "changed_top10_set": 0
+    },
+    "vs_v201": {
+      "changed_top1": 72,
+      "changed_top10_order": 8373,
+      "changed_positions": 25390,
+      "changed_top10_set": 0
+    }
+  }
+}

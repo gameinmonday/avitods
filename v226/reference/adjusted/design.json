@@ -1,0 +1,21 @@
+{
+  "windows": {
+    "all": {
+      "n": 31292,
+      "clusters": 17865,
+      "columns": 404,
+      "pairs": 81391,
+      "critical": 4.458021661714184
+    },
+    "late": {
+      "n": 12335,
+      "clusters": 7045,
+      "columns": 404,
+      "pairs": 81383,
+      "critical": 4.445836707294045
+    }
+  },
+  "seed": 158031,
+  "simulations": 20000,
+  "procedure": "V158 cluster Gaussian multiplier across pairs within each period at fixed predictions. Prior development on these dates and drift are not covered."
+}

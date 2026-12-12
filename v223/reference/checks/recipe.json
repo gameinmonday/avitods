@@ -1,0 +1,24 @@
+{
+  "anchor": "V209 joint",
+  "variants": [
+    "union",
+    "inside",
+    "protected",
+    "memory",
+    "pareto",
+    "sticker"
+  ],
+  "cuts": [
+    0,
+    24,
+    48,
+    72,
+    96
+  ],
+  "sources": {
+    "v223/masked.py": "9fd0b7a17995750823673f88729846ed84968bcb2c85dc2c5f6dcff7526feba3",
+    "v209/checks.py": "93ee39d22aa5df71e3020f37594526a86c7f9a3bac7dc5e94f588cb460692ac2",
+    "v200/evaluate.py": "b7d79ff323df11a4d1dd718272c55cadf89ec360a3c8b9de73543d55cf739965"
+  },
+  "design": "13ff6f271a32b22de9e16f8fe24a27e8157128e74fad42be0e79b741cdff10f1"
+}

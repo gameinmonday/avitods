@@ -1,0 +1,24 @@
+{
+  "tag": "empty",
+  "source": "a9bafa98140ae8622d7b5bec90c7a4a1aff90a400e7fa9fc32c210ad38558c3b",
+  "pin": "ca9a16b422c682f3afd48068e1b46a4cf7306a47",
+  "metadata": {
+    "seed": 221101,
+    "mode": "empty",
+    "groups": 19084,
+    "rows": 646811,
+    "n_shift": [
+      3863,
+      3952,
+      3678,
+      3997,
+      3594
+    ],
+    "profiles": 0,
+    "item": 0,
+    "category": 0
+  },
+  "train": null,
+  "scores": "70e3a6d968c99f3bda9a93335559995e2c6aca93fc9c9aa4d3524147186f8150",
+  "profile": "846ac1a4c455252656154f1a43ad97f34f711b7e63b6ce155edaa131de0d9797"
+}

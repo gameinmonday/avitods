@@ -1,0 +1,22 @@
+{
+  "between": {
+    "queries": 0,
+    "positions": 0,
+    "winners": 0
+  },
+  "first": {
+    "queries": 0,
+    "positions": 0,
+    "winners": 0
+  },
+  "level": {
+    "queries": 144,
+    "positions": 385,
+    "winners": 17
+  },
+  "balanced": {
+    "queries": 175,
+    "positions": 477,
+    "winners": 13
+  }
+}

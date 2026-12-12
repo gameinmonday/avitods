@@ -1,0 +1,20 @@
+{
+  "primary": "after",
+  "anchor": "V209 joint",
+  "seeds": [
+    203101,
+    203102,
+    203103
+  ],
+  "source": {
+    "v203/blend.py": "f9f11ee35c4fa9a5ac07a6fa68b2669a820d0cb30dec0c8602737d8ff20f5a08",
+    "v203/model.py": "1ccc37a202c6391fe151435b1ab1d5d66c1fe5f36922b9e49cec4ab2a88fe531",
+    "v203/train.py": "2cdc46caed31e62836c40bee77c2b6b745ad93021e7234371d9a649037fd8c99",
+    "v209/combine.py": "1d2aa5a6bf4c4339d3fdbb97ba60bbc7a27d57da6e848c48cdd10f4d07d54acf",
+    "v210/against.py": "4f36f3de2d1cc2a2ab92733eb5ed278edab7f04abeb9514701f8dccf8fdcc15a"
+  },
+  "motivation": "Averaged V203 middle improved V201 on all four applicable dates and the gap. Reuse the same weight .04 in the same position band. D0 unchanged. Reused dates.",
+  "gate": "Positive D1 and D2, D3 incl. three parts, D4, weighted and normal totals, D0→4. Check actions and stress. No search over coefficients.",
+  "sha256": "b2f12a7efa8ec79ee3205335860e5364caf4721001698fc7732bff9fee8d5564",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

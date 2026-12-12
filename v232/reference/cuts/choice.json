@@ -1,0 +1,15 @@
+{
+  "primary": "both",
+  "anchor": "V225 memory",
+  "source": {
+    "v222/guard.py": "3989183664abb7f1ce486f57f0f824efee17b21f20f45982541e834e43b97f12",
+    "v219/graph.py": "b291ff0ce83cc5344d857ea264a95572f16e9d7c7ec7cae52ff2a049c35facfe",
+    "v223/rule.py": "e512e2e248b03064d3ca978cf428f0aa32c20369cf570dc1b1c155f9396f9a94",
+    "v229/matched.py": "13f096ce83a54c841b8a7375926cb047238c90203e8353d8520a5969beb9eed8",
+    "v70/consensus.py": "6137c4b3ef4ee5b1f5faaca3aca5c3c0c4467d713478adfd02ec209fd871cb4c"
+  },
+  "rule": "Compare only 1/2 and 10/11 after V225. The challenger must win against the incumbent after each of three independent score corrections: .04 z of average network logit, LightGBM, and log macro tiny expected linear gain. Use the existing .04 and standardization from V222. Compare single-boundary controls, majority tiny contact support, all seeds, and two of three families.",
+  "gate": "At least three D3 parts, positive for D0-2 pooled, D3 and D4, weighted and unweighted all and late, D0-to-4 and direct contacts all and late against V225. Exploratory, all days previously used.",
+  "sha256": "9eaa6546df6bd438817ce8cf2d97d4eff2c4bc7516540e90a47fc77700c9cd47",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

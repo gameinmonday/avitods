@@ -1,0 +1,14 @@
+{
+  "primary": "precision",
+  "anchor": "V209 joint",
+  "inputs": {
+    "v220/boundaries.py": "e40149ee1c1af6f56fd8ada245dbac32e2ae47450a23aff82f65418141e6021d",
+    "v220/screen.py": "ed83a44cdf773c8bab89d50ddea295675240bd3a587866fae7986056ed6aa727",
+    "v210/against.py": "4f36f3de2d1cc2a2ab92733eb5ed278edab7f04abeb9514701f8dccf8fdcc15a"
+  },
+  "diagnostic": "On D0–2, top16 normalized utility relative to V209 was low for quotes not divisible by the typical quote unit of the other offers (z -3.55), particularly when the median of viewed prices is also divisible by it (z -3.38). Just above round thresholds it was also low (-2.09). All three residuals were negative separately on each day. Screen of 37 correlated hypotheses.",
+  "design": "Largest unit on the sequence 1,5,10,50,...,100000 shared by at least 55% of other quotes >=10. Only unviewed offers costing >=10. Use units >=10. Subtract .04 for off-grid prices and .02 extra if the historical median is on the grid (personal excludes tiny histories). Freeze the V209 top-ten set. Controls separate effects and test prices within 5% above a round point, the band 4-10, or unrestricted ranking.",
+  "gate": "D0–2, D3 (at least three parts), D4, normal and weighted late and all and D0→4 positive over V209. Check direct contacts. Reused dates.",
+  "sha256": "5eb243e3e9303b004bcd414380514e5f16e89ab9d886b15f8d435dfa99133390",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

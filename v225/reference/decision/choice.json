@@ -1,0 +1,14 @@
+{
+  "selected": "memory",
+  "sha256": "13c9eb43fc55064ee42f91becc19d6a2f122e9b70e5697b4161d1c5667906526",
+  "source_sha256": {
+    "v222/decision.py": "974204ae17f2612ad1cea1edfb29366a91dd48c96a1b27ae9af274d7fb5eccfa",
+    "v222/export.py": "1319937ccf56db9310b042c68f67f8993326212c1337ec42eb379fa2cfbb8b94",
+    "v223/measures.py": "d00d3302a19310d82ab88ab7dcd8837f1c8abc213cd24b0d24df06195ee26f18",
+    "v223/predict.py": "5825c6359cd69ada998a33ea9fc49ccb537466a8f5e6cae3d5a6014d28a03d17",
+    "v225/export.py": "8fa8876997fb801c3493bf69e086e46ee91212dd3f6c14a7e5fde7460b82a875"
+  },
+  "prior": "10ca7e6815ea5e028e753938e4ab648c6731cdd652d83562a60dc22560e47cab",
+  "prior_packed": "0ffbdcb5bdc4836100437dddd3d95ab2670468544e29e9995f8038a8eeabd0e6",
+  "rule": "Start with V222. With no parsed quantity in the query, at least three offers with one unambiguous positive storage capacity and positive prices, and two sizes, add 0.15 if total price is at or below the median and cost per GB strictly below 90% of its median. Re-sort all candidates."
+}

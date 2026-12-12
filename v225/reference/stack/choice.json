@@ -1,0 +1,27 @@
+{
+  "primary": "memory",
+  "anchor": "V209 with V222 as intermediate",
+  "seeds": [
+    203101,
+    203102,
+    203103,
+    216101,
+    216102,
+    216103,
+    216104
+  ],
+  "source": {
+    "v222/guard.py": "3989183664abb7f1ce486f57f0f824efee17b21f20f45982541e834e43b97f12",
+    "v219/graph.py": "b291ff0ce83cc5344d857ea264a95572f16e9d7c7ec7cae52ff2a049c35facfe",
+    "v216/seed.py": "4e9baead2ead220e7bd9854a512753269c22db252eb549a38fc74cc7c3a1e7eb",
+    "v203/model.py": "1ccc37a202c6391fe151435b1ab1d5d66c1fe5f36922b9e49cec4ab2a88fe531",
+    "v203/train.py": "2cdc46caed31e62836c40bee77c2b6b745ad93021e7234371d9a649037fd8c99",
+    "v210/against.py": "4f36f3de2d1cc2a2ab92733eb5ed278edab7f04abeb9514701f8dccf8fdcc15a",
+    "v223/memory.py": "e44f2591dc81e2653c67045c1a405b578fd8230b6dce4bea93f6a4d1613aba3d",
+    "v223/rule.py": "e512e2e248b03064d3ca978cf428f0aa32c20369cf570dc1b1c155f9396f9a94"
+  },
+  "rule": "Apply the frozen graph, apply six-of-seven voting, then allow an unrestricted +.15 bonus for V223 memory. Controls apply bonus before V222, freeze membership, or use the broader V223 union. V223 memory chosen after seeing all dates including its better D3 and gap. No new parameter tuning.",
+  "gate": "D0-2, both later days, three D3 parts, weighted late/all and D0 to D4. Inspect the contact contribution, per-family effects and sensitivity to missing views. All dates in previous use.",
+  "sha256": "e9d970239a530f862aa64b52b4d41ded8eb2b014fcc3c1c3f26fc4a13d8001ea",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

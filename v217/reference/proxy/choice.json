@@ -1,0 +1,15 @@
+{
+  "primary": "average",
+  "anchor": "V209 joint",
+  "source": {
+    "v217/collect.cpp": "83de1150edf6c148faaa61e164fd693a5765bf8f4b7199b7c54cfd512c78f353",
+    "v217/collect.py": "51c59ddcab5e447e0335817f5efa06de45d5869691db88e4f9c3c243daa9c982",
+    "v217/fit.py": "561d215038b0f0818a639e5d9fce7dd2250947046a78129c0246ce5d9bc18912",
+    "v204/rules.py": "680c75902f40e5403a9b0f1d352d0e77edaffecfd9c79f469266752a73159f6b",
+    "v209/combine.py": "1d2aa5a6bf4c4339d3fdbb97ba60bbc7a27d57da6e848c48cdd10f4d07d54acf"
+  },
+  "design": "Unchanged temporal folds and co-posting task. Keep the 48 descriptors and all V209 correction magnitudes. Compare three 125-tree boosters and three MLPs with pairwise and binary losses. Average and median are taken on the three logits (logistic regression, mean booster, mean MLP). Matched uses the mean model and matches the number of eligible pairs to the original thresholds within each date. No buyer labels for fitting.",
+  "gate": "D0–2, D3 (three parts), D4, late, all, weighted late/all and D0→4 positive over V209. Check direct actions, repeated dates.",
+  "sha256": "9405bd71510fd2702a30aff1b789943017acb7682c6b61a32a93d7557c95dc44",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

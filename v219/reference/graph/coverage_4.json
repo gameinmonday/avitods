@@ -1,0 +1,14 @@
+{
+  "triad": {
+    "n": 9364,
+    "queries": 1719
+  },
+  "remote": {
+    "n": 11807,
+    "queries": 1871
+  },
+  "uncoupled": {
+    "n": 47782,
+    "queries": 6837
+  }
+}

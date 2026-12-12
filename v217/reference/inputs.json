@@ -1,0 +1,38 @@
+{
+  "inputs": {
+    "v204/pairs.cpp": "051849221616dcd5380fbb8043cf0d7adf182c88adeb76df3d6e732da64c2cbd",
+    "v204/fit.py": "ab83b4c202654ae676225fbe34d5cc16228b3e7a129c074e7fed5b2d9cd71155",
+    "v217/collect.cpp": "83de1150edf6c148faaa61e164fd693a5765bf8f4b7199b7c54cfd512c78f353",
+    "v217/collect.py": "51c59ddcab5e447e0335817f5efa06de45d5869691db88e4f9c3c243daa9c982"
+  },
+  "files": {
+    "x": {
+      "shape": [
+        151092,
+        2,
+        48
+      ],
+      "sha": "f52c2a41662d2befaf48bafec60d354a79596f92b5fd9d4d48ba09fbe00cb457"
+    },
+    "g": {
+      "shape": [
+        151092
+      ],
+      "sha": "64984287e51da8002861df5f92488d1ae696300c1f63d3605e2cb556d4295016"
+    },
+    "z": {
+      "shape": [
+        432422,
+        48
+      ],
+      "sha": "4d52ecea66a9f19919e114b9539b91998eec8f51fec9baab24a762e786fe8201"
+    },
+    "pairs": {
+      "shape": [
+        432422,
+        4
+      ],
+      "sha": "017c3245005b831910f624887bfdbbbf6f5d1095f8241c95681a6cdecf5bf960"
+    }
+  }
+}

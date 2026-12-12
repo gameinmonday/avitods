@@ -1,0 +1,47 @@
+{
+  "eligible": 31292,
+  "training_displays": 95040,
+  "test_displays": 29368,
+  "used_test_scores": false,
+  "validation": "Per-query OOF contrasts and prior odds agree with V225. Checked direct actions and V223 coverage by day and product family. No target ranking inferred from test exposure.",
+  "limitations": "All five days reused. Product-family proxies may overlap. Fixed-weight uncertainty and mixture stresses are retrospective diagnostics only.",
+  "rss_kib": 1169328,
+  "inputs": {
+    "data/train.csv.gz": "fa744dbefb700509a3905f1f2f768541f71368846681ffa4083a590fe2b467d8",
+    "data/test.csv.gz": "77a09b9b08742985b896bce4761c7845cccf97dcf5a61f43bca470c36cefde48",
+    "results_v21/audit/clusters.csv.gz": "8961ef2b55ec9d97d9c28188a48e7ae61a6bf5109ff7ba35bb7de1cc548f3b6b",
+    "results_v225/stack/per_query.csv.gz": "2c86ef329d1203e5d3ef454a5002faf22658174ea8ab26613e4bfd71b73863ba",
+    "results_v222/vote/per_query.csv.gz": "e2ce7b8decf231d1393e7794953b2163bf3aba6ffa66625748e71b5d9f6df89c",
+    "results_v209/combined/per_query.csv.gz": "29a92ba9997914a23d713b1368331d9d9d143d4e4772d2cd62624b6d5809bfc7",
+    "v223/measures.py": "d00d3302a19310d82ab88ab7dcd8837f1c8abc213cd24b0d24df06195ee26f18",
+    "v223/audit.py": "554b685a835c8c3aee29bb77be3bf53f3973211d75d31533f641f923c5e26f10",
+    "v218/occupancy.py": "bb84b11b31f9d326b56ed0d153327cd22ea16d03ba49099f824d19d1e98bcc16",
+    "v218/metrics.py": "e551ecdef4f1d7c3c41aa7a317cdc67e4d279dda5c7c65ece68586374ecb4d40",
+    "v218/weights.py": "a3d414adbc83a2e79cf4485d80ec70640a6dc3f4772f073ddd86c09a180549cf",
+    "v218/dependence.py": "379a1267d9c4a363b18a99c44e578811af3adf2a68ed76f68e01e61f5f347214",
+    "results_v223/measures/day0.npz": "9124ebf10472499e483313f7d46812f00d1d7cdefb62e67731f0776e3e38d80d",
+    "results_v223/measures/day1.npz": "5c5284af0af59a10d37204c77303c8ed19c4adafcc7238c485de00805dee625b",
+    "results_v223/measures/day2.npz": "2d113ac2be52cb160bf4fd91ff2b5cc5846185b82e3e3e11f8f3f7adc5d70e49",
+    "results_v223/measures/day3.npz": "951c372187930a756a52292ae95d53662f6340eb0b1e7b5f36a2022a52f9fd89",
+    "results_v223/measures/day4.npz": "362c760c5cb3e68e7bd5d09c5ee07e6dc9c036b01faece1613664c89c8587649"
+  },
+  "sources": {
+    "audit.py": "1d797dbf155b10e334827beb8423f4d1668632dee5d5aa1e0874b65e8a8c5f8a",
+    "panel.py": "ed58f00074d9e894546284a9e6f8fbf870f3316b87f33aed5d87bdc377f297bc",
+    "robust.py": "7ab74b1dca41cc1f27e503101a04314a549085f882215881df83876d65daedef",
+    "stress.py": "976de6983e6a0329c951e5d7d15fcc5885747367d5801360c4d470ef164e5907",
+    "transfer.py": "f17c72c54197787c4b45b5f4490f4c89e19c96b5b2de13df4919708351a8ae1c"
+  },
+  "tables": {
+    "actions.csv": "287ec4d98020f1e391337e6ae5701920a299d1b457f8c4ea0d66a78a1390a0ee",
+    "balance.csv": "6fa32cf77a2325c6bf64c9bf7843335414ed5d2a2a6935ffc6e287ad20e96646",
+    "contrasts.csv": "7be5330e89bd8632056acfd1b13db2f79a6e85507e73d43251be832aab08fbf1",
+    "coverage.csv": "66c59a2c4f68b1538eba4d9f9968a41e615028f8022075654ac135ab47f2cb4e",
+    "crossed.csv": "7e8e17dc5d56c7f35c1ec749cdf22abb1476856aaab384110a69c20244a30624",
+    "exclusions.csv": "509f0c591256e1bbba1f82685dca90e22ddc550de39457ab24636b7979c19ea2",
+    "families.csv": "de7fc64c684f72ab0ac38cc155c1b2c6615621e1b37dc479064e50c9e38008cb",
+    "family_stress.csv": "b15bbb0c56bed984250a80467e389d8a7055265ea8cfe4d6cfc8495d358c1842",
+    "omissions.csv": "48f266600d28a50daa4862c632354ec23347ead0f5f4a5d1aa67ff28d718bc36",
+    "stages.csv": "160d14f44a150ff7652af5cc22fad4c9cf19a56e9b0ea534e53ff2bc68873399"
+  }
+}

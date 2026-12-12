@@ -1,0 +1,85 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "top_indices": 287393,
+  "queries_with_changed_top1_vs_v15": 1330,
+  "queries_with_changed_top10_order_vs_v15": 21574,
+  "test_fingerprint": "e67d5baccf816b64fcfcd41adbb07da8ddbd851b570cc7ddff737dcf96ea066c",
+  "csv_sha256": "c37309c7092244f10b81695e044e697b2a52e9ef0337c869aa5fda14e3d843c2",
+  "csv_gz_sha256": "721795abb8c6171650523436beab8c1341b86c8e34c6e94c9f61291cbc18f1bc",
+  "packed_bytes": 262211,
+  "packed_sha256": "0ffbdcb5bdc4836100437dddd3d95ab2670468544e29e9995f8038a8eeabd0e6",
+  "v15_packed_sha256": "2a303b51da154dcca94b37bc4a93e14094e16881c75c2db1431546224cf276ac",
+  "identical_to_v15_packed": false,
+  "choice_sha256": "5e4a7245883f330235061fa4daa83f9bf3c26198a81ec8a2d816db591cb54127",
+  "accepted": [
+    "six"
+  ],
+  "vs_v15": {
+    "changed_top1": 1330,
+    "changed_top9_positions": 71260,
+    "changed_top10_order": 21574,
+    "changed_top10_set": 8827,
+    "changed_positions": 83521
+  },
+  "vs_blend99": {
+    "changed_top1": 1424,
+    "changed_top9_positions": 73936,
+    "changed_top10_order": 22197,
+    "changed_top10_set": 9553,
+    "changed_positions": 86827
+  },
+  "source": "V209 with local graph corrections followed by the agreement of six out of seven attention models inside positions four to ten.",
+  "n_changed_scores": 979632,
+  "n_queries_changed": 29368,
+  "score_vector_sha256": "10ca7e6815ea5e028e753938e4ab648c6731cdd652d83562a60dc22560e47cab",
+  "vs_v209": {
+    "prior_packed_sha256": "fb7329c7c1785c31e7660eba5524bcee10f6ae9148d7cc32b040e0f0231abb56",
+    "prior_scores_sha256": "537818f5d6a8a1ded0069222d5670620c782a0fcd82f880ad1123e5ea6ecaabb",
+    "affected_searches": 2845,
+    "changed_scores": 7169,
+    "by_day": {
+      "8": {
+        "queries": 594,
+        "rows": 1536
+      },
+      "9": {
+        "queries": 602,
+        "rows": 1499
+      },
+      "10": {
+        "queries": 562,
+        "rows": 1394
+      },
+      "11": {
+        "queries": 599,
+        "rows": 1546
+      },
+      "12": {
+        "queries": 488,
+        "rows": 1194
+      }
+    },
+    "graph": {
+      "changed_top1": 12,
+      "changed_top9_positions": 2803,
+      "changed_top10_order": 981,
+      "changed_top10_set": 0,
+      "changed_positions": 3214
+    },
+    "networks": {
+      "changed_top1": 0,
+      "changed_top9_positions": 3656,
+      "changed_top10_order": 1944,
+      "changed_top10_set": 0,
+      "changed_positions": 4091
+    },
+    "unchanged_after10": true,
+    "unchanged_score_scale": true,
+    "changed_top1": 12,
+    "changed_top9_positions": 6343,
+    "changed_top10_order": 2845,
+    "changed_top10_set": 0,
+    "changed_positions": 7169
+  }
+}

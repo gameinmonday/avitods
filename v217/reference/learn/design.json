@@ -1,0 +1,20 @@
+{
+  "seeds": [
+    217101,
+    217102,
+    217103
+  ],
+  "names": [
+    "logistic",
+    "boost",
+    "neural",
+    "average",
+    "median"
+  ],
+  "source": "561d215038b0f0818a639e5d9fce7dd2250947046a78129c0246ce5d9bc18912",
+  "data": "2807bbe77422f32f1988f7938a4c1cc9e7ca6cb4a045e63f8c35bd4331725b6b",
+  "arrays": {
+    "train": "c0f157ead1c7d7c54f07d2b21be3ce291f8a8a26c801d163ae8c8e11a7a228c6",
+    "gap": "d57a38d5b44f47be4812604fda3a274ceb9160a3f849b316988c349342ac666e"
+  }
+}

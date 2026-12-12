@@ -1,0 +1,24 @@
+{
+  "keys": [
+    "gap",
+    "d3",
+    "d4"
+  ],
+  "reference": "V209 joint",
+  "models": [
+    "between",
+    "first",
+    "level",
+    "balanced"
+  ],
+  "source_sha256": {
+    "v214/masked.py": "3368aa9d0456dc11522102b287c0b7b00e3095b0580d2d49979e6aae6c7ba9f1",
+    "v214/order.py": "a827572620e9caba389f02367039d8c3b9e76de3dc90acdd79ceb6eb4da35c65",
+    "v211/masked.py": "f30918455b7b7a82b3c54e6e3bc18b721775940d691dee0edf403d82071697b3",
+    "v211/profiles.py": "f9be1b31ad59308bc83fd9f879ca005e14589099d51a063cb4e8e061376aab41",
+    "v211/context.py": "f8e430bcfa4aba1851e74b012161ebfc0e41f731e142e5f202a8676b3c072650",
+    "v209/checks.py": "93ee39d22aa5df71e3020f37594526a86c7f9a3bac7dc5e94f588cb460692ac2",
+    "v200/evaluate.py": "b7d79ff323df11a4d1dd718272c55cadf89ec360a3c8b9de73543d55cf739965"
+  },
+  "intervention": "Repeated masks of earlier search matches and item-view cutoffs. The V207 logits and aggregated category profile fields are frozen. Recompute the rankings on complete eligible mixed-profile displays. Other displays have zero change and are retained for means and intervals. Validate paired changes against V211 for three prior orders and every mask, then add mean changes to the archived V209 aggregate scores."
+}

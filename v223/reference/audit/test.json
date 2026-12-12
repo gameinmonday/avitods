@@ -1,0 +1,76 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "days": {
+    "8": {
+      "rows": 198917,
+      "memory": {
+        "rows": 2371,
+        "queries": 519
+      },
+      "union": {
+        "rows": 5203,
+        "queries": 793
+      }
+    },
+    "9": {
+      "rows": 206947,
+      "memory": {
+        "rows": 1845,
+        "queries": 449
+      },
+      "union": {
+        "rows": 4236,
+        "queries": 754
+      }
+    },
+    "10": {
+      "rows": 189393,
+      "memory": {
+        "rows": 1526,
+        "queries": 336
+      },
+      "union": {
+        "rows": 3404,
+        "queries": 561
+      }
+    },
+    "11": {
+      "rows": 202955,
+      "memory": {
+        "rows": 1487,
+        "queries": 406
+      },
+      "union": {
+        "rows": 3843,
+        "queries": 754
+      }
+    },
+    "12": {
+      "rows": 181420,
+      "memory": {
+        "rows": 1531,
+        "queries": 362
+      },
+      "union": {
+        "rows": 3848,
+        "queries": 621
+      }
+    }
+  },
+  "sources": {
+    "v223/audit.py": "554b685a835c8c3aee29bb77be3bf53f3973211d75d31533f641f923c5e26f10",
+    "v223/predict.py": "5825c6359cd69ada998a33ea9fc49ccb537466a8f5e6cae3d5a6014d28a03d17",
+    "v223/measures.py": "d00d3302a19310d82ab88ab7dcd8837f1c8abc213cd24b0d24df06195ee26f18",
+    "v223/context.py": "905b6eb7541700f85575b03c1c7d9f31a87b4bde967609a386a8c84f64eedb62",
+    "v223/memory.py": "e44f2591dc81e2653c67045c1a405b578fd8230b6dce4bea93f6a4d1613aba3d",
+    "v223/value.py": "b1b08545c84bfa4b67c622a9b4e610eb87d1beb78a8a0da550fd498471ffeaab"
+  },
+  "csv": "77a09b9b08742985b896bce4761c7845cccf97dcf5a61f43bca470c36cefde48",
+  "equal_every_row": true,
+  "shared_parser": "v223/measures.py",
+  "offset_f8_sha256": {
+    "memory": "e3e09f25b0b540a467ffba6d87b5e093a0b84a3ec947dc79cb9f400e0c0d9103",
+    "union": "4402a05795afad9e5ba56be48942063617f82d0930340136da2ed136805e402b"
+  }
+}

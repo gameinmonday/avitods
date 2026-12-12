@@ -1,0 +1,35 @@
+part,model,family,total,affected
+test,memory,Consoles,49,9
+test,memory,Graphics,373,270
+test,memory,Notebook,200,115
+test,memory,Other,26581,392
+test,memory,PC,289,142
+test,memory,Phones,200,142
+test,memory,PlayStation,695,452
+test,memory,RAM,106,25
+test,memory,Samsung,148,82
+test,memory,Steam Deck,14,11
+test,memory,Storage,57,24
+test,memory,Switch,56,39
+test,memory,Tablets,102,78
+test,memory,VR,30,20
+test,memory,Xbox,219,154
+test,memory,Xiaomi,75,47
+test,memory,iPhone,174,70
+test,union,Consoles,49,9
+test,union,Graphics,373,274
+test,union,Notebook,200,122
+test,union,Other,26581,1757
+test,union,PC,289,143
+test,union,Phones,200,144
+test,union,PlayStation,695,474
+test,union,RAM,106,25
+test,union,Samsung,148,83
+test,union,Steam Deck,14,11
+test,union,Storage,57,24
+test,union,Switch,56,40
+test,union,Tablets,102,79
+test,union,VR,30,20
+test,union,Xbox,219,155
+test,union,Xiaomi,75,48
+test,union,iPhone,174,75

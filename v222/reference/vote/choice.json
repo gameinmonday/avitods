@@ -1,0 +1,25 @@
+{
+  "primary": "six",
+  "anchor": "V209 and V219 joint",
+  "seeds": [
+    203101,
+    203102,
+    203103,
+    216101,
+    216102,
+    216103,
+    216104
+  ],
+  "source": {
+    "v222/guard.py": "3989183664abb7f1ce486f57f0f824efee17b21f20f45982541e834e43b97f12",
+    "v219/graph.py": "b291ff0ce83cc5344d857ea264a95572f16e9d7c7ec7cae52ff2a049c35facfe",
+    "v216/seed.py": "4e9baead2ead220e7bd9854a512753269c22db252eb549a38fc74cc7c3a1e7eb",
+    "v203/model.py": "1ccc37a202c6391fe151435b1ab1d5d66c1fe5f36922b9e49cec4ab2a88fe531",
+    "v203/train.py": "2cdc46caed31e62836c40bee77c2b6b745ad93021e7234371d9a649037fd8c99",
+    "v210/against.py": "4f36f3de2d1cc2a2ab92733eb5ed278edab7f04abeb9514701f8dccf8fdcc15a"
+  },
+  "rule": "Apply the frozen graph, then exchange adjacent pairs on positions 4-10 only if both the average and at least six of seven blends agree on the exchange. Odd-even sort with seven passes. Repeat with unanimous and five-vote requirement, no requirement, and without the graph. Preexisting network scale .04.",
+  "gate": "D0-2, both later days, three D3 parts, weighted late/all and D0 to D4 vs both anchors. Inspect the contact contribution and sensitivity to missing views. All dates in previous use.",
+  "sha256": "d4af9a12af540eea270cffd98daa71640af514f63a4f07f884cbc323ec06c573",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

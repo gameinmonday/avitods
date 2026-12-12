@@ -1,6 +1,8 @@
-"""Build the V45, V59, V67, V79, V81, V102, V109, V118, V142, V146, V150, V161, V171, V178, V183, V201, V206 or V209 submission from original CSVs and frozen release recipes.
+"""Build the V45, V59, V67, V79, V81, V102, V109, V118, V142, V146, V150, V161, V171, V178, V183, V201, V206, V209, V222 or V225 submission from original CSVs and frozen release recipes.
 
 Examples (from the released repository):
+  python -m v45.reproduce --version 225 --data-dir data --work-dir ../v225-clean
+  python -m v45.reproduce --version 222 --data-dir data --work-dir ../v222-clean
   python -m v45.reproduce --version 209 --data-dir data --work-dir ../v209-clean
   python -m v45.reproduce --version 206 --data-dir data --work-dir ../v206-clean
   python -m v45.reproduce --version 201 --data-dir data --work-dir ../v201-clean
@@ -109,7 +111,7 @@ def render(cmd):
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--version",choices=["45","59","67","79","81","102","109","118","142","146","150","161","171","178","183","201","206","209"],default="45",help="Submission recipe to build (default 45).")
+    ap.add_argument("--version",choices=["45","59","67","79","81","102","109","118","142","146","150","161","171","178","183","201","206","209","222","225"],default="45",help="Submission recipe to build (default 45).")
     ap.add_argument("--audit-tiny",action="store_true",help="Also train V6 from scratch and compare forecasts. Export still uses the original V6 checkpoint.")
     ap.add_argument("--source",type=Path,default=ROOT,help="Release Git checkout or extracted release source including v45/reference.")
     ap.add_argument("--data-dir",type=Path,help="Directory with the three original competition inputs. Default: SOURCE/data.")
@@ -127,7 +129,7 @@ def main():
     missing=[str(path) for path in raw.values() if not path.is_file()]
     number=int(args.version)
     release="v"+args.version
-    outputs={"v45":"catalog/catalog","v59":"rediscovery/affordable","v67":"vote/mean_cutoff","v79":"price_anchor/recent_budget","v81":"window/two_days","v102":"burst/different","v109":"decision/veto","v118":"decision/intermittent","v142":"decision/purpose","v146":"decision/separate","v150":"decision/both","v161":"decision/repeated","v171":"decision/specific","v178":"decision/veto","v183":"decision/expensive","v201":"decision/follow","v206":"decision/middle","v209":"decision/joint"}
+    outputs={"v45":"catalog/catalog","v59":"rediscovery/affordable","v67":"vote/mean_cutoff","v79":"price_anchor/recent_budget","v81":"window/two_days","v102":"burst/different","v109":"decision/veto","v118":"decision/intermittent","v142":"decision/purpose","v146":"decision/separate","v150":"decision/both","v161":"decision/repeated","v171":"decision/specific","v178":"decision/veto","v183":"decision/expensive","v201":"decision/follow","v206":"decision/middle","v209":"decision/joint","v222":"decision/six","v225":"decision/memory"}
     reference=release+"/reference/"+outputs[release]+"/export.json"
     extra=["v58/reference/reach/choice.json","v59/reference/rediscovery/choice.json",reference] if number>=59 else []
     if number>=67:
@@ -137,6 +139,11 @@ def main():
     if number>=102:extra.append("v102/reference/burst/choice.json")
     if number>=109:extra.extend(["v109/reference/combined/test.pt","v109/reference/combined/test.json","v109/reference/decision/choice.json"])
     if number>=118:extra.extend(["v118/reference/decision/choice.json",*(f"v118/reference/chain/coverage_test{d}.json" for d in range(8,13))])
+    if number>=225:extra.extend(["v222/reference/decision/six/export.json","v225/reference/decision/choice.json"])
+    if number>=222:
+        extra.extend(["v209/reference/decision/joint/export.json","v219/reference/test/review.json","v222/reference/decision/choice.json"])
+        for seed in [203101,203102,203103,216101,216102,216103,216104]:
+            extra.extend([f"v216/reference/learn/{seed}_5.json",f"v222/reference/weights/{seed}.pt"])
     if number>=209:extra.extend(["v209/reference/decision/choice.json","v209/reference/learn/weights.json"])
     if number>=206:extra.extend(["v206/reference/decision/choice.json","v201/reference/decision/follow/export.json"])
     if number>=201:extra.extend(["v201/reference/decision/choice.json","v183/reference/decision/expensive/export.json"])
@@ -166,6 +173,8 @@ def main():
           "component_paths":[str(p) for p in components]}
     if number>=109:plan["frozen_upper_layers"].append("V109 conditional normalized gain network")
     if number>=118:plan["frozen_upper_layers"].append("V118 two earlier slates, no new weights")
+    if number>=225:plan["frozen_upper_layers"].append("V223 price per gigabyte after the V222 vote")
+    if number>=222:plan["frozen_upper_layers"].append("V219 graph and seven V216 attention models with a six-vote rule")
     if number>=209:plan["frozen_upper_layers"].append("V209 directed co-posting proxy with frozen logistic weights before price-side competition")
     if number>=206:plan["frozen_upper_layers"].append("V206 price-side competition on ranks 4 through 10")
     if number>=201:plan["frozen_upper_layers"].append("V201 view ordering and within-ten title comparison")
@@ -200,6 +209,7 @@ def main():
     # Child scripts use both script-relative and package imports. No dependency
     # can accidentally come from the invoking checkout or its PYTHONPATH.
     env["PYTHONPATH"]=str(dst)
+    if number>=222:env["AVITO_TEXT_CACHE"]=str(dst/"results_v222"/"tokens")
     env.update({k:"1" for k in ("OPENBLAS_NUM_THREADS","OMP_NUM_THREADS","MKL_NUM_THREADS","BLIS_NUM_THREADS","NUMEXPR_NUM_THREADS")})
     for cmd in commands:
         print("+",render(cmd),flush=True)
