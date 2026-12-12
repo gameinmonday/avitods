@@ -1,0 +1,36 @@
+{
+  "seed": 85011,
+  "batch": 4096,
+  "epochs": 3,
+  "lr": 0.0012,
+  "design": "Add a listwise teacher cross entropy, weight 0.85, to V109. One probability distribution over a complete search from 7 standardized earlier expert scores with equal weights and inverse temperature .65. No hard16 or tuned stack weights used. Use all training searches including inactive. At inference use only the trained network. Fixed V109 predictions on day 0 as the opposite half would see labels indirectly through distillation.",
+  "history": {
+    "half0": [
+      0
+    ],
+    "half1": [
+      0
+    ],
+    "day1": [
+      0
+    ],
+    "day2": [
+      0,
+      1
+    ],
+    "late": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "primary": "Standalone, veto, and controls agreeing with V109 or adding a 1% student in place of original micro with frozen V109 veto. D0 fixed. D1-2, D3 (>=3 folds), D4, total and late both raw and weighted must improve. Stress required.",
+  "sha256": "9897fe28bd78df85320b29275d33df6332b7b2ce28e951d9870a215c95575b3a"
+}

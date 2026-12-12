@@ -1,0 +1,13 @@
+{
+  "selected": "intermittent",
+  "sha256": "01c18a0fce432fdac3f053e4ffb56725bcf513a64e36fafd389d605370dfface",
+  "source_sha256": {
+    "v118/skip.py": "9cf0e62bf053e94080fa2a41b3a5648d0252f28e27cdd71004b7419051eba8a9",
+    "v118/trajectory.py": "0d8e0677309876a7fa8f1a12ee37c97bd4ee616e88cc0a4bd31c6b5128d7c777",
+    "v109/decision.py": "73b56ecf1948e75f707c2e91ba2c9540c680b8e59ac38396cdfbc0d530c2f0c0",
+    "v20/recent.py": "71a2a0a8c9d145708606152c4d99b7709cbb055b4562206044c3587611069c63",
+    "v9/history_shift.py": "1ba75c890d74f5dcafa2575ac987ec8498fdb81e1b5ec79cfac3de52433fef93"
+  },
+  "prior": "1bec70e5616af19c7183da9e43cdc359e28fc0c802cbe85d0aa151c8465941dd",
+  "rule": "Apply V118 intermittent after V109 only on items that return from A to C and are absent in B. All clocks and predecessors are same-day and strictly earlier."
+}

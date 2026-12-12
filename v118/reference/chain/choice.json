@@ -1,0 +1,14 @@
+{
+  "primary": "chain",
+  "controls": [
+    "intermittent",
+    "consecutive"
+  ],
+  "anchor": "V109 veto",
+  "development": "D0-2 only. Among top-16 V109 candidates with no recorded item views and a trusted two-hop history, empirical normalized gains on a repeat from either previous slate were 76.32 vs 110.24 expected for overlap <=20%, 150.63 vs 151.16 above 95%. Marginal deficit concentrated on high pCTR ranks. Both resurfacing and continuous listings showed less than predicted on every development date.",
+  "links": "Within-date increasing age only. A supported pointer matches the same item, location and counts of prior 7d views (all, in category, of this item). At least two pointers, lags 2..1800 s, lag spread <=20 s. Choose the closest corroborated prior display B, then the predecessor A of B by the same rule. No inference of actual buyer identity.",
+  "trajectory_sha": "0d8e0677309876a7fa8f1a12ee37c97bd4ee616e88cc0a4bd31c6b5128d7c777",
+  "rule": "Only unseen candidates with previous pointer to A or B. Discount of 0.32 at up to 20% B-to-C support, linear taper to zero by 50% support. Multiply by current pCTR salience, 0.3 through median rising linearly to 1 at percentile .85. Intermittent labels a match to A absent from B and temporally compatible with both edges. Consecutive means a current match to B, irrespective of presence in A. Controls are disjoint.",
+  "gate": "Positive pooled D0–2, D3 with at least three of five parts, D4, late, all, weighted late and weighted all vs V109. Stress and gap checks before any release. Reused historical validation.",
+  "sha256": "1bfb18f06ad85ac09818e2b2e88d361c494c63f122559fdb71e26360549fd61a"
+}

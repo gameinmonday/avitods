@@ -1,0 +1,9 @@
+{
+  "model": 112,
+  "rows": 979632,
+  "queries": 29368,
+  "heads": 4,
+  "extra_features": 18,
+  "raw_features_exact": true,
+  "predicted_heads_exact": true
+}

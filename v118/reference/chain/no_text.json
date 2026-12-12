@@ -1,0 +1,66 @@
+{
+  "train": {
+    "0": {
+      "rows": 696351,
+      "changes": 3648,
+      "affected_queries": 895,
+      "exact": true
+    },
+    "1": {
+      "rows": 650481,
+      "changes": 2559,
+      "affected_queries": 700,
+      "exact": true
+    },
+    "2": {
+      "rows": 618995,
+      "changes": 2557,
+      "affected_queries": 640,
+      "exact": true
+    },
+    "3": {
+      "rows": 628634,
+      "changes": 2728,
+      "affected_queries": 679,
+      "exact": true
+    },
+    "4": {
+      "rows": 646811,
+      "changes": 2680,
+      "affected_queries": 729,
+      "exact": true
+    }
+  },
+  "test": {
+    "8": {
+      "rows": 198917,
+      "changes": 348,
+      "affected_queries": 87,
+      "exact": true
+    },
+    "9": {
+      "rows": 206947,
+      "changes": 259,
+      "affected_queries": 99,
+      "exact": true
+    },
+    "10": {
+      "rows": 189393,
+      "changes": 264,
+      "affected_queries": 113,
+      "exact": true
+    },
+    "11": {
+      "rows": 202955,
+      "changes": 382,
+      "affected_queries": 124,
+      "exact": true
+    },
+    "12": {
+      "rows": 181420,
+      "changes": 440,
+      "affected_queries": 100,
+      "exact": true
+    }
+  }
+}

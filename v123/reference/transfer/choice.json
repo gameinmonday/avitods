@@ -1,0 +1,10 @@
+{
+  "primary": "split",
+  "anchor": "V109 veto",
+  "weight": 0.01,
+  "effect": "Add 0.01 times the within-query standardized utility difference z(V120)-z(V109) to the final V109 score. Do not replace V6 or the V109 veto. D0 fixed.",
+  "rule": "Compare adjacent pairs from (1,2) through (10,11) in original V109 order. Exchange original scores if the corrected score strictly favors the challenger and the seven teacher components divide 3:4 in either direction. No ties in final scores or teacher votes. Visit top down, skip previously moved items.",
+  "controls": "Wider also accepts 2:5. Global applies the same correction to every item without restricting to disjoint pairs or vote counts.",
+  "gate": "D0 frozen, D1-2 combined positive, D3 positive including >=3 of 5 parts, D4 positive, overall and D3-4 positive unweighted and with odds, all versus V109. Inspect direct contacts separately and require stress checks before adopting.",
+  "sha256": "8d1877c15496ca319f1b5ef48a8b70bdab22929ca96979e1825847392f3020a0"
+}

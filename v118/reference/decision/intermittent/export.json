@@ -1,0 +1,69 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "top_indices": 287393,
+  "queries_with_changed_top1_vs_v15": 1081,
+  "queries_with_changed_top10_order_vs_v15": 17287,
+  "test_fingerprint": "e67d5baccf816b64fcfcd41adbb07da8ddbd851b570cc7ddff737dcf96ea066c",
+  "csv_sha256": "3692c23a7b88102db6e05db347ad993a1decafa405ee509fa2b24073f0806d34",
+  "csv_gz_sha256": "3944dcc0219f14543685caee0c385781553b53ebe4bcb8fccfeae6ef0108626e",
+  "packed_bytes": 262191,
+  "packed_sha256": "405174c8e2c234be7397e3e300e6e408c6db954dc730d1d40fb3f640f2cfb174",
+  "v15_packed_sha256": "2a303b51da154dcca94b37bc4a93e14094e16881c75c2db1431546224cf276ac",
+  "identical_to_v15_packed": false,
+  "choice_sha256": "9a448649675be9cdfbd9434b8dccf5d9f2041c51f5a16718e4f5164b079ba30d",
+  "accepted": [
+    "intermittent"
+  ],
+  "vs_v15": {
+    "changed_top1": 1081,
+    "changed_top9_positions": 50488,
+    "changed_top10_order": 17287,
+    "changed_top10_set": 8041,
+    "changed_positions": 60389
+  },
+  "vs_blend99": {
+    "changed_top1": 1183,
+    "changed_top9_positions": 54947,
+    "changed_top10_order": 18600,
+    "changed_top10_set": 8835,
+    "changed_positions": 65784
+  },
+  "source": "V109 with V118 intermittent exposure correction, selected from 3 variants.",
+  "n_changed_scores": 979632,
+  "n_queries_changed": 29368,
+  "score_vector_sha256": "d890e94d0dd25ed5965b17d5391f4247397c87e61bd993cd3533a6a3a992e550",
+  "vs_v109": {
+    "prior_packed_sha256": "3ec285b6f690638140e033e0b7a428c2de962898a383c061176a0b29a0e847e2",
+    "prior_scores_sha256": "1bec70e5616af19c7183da9e43cdc359e28fc0c802cbe85d0aa151c8465941dd",
+    "affected_searches": 523,
+    "changed_scores": 1693,
+    "by_day": {
+      "8": {
+        "queries": 87,
+        "rows": 348
+      },
+      "9": {
+        "queries": 99,
+        "rows": 259
+      },
+      "10": {
+        "queries": 113,
+        "rows": 264
+      },
+      "11": {
+        "queries": 124,
+        "rows": 382
+      },
+      "12": {
+        "queries": 100,
+        "rows": 440
+      }
+    },
+    "changed_top1": 5,
+    "changed_top9_positions": 398,
+    "changed_top10_order": 149,
+    "changed_top10_set": 77,
+    "changed_positions": 487
+  }
+}

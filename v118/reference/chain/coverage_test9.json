@@ -1,0 +1,28 @@
+{
+  "queries": 6255,
+  "rows": 206947,
+  "states": [
+    175470,
+    15200,
+    6357,
+    4691,
+    811,
+    272,
+    720,
+    66,
+    2762,
+    598
+  ],
+  "chain": {
+    "rows": 849,
+    "queries": 163
+  },
+  "intermittent": {
+    "rows": 259,
+    "queries": 99
+  },
+  "consecutive": {
+    "rows": 590,
+    "queries": 163
+  }
+}

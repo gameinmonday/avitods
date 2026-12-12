@@ -1,0 +1,8 @@
+{
+  "primary": "podium",
+  "anchor": "V109 veto",
+  "motivation": "V118 intermittent improves each date but loses strength with the wider D0→D4 split. Keeping the start of the original ranking fixed can reduce sensitivity to earlier calibrated scores, as the normalized discount falls most steeply at the very top.",
+  "rule": "A negative correction never increases an item score. Exempt all V109 top three rows. Controls retain only the first or the first nine. Raw scores unchanged for protected rows, apply the same independent V118 correction elsewhere. No tuning with the gap labels.",
+  "gate": "Early, D3 with 3+ folds, D4, all, late and weighted all and late positive vs V109. Subsequently stress and gap checked separately. Reused dates.",
+  "sha256": "d8e716d8fa5932556c72adcab6d1faa25b03fe6b59b38ef88e66652f4d84bab4"
+}

@@ -1,0 +1,30 @@
+{
+  "sha256": {
+    "submission-top10.txt": "405174c8e2c234be7397e3e300e6e408c6db954dc730d1d40fb3f640f2cfb174",
+    "submission.csv": "3692c23a7b88102db6e05db347ad993a1decafa405ee509fa2b24073f0806d34",
+    "submission.csv.gz": "3944dcc0219f14543685caee0c385781553b53ebe4bcb8fccfeae6ef0108626e"
+  },
+  "matches_frozen_release": {
+    "submission-top10.txt": true,
+    "submission.csv": true,
+    "submission.csv.gz": true
+  },
+  "mode": "reuse explicit components",
+  "version": 118,
+  "commands": [
+    "python -m v118.export"
+  ],
+  "source_sha256": {
+    "v118/decision.py": "01c18a0fce432fdac3f053e4ffb56725bcf513a64e36fafd389d605370dfface",
+    "v118/skip.py": "9cf0e62bf053e94080fa2a41b3a5648d0252f28e27cdd71004b7419051eba8a9",
+    "v118/trajectory.py": "0d8e0677309876a7fa8f1a12ee37c97bd4ee616e88cc0a4bd31c6b5128d7c777",
+    "v118/export.py": "7ad838b111c28ca3c4da256213d392d0d8cb019d9ecbbf8710e7829de8b2ad7c",
+    "v109/decision.py": "73b56ecf1948e75f707c2e91ba2c9540c680b8e59ac38396cdfbc0d530c2f0c0",
+    "v45/reproduce.py": "9a0c77da4eb14c2b3acc7f1ced2331699ec5b610be22737fb23cf9a93e8c747f",
+    "v108/signals.py": "e88497b5348d5b956cf2ffacca3335ceb1831af1f0f58d3e59505005c5f9d24d",
+    "v108/predict.py": "ffa5d39e204b0f9becb8c23b4bd11c1e3d5e06ee68926dc486c56e04e033c780",
+    "v107/model.py": "55fb16bd87b062d20373c46b2ed5cd222f9a55e637d9c477d1a442a571252e84",
+    "v109/reference/combined/test.pt": "e2e65fa3088cc3a85a84832c5e5974ba428841387eaaa1c53958bad6a644a174"
+  },
+  "score_array_sha256": "d890e94d0dd25ed5965b17d5391f4247397c87e61bd993cd3533a6a3a992e550"
+}

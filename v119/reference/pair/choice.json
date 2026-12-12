@@ -1,0 +1,12 @@
+{
+  "primary": "joint",
+  "anchor": "V109 veto",
+  "inputs": [
+    "V109",
+    "V113"
+  ],
+  "rule": "Leave every V67 exchange in place unless V109 and V113 both prefer the previous occupant of position ten or assign equal utility to the pair. Keep all V102 residuals.",
+  "controls": "Use the geometric mean of the two utilities, or keep the V109 decision unless the absolute V113 log ratio is more than twice the V109 magnitude. Fixed cutoffs, no fitting.",
+  "gate": "Positive paired gain over V109 on D0-D2 together, D3 (at least three of five parts), D4, D3-D4, all, and the latter two also after weighting. Check direct contacts separately. Require stress and shift before release.",
+  "sha256": "6c6bedde976f7961398cb5cca383a68fa044b6987ba009e037bc8cfd698bc6c5"
+}

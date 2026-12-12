@@ -1,0 +1,18 @@
+{
+  "chronology": true,
+  "disjoint": true,
+  "test": {
+    "chain": {
+      "queries": 891,
+      "rows": 5108
+    },
+    "intermittent": {
+      "queries": 523,
+      "rows": 1693
+    },
+    "consecutive": {
+      "queries": 889,
+      "rows": 3415
+    }
+  }
+}

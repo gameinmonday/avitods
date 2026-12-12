@@ -1,0 +1,36 @@
+{
+  "n": 18349,
+  "swaps": 2341,
+  "counts": {
+    "v109": {
+      "veto": 690,
+      "changed": 0,
+      "newly_cancelled": 0,
+      "restored": 0
+    },
+    "v113": {
+      "veto": 644,
+      "changed": 242,
+      "newly_cancelled": 98,
+      "restored": 144
+    },
+    "joint": {
+      "veto": 546,
+      "changed": 144,
+      "newly_cancelled": 0,
+      "restored": 144
+    },
+    "geometric": {
+      "veto": 641,
+      "changed": 125,
+      "newly_cancelled": 38,
+      "restored": 87
+    },
+    "strong": {
+      "veto": 644,
+      "changed": 88,
+      "newly_cancelled": 21,
+      "restored": 67
+    }
+  }
+}

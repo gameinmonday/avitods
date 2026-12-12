@@ -1,0 +1,34 @@
+[
+  {
+    "day": 3,
+    "model": "v109",
+    "ref": "v102",
+    "n": 5938,
+    "contact_slates": 241,
+    "n_contact_slots_changed": 0,
+    "contact_in": 0,
+    "contact_out": 0,
+    "positive_contact_dcg": 0,
+    "negative_contact_dcg": 0,
+    "click_gain": 0.0,
+    "contact_gain": 0.0,
+    "click_gain_in_contact_slates": 0.0,
+    "delta": 0.0
+  },
+  {
+    "day": 3,
+    "model": "student",
+    "ref": "v109",
+    "n": 5938,
+    "contact_slates": 241,
+    "n_contact_slots_changed": 156,
+    "contact_in": 79,
+    "contact_out": 77,
+    "positive_contact_dcg": 45,
+    "negative_contact_dcg": 39,
+    "click_gain": 6.368050546428876,
+    "contact_gain": 0.7269365739144299,
+    "click_gain_in_contact_slates": 0.1716233568285812,
+    "delta": 0.0011948445807247062
+  }
+]

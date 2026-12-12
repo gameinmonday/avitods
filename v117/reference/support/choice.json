@@ -1,0 +1,8 @@
+{
+  "primary": "independent",
+  "anchor": "V109 veto",
+  "hypothesis": "Global V116 slopes did not transfer to both late dates. A correction confirmed by different signal families may be more robust.",
+  "rule": "Group supply evidence, current user history, within-day repeats, matching, and learned pairs. Center each family at the within-search average. Among the two strongest magnitudes of the same sign raise the weaker magnitude by 40 percent, capped at 0.08. Subtract negative votes. Controls only accept support between learned pairs and the non-learned sum, or only from the user, supply and repeat families.",
+  "gate": "Early, D3 with 3+ folds, D4, total and late positive, shifted total and late positive vs V109. Then added shift checks. Reused validation dates.",
+  "sha256": "ba49a4f28cfc6225bec55e1789082058fbba60e1e42c7dabc8b355b9a0ff2abf"
+}

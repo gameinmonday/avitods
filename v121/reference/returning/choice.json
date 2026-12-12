@@ -1,0 +1,8 @@
+{
+  "primary": "delayed",
+  "anchor": "V109 veto",
+  "diagnostic": "See v121.early. On development days 0-2 the residual ratio between 72 and 96 hours was 75.93/57.15. Other 48-144h age groups also had a ratio above one. Exploratory, many columns examined.",
+  "rule": "Viewed listings with age of last view 48-168h. Triangular-plateau bump +.15 from 72 to 120h, zero at 48 and 168. Controls only on listings with one or multiple views, respectively.",
+  "gate": "Positive pooled D0-2, D3 with 3 folds, D4, total, late and both weighted totals vs V109. Stress and temporal gap before adoption.",
+  "sha256": "1b22aabad2aa7c2df213f9dbe03e06f5b33ac048c73e9ec2e3ba56f4abdd1e5a"
+}
