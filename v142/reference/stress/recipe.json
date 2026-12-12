@@ -1,0 +1,2138 @@
+{
+  "masks": 12,
+  "shares": [
+    0.20311223099972758,
+    0.21298692454372106,
+    0.19160310542086625,
+    0.20794742576954509,
+    0.18435031326614001
+  ],
+  "cutoffs": [
+    0,
+    24,
+    48,
+    72,
+    96
+  ],
+  "variants": [
+    "licensed",
+    "strict",
+    "purpose",
+    "intermittent"
+  ],
+  "source_sha256": {
+    "v142/add.py": "bb36000ed75f64c8ee37eb1aadee196a2f86361de608c04cade66295071032fb",
+    "v142/trial.py": "554c87907d054b01243a655ff4db39792b45490ead226169298bd79bf496f795",
+    "v142/stress.py": "cf6311d79c73bd84a242a2169bdb21edc272ed9e633c3666f607c9d494ed66d0",
+    "v131/stress.py": "9dd30c36eb89ad4662414f1ec04e5c6e0f80437d57e32eb258c95ccc719c4f23",
+    "v126/stress.py": "822bf965ce686f731b566c734fbe0dda310938ab19e3cec44584e81679c33fc9",
+    "v118/skip.py": "9cf0e62bf053e94080fa2a41b3a5648d0252f28e27cdd71004b7419051eba8a9",
+    "v118/trajectory.py": "0d8e0677309876a7fa8f1a12ee37c97bd4ee616e88cc0a4bd31c6b5128d7c777",
+    "v118/stress.py": "ed729cb55e07824836347e8c3bd47d186272c40e678bbae82edd7ea498c954b7",
+    "v109/stress.py": "164689d6f9eab1c68b6cba0d1f8f6c5f578382fc4ee71ebc160ed3b2e1df4ccf",
+    "v134/grammar.py": "36862e032d30ebeb027ced374a1f69cff82dc5395bc591db9646c1af4445d421",
+    "v140/preposition.py": "4aa4996271d51bfd7c93dc449e41a632423c50c669899cb986ac60881b2af68b"
+  },
+  "text_coverage": {
+    "3": {
+      "0": [
+        {
+          "licensed": {
+            "rows": 4811,
+            "queries": 2252,
+            "overlap": 14
+          },
+          "strict": {
+            "rows": 5139,
+            "queries": 2415,
+            "overlap": 17
+          },
+          "purpose": {
+            "rows": 2843,
+            "queries": 1400,
+            "overlap": 9
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4811,
+            "queries": 2252,
+            "overlap": 1
+          },
+          "strict": {
+            "rows": 5139,
+            "queries": 2415,
+            "overlap": 2
+          },
+          "purpose": {
+            "rows": 2843,
+            "queries": 1400,
+            "overlap": 0
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4811,
+            "queries": 2252,
+            "overlap": 5
+          },
+          "strict": {
+            "rows": 5139,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2843,
+            "queries": 1400,
+            "overlap": 3
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4811,
+            "queries": 2252,
+            "overlap": 6
+          },
+          "strict": {
+            "rows": 5139,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2843,
+            "queries": 1400,
+            "overlap": 2
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4811,
+            "queries": 2252,
+            "overlap": 20
+          },
+          "strict": {
+            "rows": 5139,
+            "queries": 2415,
+            "overlap": 21
+          },
+          "purpose": {
+            "rows": 2843,
+            "queries": 1400,
+            "overlap": 5
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4811,
+            "queries": 2252,
+            "overlap": 16
+          },
+          "strict": {
+            "rows": 5139,
+            "queries": 2415,
+            "overlap": 16
+          },
+          "purpose": {
+            "rows": 2843,
+            "queries": 1400,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4811,
+            "queries": 2252,
+            "overlap": 13
+          },
+          "strict": {
+            "rows": 5139,
+            "queries": 2415,
+            "overlap": 15
+          },
+          "purpose": {
+            "rows": 2843,
+            "queries": 1400,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4811,
+            "queries": 2252,
+            "overlap": 4
+          },
+          "strict": {
+            "rows": 5139,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2843,
+            "queries": 1400,
+            "overlap": 3
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4811,
+            "queries": 2252,
+            "overlap": 19
+          },
+          "strict": {
+            "rows": 5139,
+            "queries": 2415,
+            "overlap": 19
+          },
+          "purpose": {
+            "rows": 2843,
+            "queries": 1400,
+            "overlap": 3
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4811,
+            "queries": 2252,
+            "overlap": 6
+          },
+          "strict": {
+            "rows": 5139,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2843,
+            "queries": 1400,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4811,
+            "queries": 2252,
+            "overlap": 9
+          },
+          "strict": {
+            "rows": 5139,
+            "queries": 2415,
+            "overlap": 10
+          },
+          "purpose": {
+            "rows": 2843,
+            "queries": 1400,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4811,
+            "queries": 2252,
+            "overlap": 6
+          },
+          "strict": {
+            "rows": 5139,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2843,
+            "queries": 1400,
+            "overlap": 5
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4811,
+            "queries": 2252,
+            "overlap": 2
+          },
+          "strict": {
+            "rows": 5139,
+            "queries": 2415,
+            "overlap": 4
+          },
+          "purpose": {
+            "rows": 2843,
+            "queries": 1400,
+            "overlap": 2
+          }
+        }
+      ],
+      "24": [
+        {
+          "licensed": {
+            "rows": 4814,
+            "queries": 2252,
+            "overlap": 1
+          },
+          "strict": {
+            "rows": 5142,
+            "queries": 2415,
+            "overlap": 2
+          },
+          "purpose": {
+            "rows": 2844,
+            "queries": 1400,
+            "overlap": 0
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4814,
+            "queries": 2252,
+            "overlap": 5
+          },
+          "strict": {
+            "rows": 5142,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2844,
+            "queries": 1400,
+            "overlap": 3
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4814,
+            "queries": 2252,
+            "overlap": 6
+          },
+          "strict": {
+            "rows": 5142,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2844,
+            "queries": 1400,
+            "overlap": 2
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4814,
+            "queries": 2252,
+            "overlap": 20
+          },
+          "strict": {
+            "rows": 5142,
+            "queries": 2415,
+            "overlap": 21
+          },
+          "purpose": {
+            "rows": 2844,
+            "queries": 1400,
+            "overlap": 5
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4814,
+            "queries": 2252,
+            "overlap": 16
+          },
+          "strict": {
+            "rows": 5142,
+            "queries": 2415,
+            "overlap": 16
+          },
+          "purpose": {
+            "rows": 2844,
+            "queries": 1400,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4814,
+            "queries": 2252,
+            "overlap": 13
+          },
+          "strict": {
+            "rows": 5142,
+            "queries": 2415,
+            "overlap": 15
+          },
+          "purpose": {
+            "rows": 2844,
+            "queries": 1400,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4814,
+            "queries": 2252,
+            "overlap": 4
+          },
+          "strict": {
+            "rows": 5142,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2844,
+            "queries": 1400,
+            "overlap": 3
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4814,
+            "queries": 2252,
+            "overlap": 19
+          },
+          "strict": {
+            "rows": 5142,
+            "queries": 2415,
+            "overlap": 19
+          },
+          "purpose": {
+            "rows": 2844,
+            "queries": 1400,
+            "overlap": 3
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4814,
+            "queries": 2252,
+            "overlap": 6
+          },
+          "strict": {
+            "rows": 5142,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2844,
+            "queries": 1400,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4814,
+            "queries": 2252,
+            "overlap": 9
+          },
+          "strict": {
+            "rows": 5142,
+            "queries": 2415,
+            "overlap": 10
+          },
+          "purpose": {
+            "rows": 2844,
+            "queries": 1400,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4814,
+            "queries": 2252,
+            "overlap": 6
+          },
+          "strict": {
+            "rows": 5142,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2844,
+            "queries": 1400,
+            "overlap": 5
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4814,
+            "queries": 2252,
+            "overlap": 2
+          },
+          "strict": {
+            "rows": 5142,
+            "queries": 2415,
+            "overlap": 4
+          },
+          "purpose": {
+            "rows": 2844,
+            "queries": 1400,
+            "overlap": 2
+          }
+        }
+      ],
+      "48": [
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 1
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 2
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 0
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 5
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 3
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 6
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 2
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 20
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 21
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 5
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 16
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 16
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 13
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 15
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 4
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 3
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 19
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 19
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 3
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 6
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 9
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 10
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 6
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 5
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 2
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 4
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 2
+          }
+        }
+      ],
+      "72": [
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 1
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 2
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 0
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 5
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 3
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 6
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 2
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 20
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 21
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 5
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 16
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 16
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 13
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 15
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 4
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 3
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 19
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 19
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 3
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 6
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 9
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 10
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 6
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 5
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4821,
+            "queries": 2252,
+            "overlap": 2
+          },
+          "strict": {
+            "rows": 5149,
+            "queries": 2415,
+            "overlap": 4
+          },
+          "purpose": {
+            "rows": 2845,
+            "queries": 1400,
+            "overlap": 2
+          }
+        }
+      ],
+      "96": [
+        {
+          "licensed": {
+            "rows": 4823,
+            "queries": 2252,
+            "overlap": 1
+          },
+          "strict": {
+            "rows": 5151,
+            "queries": 2415,
+            "overlap": 2
+          },
+          "purpose": {
+            "rows": 2847,
+            "queries": 1400,
+            "overlap": 0
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4823,
+            "queries": 2252,
+            "overlap": 5
+          },
+          "strict": {
+            "rows": 5151,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2847,
+            "queries": 1400,
+            "overlap": 3
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4823,
+            "queries": 2252,
+            "overlap": 6
+          },
+          "strict": {
+            "rows": 5151,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2847,
+            "queries": 1400,
+            "overlap": 2
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4823,
+            "queries": 2252,
+            "overlap": 20
+          },
+          "strict": {
+            "rows": 5151,
+            "queries": 2415,
+            "overlap": 21
+          },
+          "purpose": {
+            "rows": 2847,
+            "queries": 1400,
+            "overlap": 5
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4823,
+            "queries": 2252,
+            "overlap": 16
+          },
+          "strict": {
+            "rows": 5151,
+            "queries": 2415,
+            "overlap": 16
+          },
+          "purpose": {
+            "rows": 2847,
+            "queries": 1400,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4823,
+            "queries": 2252,
+            "overlap": 13
+          },
+          "strict": {
+            "rows": 5151,
+            "queries": 2415,
+            "overlap": 15
+          },
+          "purpose": {
+            "rows": 2847,
+            "queries": 1400,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4823,
+            "queries": 2252,
+            "overlap": 4
+          },
+          "strict": {
+            "rows": 5151,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2847,
+            "queries": 1400,
+            "overlap": 3
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4823,
+            "queries": 2252,
+            "overlap": 19
+          },
+          "strict": {
+            "rows": 5151,
+            "queries": 2415,
+            "overlap": 19
+          },
+          "purpose": {
+            "rows": 2847,
+            "queries": 1400,
+            "overlap": 3
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4823,
+            "queries": 2252,
+            "overlap": 6
+          },
+          "strict": {
+            "rows": 5151,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2847,
+            "queries": 1400,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4823,
+            "queries": 2252,
+            "overlap": 9
+          },
+          "strict": {
+            "rows": 5151,
+            "queries": 2415,
+            "overlap": 10
+          },
+          "purpose": {
+            "rows": 2847,
+            "queries": 1400,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4823,
+            "queries": 2252,
+            "overlap": 6
+          },
+          "strict": {
+            "rows": 5151,
+            "queries": 2415,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2847,
+            "queries": 1400,
+            "overlap": 5
+          }
+        },
+        {
+          "licensed": {
+            "rows": 4823,
+            "queries": 2252,
+            "overlap": 2
+          },
+          "strict": {
+            "rows": 5151,
+            "queries": 2415,
+            "overlap": 4
+          },
+          "purpose": {
+            "rows": 2847,
+            "queries": 1400,
+            "overlap": 2
+          }
+        }
+      ]
+    },
+    "4": {
+      "0": [
+        {
+          "licensed": {
+            "rows": 5310,
+            "queries": 2117,
+            "overlap": 27
+          },
+          "strict": {
+            "rows": 5611,
+            "queries": 2251,
+            "overlap": 28
+          },
+          "purpose": {
+            "rows": 2766,
+            "queries": 1233,
+            "overlap": 15
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5310,
+            "queries": 2117,
+            "overlap": 4
+          },
+          "strict": {
+            "rows": 5611,
+            "queries": 2251,
+            "overlap": 5
+          },
+          "purpose": {
+            "rows": 2766,
+            "queries": 1233,
+            "overlap": 3
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5310,
+            "queries": 2117,
+            "overlap": 14
+          },
+          "strict": {
+            "rows": 5611,
+            "queries": 2251,
+            "overlap": 14
+          },
+          "purpose": {
+            "rows": 2766,
+            "queries": 1233,
+            "overlap": 10
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5310,
+            "queries": 2117,
+            "overlap": 4
+          },
+          "strict": {
+            "rows": 5611,
+            "queries": 2251,
+            "overlap": 4
+          },
+          "purpose": {
+            "rows": 2766,
+            "queries": 1233,
+            "overlap": 0
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5310,
+            "queries": 2117,
+            "overlap": 9
+          },
+          "strict": {
+            "rows": 5611,
+            "queries": 2251,
+            "overlap": 9
+          },
+          "purpose": {
+            "rows": 2766,
+            "queries": 1233,
+            "overlap": 6
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5310,
+            "queries": 2117,
+            "overlap": 2
+          },
+          "strict": {
+            "rows": 5611,
+            "queries": 2251,
+            "overlap": 3
+          },
+          "purpose": {
+            "rows": 2766,
+            "queries": 1233,
+            "overlap": 0
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5310,
+            "queries": 2117,
+            "overlap": 5
+          },
+          "strict": {
+            "rows": 5611,
+            "queries": 2251,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2766,
+            "queries": 1233,
+            "overlap": 0
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5310,
+            "queries": 2117,
+            "overlap": 14
+          },
+          "strict": {
+            "rows": 5611,
+            "queries": 2251,
+            "overlap": 14
+          },
+          "purpose": {
+            "rows": 2766,
+            "queries": 1233,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5310,
+            "queries": 2117,
+            "overlap": 13
+          },
+          "strict": {
+            "rows": 5611,
+            "queries": 2251,
+            "overlap": 13
+          },
+          "purpose": {
+            "rows": 2766,
+            "queries": 1233,
+            "overlap": 8
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5310,
+            "queries": 2117,
+            "overlap": 4
+          },
+          "strict": {
+            "rows": 5611,
+            "queries": 2251,
+            "overlap": 4
+          },
+          "purpose": {
+            "rows": 2766,
+            "queries": 1233,
+            "overlap": 2
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5310,
+            "queries": 2117,
+            "overlap": 16
+          },
+          "strict": {
+            "rows": 5611,
+            "queries": 2251,
+            "overlap": 17
+          },
+          "purpose": {
+            "rows": 2766,
+            "queries": 1233,
+            "overlap": 12
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5310,
+            "queries": 2117,
+            "overlap": 16
+          },
+          "strict": {
+            "rows": 5611,
+            "queries": 2251,
+            "overlap": 16
+          },
+          "purpose": {
+            "rows": 2766,
+            "queries": 1233,
+            "overlap": 11
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5310,
+            "queries": 2117,
+            "overlap": 6
+          },
+          "strict": {
+            "rows": 5611,
+            "queries": 2251,
+            "overlap": 7
+          },
+          "purpose": {
+            "rows": 2766,
+            "queries": 1233,
+            "overlap": 2
+          }
+        }
+      ],
+      "24": [
+        {
+          "licensed": {
+            "rows": 5313,
+            "queries": 2118,
+            "overlap": 4
+          },
+          "strict": {
+            "rows": 5614,
+            "queries": 2252,
+            "overlap": 5
+          },
+          "purpose": {
+            "rows": 2769,
+            "queries": 1234,
+            "overlap": 3
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5313,
+            "queries": 2118,
+            "overlap": 14
+          },
+          "strict": {
+            "rows": 5614,
+            "queries": 2252,
+            "overlap": 14
+          },
+          "purpose": {
+            "rows": 2769,
+            "queries": 1234,
+            "overlap": 10
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5313,
+            "queries": 2118,
+            "overlap": 4
+          },
+          "strict": {
+            "rows": 5614,
+            "queries": 2252,
+            "overlap": 4
+          },
+          "purpose": {
+            "rows": 2769,
+            "queries": 1234,
+            "overlap": 0
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5313,
+            "queries": 2118,
+            "overlap": 9
+          },
+          "strict": {
+            "rows": 5614,
+            "queries": 2252,
+            "overlap": 9
+          },
+          "purpose": {
+            "rows": 2769,
+            "queries": 1234,
+            "overlap": 6
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5313,
+            "queries": 2118,
+            "overlap": 2
+          },
+          "strict": {
+            "rows": 5614,
+            "queries": 2252,
+            "overlap": 3
+          },
+          "purpose": {
+            "rows": 2769,
+            "queries": 1234,
+            "overlap": 0
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5313,
+            "queries": 2118,
+            "overlap": 5
+          },
+          "strict": {
+            "rows": 5614,
+            "queries": 2252,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2769,
+            "queries": 1234,
+            "overlap": 0
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5313,
+            "queries": 2118,
+            "overlap": 14
+          },
+          "strict": {
+            "rows": 5614,
+            "queries": 2252,
+            "overlap": 14
+          },
+          "purpose": {
+            "rows": 2769,
+            "queries": 1234,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5313,
+            "queries": 2118,
+            "overlap": 13
+          },
+          "strict": {
+            "rows": 5614,
+            "queries": 2252,
+            "overlap": 13
+          },
+          "purpose": {
+            "rows": 2769,
+            "queries": 1234,
+            "overlap": 8
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5313,
+            "queries": 2118,
+            "overlap": 4
+          },
+          "strict": {
+            "rows": 5614,
+            "queries": 2252,
+            "overlap": 4
+          },
+          "purpose": {
+            "rows": 2769,
+            "queries": 1234,
+            "overlap": 2
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5313,
+            "queries": 2118,
+            "overlap": 16
+          },
+          "strict": {
+            "rows": 5614,
+            "queries": 2252,
+            "overlap": 17
+          },
+          "purpose": {
+            "rows": 2769,
+            "queries": 1234,
+            "overlap": 12
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5313,
+            "queries": 2118,
+            "overlap": 16
+          },
+          "strict": {
+            "rows": 5614,
+            "queries": 2252,
+            "overlap": 16
+          },
+          "purpose": {
+            "rows": 2769,
+            "queries": 1234,
+            "overlap": 11
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5313,
+            "queries": 2118,
+            "overlap": 6
+          },
+          "strict": {
+            "rows": 5614,
+            "queries": 2252,
+            "overlap": 7
+          },
+          "purpose": {
+            "rows": 2769,
+            "queries": 1234,
+            "overlap": 2
+          }
+        }
+      ],
+      "48": [
+        {
+          "licensed": {
+            "rows": 5317,
+            "queries": 2120,
+            "overlap": 4
+          },
+          "strict": {
+            "rows": 5618,
+            "queries": 2254,
+            "overlap": 5
+          },
+          "purpose": {
+            "rows": 2771,
+            "queries": 1236,
+            "overlap": 3
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5317,
+            "queries": 2120,
+            "overlap": 14
+          },
+          "strict": {
+            "rows": 5618,
+            "queries": 2254,
+            "overlap": 14
+          },
+          "purpose": {
+            "rows": 2771,
+            "queries": 1236,
+            "overlap": 10
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5317,
+            "queries": 2120,
+            "overlap": 4
+          },
+          "strict": {
+            "rows": 5618,
+            "queries": 2254,
+            "overlap": 4
+          },
+          "purpose": {
+            "rows": 2771,
+            "queries": 1236,
+            "overlap": 0
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5317,
+            "queries": 2120,
+            "overlap": 9
+          },
+          "strict": {
+            "rows": 5618,
+            "queries": 2254,
+            "overlap": 9
+          },
+          "purpose": {
+            "rows": 2771,
+            "queries": 1236,
+            "overlap": 6
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5317,
+            "queries": 2120,
+            "overlap": 2
+          },
+          "strict": {
+            "rows": 5618,
+            "queries": 2254,
+            "overlap": 3
+          },
+          "purpose": {
+            "rows": 2771,
+            "queries": 1236,
+            "overlap": 0
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5317,
+            "queries": 2120,
+            "overlap": 5
+          },
+          "strict": {
+            "rows": 5618,
+            "queries": 2254,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2771,
+            "queries": 1236,
+            "overlap": 0
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5317,
+            "queries": 2120,
+            "overlap": 14
+          },
+          "strict": {
+            "rows": 5618,
+            "queries": 2254,
+            "overlap": 14
+          },
+          "purpose": {
+            "rows": 2771,
+            "queries": 1236,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5317,
+            "queries": 2120,
+            "overlap": 13
+          },
+          "strict": {
+            "rows": 5618,
+            "queries": 2254,
+            "overlap": 13
+          },
+          "purpose": {
+            "rows": 2771,
+            "queries": 1236,
+            "overlap": 8
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5317,
+            "queries": 2120,
+            "overlap": 4
+          },
+          "strict": {
+            "rows": 5618,
+            "queries": 2254,
+            "overlap": 4
+          },
+          "purpose": {
+            "rows": 2771,
+            "queries": 1236,
+            "overlap": 2
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5317,
+            "queries": 2120,
+            "overlap": 16
+          },
+          "strict": {
+            "rows": 5618,
+            "queries": 2254,
+            "overlap": 17
+          },
+          "purpose": {
+            "rows": 2771,
+            "queries": 1236,
+            "overlap": 12
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5317,
+            "queries": 2120,
+            "overlap": 16
+          },
+          "strict": {
+            "rows": 5618,
+            "queries": 2254,
+            "overlap": 16
+          },
+          "purpose": {
+            "rows": 2771,
+            "queries": 1236,
+            "overlap": 11
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5317,
+            "queries": 2120,
+            "overlap": 6
+          },
+          "strict": {
+            "rows": 5618,
+            "queries": 2254,
+            "overlap": 7
+          },
+          "purpose": {
+            "rows": 2771,
+            "queries": 1236,
+            "overlap": 2
+          }
+        }
+      ],
+      "72": [
+        {
+          "licensed": {
+            "rows": 5322,
+            "queries": 2121,
+            "overlap": 4
+          },
+          "strict": {
+            "rows": 5623,
+            "queries": 2255,
+            "overlap": 5
+          },
+          "purpose": {
+            "rows": 2776,
+            "queries": 1237,
+            "overlap": 3
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5322,
+            "queries": 2121,
+            "overlap": 14
+          },
+          "strict": {
+            "rows": 5623,
+            "queries": 2255,
+            "overlap": 14
+          },
+          "purpose": {
+            "rows": 2776,
+            "queries": 1237,
+            "overlap": 10
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5322,
+            "queries": 2121,
+            "overlap": 4
+          },
+          "strict": {
+            "rows": 5623,
+            "queries": 2255,
+            "overlap": 4
+          },
+          "purpose": {
+            "rows": 2776,
+            "queries": 1237,
+            "overlap": 0
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5322,
+            "queries": 2121,
+            "overlap": 9
+          },
+          "strict": {
+            "rows": 5623,
+            "queries": 2255,
+            "overlap": 9
+          },
+          "purpose": {
+            "rows": 2776,
+            "queries": 1237,
+            "overlap": 6
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5322,
+            "queries": 2121,
+            "overlap": 2
+          },
+          "strict": {
+            "rows": 5623,
+            "queries": 2255,
+            "overlap": 3
+          },
+          "purpose": {
+            "rows": 2776,
+            "queries": 1237,
+            "overlap": 0
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5322,
+            "queries": 2121,
+            "overlap": 5
+          },
+          "strict": {
+            "rows": 5623,
+            "queries": 2255,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2776,
+            "queries": 1237,
+            "overlap": 0
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5322,
+            "queries": 2121,
+            "overlap": 14
+          },
+          "strict": {
+            "rows": 5623,
+            "queries": 2255,
+            "overlap": 14
+          },
+          "purpose": {
+            "rows": 2776,
+            "queries": 1237,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5322,
+            "queries": 2121,
+            "overlap": 13
+          },
+          "strict": {
+            "rows": 5623,
+            "queries": 2255,
+            "overlap": 13
+          },
+          "purpose": {
+            "rows": 2776,
+            "queries": 1237,
+            "overlap": 8
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5322,
+            "queries": 2121,
+            "overlap": 4
+          },
+          "strict": {
+            "rows": 5623,
+            "queries": 2255,
+            "overlap": 4
+          },
+          "purpose": {
+            "rows": 2776,
+            "queries": 1237,
+            "overlap": 2
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5322,
+            "queries": 2121,
+            "overlap": 16
+          },
+          "strict": {
+            "rows": 5623,
+            "queries": 2255,
+            "overlap": 17
+          },
+          "purpose": {
+            "rows": 2776,
+            "queries": 1237,
+            "overlap": 12
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5322,
+            "queries": 2121,
+            "overlap": 16
+          },
+          "strict": {
+            "rows": 5623,
+            "queries": 2255,
+            "overlap": 16
+          },
+          "purpose": {
+            "rows": 2776,
+            "queries": 1237,
+            "overlap": 11
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5322,
+            "queries": 2121,
+            "overlap": 6
+          },
+          "strict": {
+            "rows": 5623,
+            "queries": 2255,
+            "overlap": 7
+          },
+          "purpose": {
+            "rows": 2776,
+            "queries": 1237,
+            "overlap": 2
+          }
+        }
+      ],
+      "96": [
+        {
+          "licensed": {
+            "rows": 5323,
+            "queries": 2121,
+            "overlap": 4
+          },
+          "strict": {
+            "rows": 5624,
+            "queries": 2255,
+            "overlap": 5
+          },
+          "purpose": {
+            "rows": 2777,
+            "queries": 1237,
+            "overlap": 3
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5323,
+            "queries": 2121,
+            "overlap": 14
+          },
+          "strict": {
+            "rows": 5624,
+            "queries": 2255,
+            "overlap": 14
+          },
+          "purpose": {
+            "rows": 2777,
+            "queries": 1237,
+            "overlap": 10
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5323,
+            "queries": 2121,
+            "overlap": 4
+          },
+          "strict": {
+            "rows": 5624,
+            "queries": 2255,
+            "overlap": 4
+          },
+          "purpose": {
+            "rows": 2777,
+            "queries": 1237,
+            "overlap": 0
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5323,
+            "queries": 2121,
+            "overlap": 9
+          },
+          "strict": {
+            "rows": 5624,
+            "queries": 2255,
+            "overlap": 9
+          },
+          "purpose": {
+            "rows": 2777,
+            "queries": 1237,
+            "overlap": 6
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5323,
+            "queries": 2121,
+            "overlap": 2
+          },
+          "strict": {
+            "rows": 5624,
+            "queries": 2255,
+            "overlap": 3
+          },
+          "purpose": {
+            "rows": 2777,
+            "queries": 1237,
+            "overlap": 0
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5323,
+            "queries": 2121,
+            "overlap": 5
+          },
+          "strict": {
+            "rows": 5624,
+            "queries": 2255,
+            "overlap": 6
+          },
+          "purpose": {
+            "rows": 2777,
+            "queries": 1237,
+            "overlap": 0
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5323,
+            "queries": 2121,
+            "overlap": 14
+          },
+          "strict": {
+            "rows": 5624,
+            "queries": 2255,
+            "overlap": 14
+          },
+          "purpose": {
+            "rows": 2777,
+            "queries": 1237,
+            "overlap": 4
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5323,
+            "queries": 2121,
+            "overlap": 13
+          },
+          "strict": {
+            "rows": 5624,
+            "queries": 2255,
+            "overlap": 13
+          },
+          "purpose": {
+            "rows": 2777,
+            "queries": 1237,
+            "overlap": 8
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5323,
+            "queries": 2121,
+            "overlap": 4
+          },
+          "strict": {
+            "rows": 5624,
+            "queries": 2255,
+            "overlap": 4
+          },
+          "purpose": {
+            "rows": 2777,
+            "queries": 1237,
+            "overlap": 2
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5323,
+            "queries": 2121,
+            "overlap": 16
+          },
+          "strict": {
+            "rows": 5624,
+            "queries": 2255,
+            "overlap": 17
+          },
+          "purpose": {
+            "rows": 2777,
+            "queries": 1237,
+            "overlap": 12
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5323,
+            "queries": 2121,
+            "overlap": 16
+          },
+          "strict": {
+            "rows": 5624,
+            "queries": 2255,
+            "overlap": 16
+          },
+          "purpose": {
+            "rows": 2777,
+            "queries": 1237,
+            "overlap": 11
+          }
+        },
+        {
+          "licensed": {
+            "rows": 5323,
+            "queries": 2121,
+            "overlap": 6
+          },
+          "strict": {
+            "rows": 5624,
+            "queries": 2255,
+            "overlap": 7
+          },
+          "purpose": {
+            "rows": 2777,
+            "queries": 1237,
+            "overlap": 2
+          }
+        }
+      ]
+    }
+  },
+  "checks": "Rebuild V109, V118 and the text filter for every mask and view cutoff. Check full score metrics per eligible query, V118 coverage and V109/V118 means under each scenario against archived results. Direct gains normalized by full IDCG. Slot changes are net counts averaged over masks.",
+  "peak_mib": 2580.0078125
+}

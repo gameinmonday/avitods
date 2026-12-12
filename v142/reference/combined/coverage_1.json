@@ -1,0 +1,17 @@
+{
+  "licensed": {
+    "rows": 5062,
+    "queries": 2283,
+    "overlap": 12
+  },
+  "strict": {
+    "rows": 5413,
+    "queries": 2440,
+    "overlap": 20
+  },
+  "purpose": {
+    "rows": 2836,
+    "queries": 1390,
+    "overlap": 9
+  }
+}

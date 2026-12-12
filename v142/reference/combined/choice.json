@@ -1,0 +1,15 @@
+{
+  "primary": "licensed",
+  "anchor": "V109 veto",
+  "second": "V118 intermittent",
+  "sources": {
+    "v118/skip.py": "9cf0e62bf053e94080fa2a41b3a5648d0252f28e27cdd71004b7419051eba8a9",
+    "v134/grammar.py": "36862e032d30ebeb027ced374a1f69cff82dc5395bc591db9646c1af4445d421",
+    "v140/preposition.py": "4aa4996271d51bfd7c93dc449e41a632423c50c669899cb986ac60881b2af68b",
+    "v142/add.py": "bb36000ed75f64c8ee37eb1aadee196a2f86361de608c04cade66295071032fb"
+  },
+  "hypothesis": "Return-after-a-gap and accessory corrections use different evidence. Each helped on different dates. Apply the V140 licensed case check to V118. Controls use V134 strict or V140 purpose. All underlying changes retain their original magnitude. No clipping or new fitted parameters.",
+  "gate": "Pooled early, D3 with at least 3 parts, D4, late, total, weighted late and total positive vs V109. Check direct contacts and parent V118, and require late stress and temporal gap vs V109. Previously inspected dates and many comparisons.",
+  "sha256": "554c87907d054b01243a655ff4db39792b45490ead226169298bd79bf496f795",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

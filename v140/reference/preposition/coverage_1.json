@@ -1,0 +1,14 @@
+{
+  "purpose": {
+    "rows": 2836,
+    "queries": 1390
+  },
+  "licensed": {
+    "rows": 5062,
+    "queries": 2283
+  },
+  "phrase": {
+    "rows": 2350,
+    "queries": 1187
+  }
+}

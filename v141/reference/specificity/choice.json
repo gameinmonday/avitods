@@ -1,0 +1,11 @@
+{
+  "primary": "short",
+  "anchor": "V109 veto",
+  "morph": "230811f8a0399c5052a66de17dc8823863c79f96276565df523c8cb4be40beb1",
+  "source": "36862e032d30ebeb027ced374a1f69cff82dc5395bc591db9646c1af4445d421",
+  "hypothesis": "In a short query a preposition taking the requested noun can reverse what is for sale. With a long query, attributes and model numbers may instead specify exactly such an accessory.",
+  "rule": "V134 strict only for requests with one or two tokens per original text features. Controls separate one token and three or more tokens. No new magnitude fitting.",
+  "gate": "Early, D3 with 3/5, D4, late, all and shifted late and all positive vs V109. Check actual contacts then stress and embargo. Prior experiments conducted on these dates.",
+  "sha256": "6694f487c91bb2b6bc56ca18aa35ad454640f99b92eefee4044e4d5e57c00202",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

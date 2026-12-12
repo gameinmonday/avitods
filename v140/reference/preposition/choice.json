@@ -1,0 +1,120 @@
+{
+  "primary": "purpose",
+  "anchor": "V109 veto",
+  "preprocessing": "36862e032d30ebeb027ced374a1f69cff82dc5395bc591db9646c1af4445d421",
+  "lexicon": {
+    "pymorphy3": "2.0.6",
+    "russian_dictionary": "417150"
+  },
+  "licensed": {
+    "для": [
+      "gent"
+    ],
+    "из": [
+      "gent"
+    ],
+    "от": [
+      "gent"
+    ],
+    "у": [
+      "gent"
+    ],
+    "без": [
+      "gent"
+    ],
+    "до": [
+      "gent"
+    ],
+    "после": [
+      "gent"
+    ],
+    "вместо": [
+      "gent"
+    ],
+    "к": [
+      "datv"
+    ],
+    "ко": [
+      "datv"
+    ],
+    "по": [
+      "datv",
+      "accs",
+      "loct"
+    ],
+    "под": [
+      "accs",
+      "ablt"
+    ],
+    "на": [
+      "accs",
+      "loct"
+    ],
+    "в": [
+      "accs",
+      "loct"
+    ],
+    "во": [
+      "accs",
+      "loct"
+    ],
+    "про": [
+      "accs"
+    ],
+    "за": [
+      "accs",
+      "ablt"
+    ],
+    "при": [
+      "loct"
+    ],
+    "перед": [
+      "ablt"
+    ],
+    "над": [
+      "ablt"
+    ],
+    "с": [
+      "gent",
+      "accs",
+      "ablt"
+    ],
+    "со": [
+      "gent",
+      "accs",
+      "ablt"
+    ]
+  },
+  "purpose": {
+    "для": [
+      "gent"
+    ],
+    "к": [
+      "datv"
+    ],
+    "ко": [
+      "datv"
+    ],
+    "от": [
+      "gent"
+    ],
+    "без": [
+      "gent"
+    ],
+    "вместо": [
+      "gent"
+    ],
+    "на": [
+      "accs"
+    ],
+    "под": [
+      "accs"
+    ]
+  },
+  "hypothesis": "The Russian preposition must license the observed case, and an intended purpose is more informative than mere location or accompaniment.",
+  "rule": "Filter V134 strict to plausible purpose, source or exclusion mentions with a licensed case. Keep its 0.14 penalty, direct competitor requirement and view guard.",
+  "controls": "Licensed retains every V134 preposition with a matching case. Phrase further restricts purpose to a preceding nominative and agreement of all intervening words with one candidate noun reading.",
+  "gate": "Positive early, D3 with at least three positive folds, D4, all, late and weighted all/late vs V109. Then review direct contacts, stress and temporal gap on reused days.",
+  "sha256": "4aa4996271d51bfd7c93dc449e41a632423c50c669899cb986ac60881b2af68b",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

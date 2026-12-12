@@ -1,0 +1,35 @@
+{
+  "sha256": {
+    "submission-top10.txt": "6dea52f6e16ea70b5bede00a4d5a0f6de60424b55aa576b09a751d6b7be9e861",
+    "submission.csv": "d165208ca0f2d4f26e8a2dc04706b4b3ddeb0a3d7fa088a29a056d7441b3b870",
+    "submission.csv.gz": "709c7f4e08594bac5133d9a7e3163d035dd707c83b00cefdca3431570032ffb9"
+  },
+  "matches_frozen_release": {
+    "submission-top10.txt": true,
+    "submission.csv": true,
+    "submission.csv.gz": true
+  },
+  "mode": "reuse explicit components",
+  "version": 142,
+  "commands": [
+    "python -m v142.export"
+  ],
+  "source_sha256": {
+    "v142/decision.py": "11ce0bb39d33ecff3f2927a26864374e4a30759760d8147e957b6c7fe7bd10d8",
+    "v142/add.py": "bb36000ed75f64c8ee37eb1aadee196a2f86361de608c04cade66295071032fb",
+    "v142/export.py": "a8908320942e1403ac622d37352ce17cc2059ae71abcd2ab258687c1f3ae85d7",
+    "v140/preposition.py": "4aa4996271d51bfd7c93dc449e41a632423c50c669899cb986ac60881b2af68b",
+    "v134/grammar.py": "36862e032d30ebeb027ced374a1f69cff82dc5395bc591db9646c1af4445d421",
+    "v118/decision.py": "01c18a0fce432fdac3f053e4ffb56725bcf513a64e36fafd389d605370dfface",
+    "v118/skip.py": "9cf0e62bf053e94080fa2a41b3a5648d0252f28e27cdd71004b7419051eba8a9",
+    "v118/trajectory.py": "0d8e0677309876a7fa8f1a12ee37c97bd4ee616e88cc0a4bd31c6b5128d7c777",
+    "v118/export.py": "7ad838b111c28ca3c4da256213d392d0d8cb019d9ecbbf8710e7829de8b2ad7c",
+    "v109/decision.py": "73b56ecf1948e75f707c2e91ba2c9540c680b8e59ac38396cdfbc0d530c2f0c0",
+    "v45/reproduce.py": "aa3ef42d9bc69f94074aa8e6f90b9e44b962a27bd18c539769fc661cf7c88f3e",
+    "v108/signals.py": "e88497b5348d5b956cf2ffacca3335ceb1831af1f0f58d3e59505005c5f9d24d",
+    "v108/predict.py": "ffa5d39e204b0f9becb8c23b4bd11c1e3d5e06ee68926dc486c56e04e033c780",
+    "v107/model.py": "55fb16bd87b062d20373c46b2ed5cd222f9a55e637d9c477d1a442a571252e84",
+    "v109/reference/combined/test.pt": "e2e65fa3088cc3a85a84832c5e5974ba428841387eaaa1c53958bad6a644a174"
+  },
+  "score_array_sha256": "8ef7af19374d25ec1628deda93355f232fe9cb1965a108157b75ba6b2d697f7d"
+}

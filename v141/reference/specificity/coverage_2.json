@@ -1,0 +1,14 @@
+{
+  "short": {
+    "rows": 2390,
+    "queries": 1065
+  },
+  "single": {
+    "rows": 867,
+    "queries": 338
+  },
+  "detail": {
+    "rows": 2541,
+    "queries": 1252
+  }
+}

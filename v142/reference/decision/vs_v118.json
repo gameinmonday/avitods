@@ -1,0 +1,35 @@
+{
+  "prior_packed_sha256": "405174c8e2c234be7397e3e300e6e408c6db954dc730d1d40fb3f640f2cfb174",
+  "prior_scores_sha256": "d890e94d0dd25ed5965b17d5391f4247397c87e61bd993cd3533a6a3a992e550",
+  "affected_searches": 2238,
+  "changed_scores": 4669,
+  "by_day": {
+    "8": {
+      "queries": 475,
+      "rows": 969
+    },
+    "9": {
+      "queries": 516,
+      "rows": 1071
+    },
+    "10": {
+      "queries": 395,
+      "rows": 872
+    },
+    "11": {
+      "queries": 469,
+      "rows": 965
+    },
+    "12": {
+      "queries": 383,
+      "rows": 792
+    }
+  },
+  "roles": "99e42d437b7505e30f5ad7f7113e8269bdbf232347016a88af1f7a2af32287cb",
+  "prepositions": "8d0d6aeda7fe9f79bc40a00dae5b851e9ce7e310bc86f85b9c9f2f70ded68fb1",
+  "changed_top1": 15,
+  "changed_top9_positions": 1041,
+  "changed_top10_order": 459,
+  "changed_top10_set": 142,
+  "changed_positions": 1253
+}

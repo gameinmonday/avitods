@@ -1,0 +1,16 @@
+{
+  "selected": "purpose",
+  "sha256": "11ce0bb39d33ecff3f2927a26864374e4a30759760d8147e957b6c7fe7bd10d8",
+  "source_sha256": {
+    "v142/add.py": "bb36000ed75f64c8ee37eb1aadee196a2f86361de608c04cade66295071032fb",
+    "v118/decision.py": "01c18a0fce432fdac3f053e4ffb56725bcf513a64e36fafd389d605370dfface",
+    "v134/grammar.py": "36862e032d30ebeb027ced374a1f69cff82dc5395bc591db9646c1af4445d421",
+    "v140/preposition.py": "4aa4996271d51bfd7c93dc449e41a632423c50c669899cb986ac60881b2af68b"
+  },
+  "prior": "d890e94d0dd25ed5965b17d5391f4247397c87e61bd993cd3533a6a3a992e550",
+  "lexicon": {
+    "pymorphy3": "2.0.6",
+    "russian_dictionary": "417150"
+  },
+  "rule": "Subtract 0.14 from the verified V118 score for a permitted preposition and case in a title, with a direct alternative and no earlier item views. Do not change any other score."
+}
