@@ -1,0 +1,17 @@
+{
+  "focus": {
+    "rows": 1238,
+    "queries": 571,
+    "eligible": 247
+  },
+  "repeat": {
+    "rows": 450,
+    "queries": 259,
+    "eligible": 108
+  },
+  "once": {
+    "rows": 788,
+    "queries": 457,
+    "eligible": 199
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "primary": "focus",
+  "anchor": "V161 repeated",
+  "diagnostic": "671d7000c95f9c4c79f8ff975f783f1c8bbcc814b08eac8a647237f2f99fa511",
+  "development": "D0–D2, return_x_share_peer codes 24 and 14. Multiple views: observed mass 124.35 vs 91.60 expected, positive all days. One view: 115.58 vs 132.12, negative all days. Exploratory diagnostics with many comparisons.",
+  "hypothesis": "When four fifths of all other views are in this category, one viewed item might just be part of a comparison list. Repeated views there suggest a short list.",
+  "rule": "Require 0 < item_views < category_views <= total_views, lag for category present. Among views of other listings require strictly more than 80 percent in category. Add .20 to repeated views, subtract .10 from one view. Separate controls. Uses only one row per listing.",
+  "gate": "Require positive pooled D0–2, D3 with at least three positive parts, D4, all, late, weighted all and late vs V161. Check contacts. Historical dates reused.",
+  "sha256": "8cf1624f02bf2c813d165286a8ae10d53cd131402147c80881d2ff9fd4a6724c",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

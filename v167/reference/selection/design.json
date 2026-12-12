@@ -1,0 +1,19 @@
+{
+  "all": {
+    "n": 31292,
+    "clusters": 17865,
+    "columns": 186,
+    "pairs": 17193,
+    "critical": 4.23992243877639
+  },
+  "late": {
+    "n": 12335,
+    "clusters": 7045,
+    "columns": 186,
+    "pairs": 17191,
+    "critical": 4.218317408311141
+  },
+  "seed": 158031,
+  "replicates": 20000,
+  "scope": "The V158 procedure on all 109 to 163 variants plus 99/1 and V3. Pointwise in window. No adjustment for prior attempts or later trials. Deletion counts are descriptive leverage diagnostics at fixed scores, without retraining."
+}

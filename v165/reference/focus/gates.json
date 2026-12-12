@@ -1,0 +1,44 @@
+{
+  "focus": {
+    "fold_wins": 3,
+    "checks": {
+      "early": true,
+      "3": true,
+      "4": false,
+      "all": true,
+      "late": true,
+      "weighted_all": true,
+      "weighted_late": true,
+      "folds": true
+    },
+    "passed": false
+  },
+  "repeat": {
+    "fold_wins": 2,
+    "checks": {
+      "early": true,
+      "3": true,
+      "4": false,
+      "all": true,
+      "late": false,
+      "weighted_all": true,
+      "weighted_late": false,
+      "folds": false
+    },
+    "passed": false
+  },
+  "once": {
+    "fold_wins": 3,
+    "checks": {
+      "early": true,
+      "3": true,
+      "4": true,
+      "all": true,
+      "late": true,
+      "weighted_all": true,
+      "weighted_late": true,
+      "folds": true
+    },
+    "passed": true
+  }
+}

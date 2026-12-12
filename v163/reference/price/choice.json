@@ -1,0 +1,16 @@
+{
+  "primary": "tier",
+  "anchor": "V150 both",
+  "source": {
+    "v163/early.py": "0e05febd0652e61735b3d0ceb5bb7331b444afbc574b969d2575ca4493b936f8",
+    "v163/prior.py": "a8d8bd6184c4022196235bbfdff36f92946150b608a1e5cb16309ecb555f4d58",
+    "nn.py": "b0b7f3eeafa8e6c0970b63c5165ff1ad6c4601fbcc7c229fa2c07dbf9d86429a"
+  },
+  "train": "Past day(s) only. Last available day of each item. Day 0 unchanged. Days 3 and 4 both receive an estimate fitted on 0–2. No future token counts or target data in price fit.",
+  "hypothesis": "A relatively expensive proposal indicated by title can be appealing both at a discount and at a visibly higher price. Cheap titles near the median can be less appealing.",
+  "development": "Days 1 and 2, V150 softmax on top16. Crossed bins at ±0.35 log points. Offers with high inferred tier and lower actual price exceed predicted mass by 10%, high/high by 5%. Low tier and mid price fall short by 7%.",
+  "rule": "At least 60% of words known 12+ times. Log price and predicted log price vs their slate medians. High/low +.09, high/high +.045, low/mid −.06. Controls isolate discount and premium boosts.",
+  "gate": "Early, D3 with 3/5 parts, D4, late, all, weighted all and late positive. Check direct contact effect, temporal gap and absence of history. Historical dates reused.",
+  "sha256": "7f0278019bbbc4574c093e4ccf72b7a7aeed899b2829b1e53de4d82e94581896",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

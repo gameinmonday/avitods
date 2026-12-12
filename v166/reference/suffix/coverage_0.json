@@ -1,0 +1,17 @@
+{
+  "variant": {
+    "rows": 4182,
+    "queries": 355,
+    "eligible": 114
+  },
+  "number": {
+    "rows": 3800,
+    "queries": 348,
+    "eligible": 110
+  },
+  "conflict": {
+    "rows": 382,
+    "queries": 127,
+    "eligible": 43
+  }
+}

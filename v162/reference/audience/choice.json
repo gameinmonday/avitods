@@ -1,0 +1,21 @@
+{
+  "primary": "selective",
+  "anchor": "V150 both",
+  "lexicon": {
+    "morph": "2.0.6",
+    "dict": "417150"
+  },
+  "source": {
+    "v151/context.py": "4a0d28e156012e22a5fb43dde33cc806cb68dce1d02b542b8fb4304f1f5eadcd",
+    "v162/parse.py": "a9a934626876f11dea92374fb4e2b8f53538f20c3a28cc03f752552408af9232",
+    "v162/probe.py": "4933ddc45a568d5ff3ccb7678517805829af085d2ee83fd9dea909aeedbac0fe",
+    "v34/style.py": "67bcdd77395b1a8f24dd0442c8fc32be0135103d7aeccae8bd2ee8d85a2391ab"
+  },
+  "hypothesis": "Audience has separate age and sex dimensions. Opposite sex is adverse evidence. Exact agreement on both axes may be overrewarded relative to unmarked offers. Ignore bare stage disagreement and protect consistent age to height translation.",
+  "development": "D0-2 only. Target / IDCG mass on unviewed opposite-sex listings with no other conflict was 2.43 versus 7.95 expected under softmax(.55 V150); exact same stage and sex without cross-unit match 1092.54 vs 1204.19. Both residuals negative on each day. Stage alone and approximate size conflicts not reliable.",
+  "rule": "Unviewed listings only. If an explicitly compatible alternative is available, charge .35 for opposite explicit sex. When a neutral alternative exists, charge .10 for redundant explicit agreement on both axes unless cross-unit size matches. Missing or ambiguous forms receive no penalty.",
+  "controls": "Separate the two deductions. Fixed before scoring late dates.",
+  "gate": "Positive early, D3 with 3/5 parts, D4, late, all, weighted late and all vs V150. Nonnegative direct contact effect. Then stress and gap. Historical dates reused.",
+  "sha256": "1b7465e168cba35f84ecd85a28acea33060472848e88924048e448862ee0a5a4",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

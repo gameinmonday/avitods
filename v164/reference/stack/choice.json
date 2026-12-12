@@ -1,0 +1,15 @@
+{
+  "primary": "combined",
+  "anchor": "V161 repeated",
+  "source": {
+    "v161/vintage.py": "d502ddc8fdb6ea90768b41c058c21a9a44eacc4ff96df9ec56751dba3ada1fde",
+    "v162/trial.py": "1b7465e168cba35f84ecd85a28acea33060472848e88924048e448862ee0a5a4",
+    "v162/parse.py": "a9a934626876f11dea92374fb4e2b8f53538f20c3a28cc03f752552408af9232",
+    "v164/context.py": "69cd1f5a240093227f1ee79187492f1d4293a40b61c9c5d0ead43c992c62c02b"
+  },
+  "hypothesis": "Check how often the independent repeat-view and apparel mismatch rules change the same search, and whether more corroboration helps.",
+  "controls": "Only categories 27 and 29, or at least two compatible choices. Prior coefficient and grammar remain unchanged.",
+  "gate": "Require improvement against V161 on early, D3 including 3/5 groups, D4, all, late and weighted all and late. Both V161 and V162 already tested on these dates. Rare ties count as ties.",
+  "sha256": "2ad5cde7bc8f39df5b5b54934398e206ebc9e6ab867a7b59b1b94943b9b9ce20",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

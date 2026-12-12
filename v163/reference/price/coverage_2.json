@@ -1,0 +1,14 @@
+{
+  "tier": {
+    "rows": 140054,
+    "queries": 17682
+  },
+  "bargain": {
+    "rows": 23105,
+    "queries": 11499
+  },
+  "premium": {
+    "rows": 74278,
+    "queries": 16069
+  }
+}

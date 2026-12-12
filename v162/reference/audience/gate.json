@@ -1,0 +1,47 @@
+{
+  "selective": {
+    "criteria": {
+      "early": true,
+      "3": false,
+      "4": false,
+      "late": false,
+      "all": true,
+      "all_weighted": false,
+      "late_weighted": false,
+      "folds": false,
+      "contacts": false
+    },
+    "fold_wins": 1,
+    "passed": false
+  },
+  "conflict": {
+    "criteria": {
+      "early": true,
+      "3": true,
+      "4": true,
+      "late": true,
+      "all": true,
+      "all_weighted": true,
+      "late_weighted": true,
+      "folds": false,
+      "contacts": true
+    },
+    "fold_wins": 1,
+    "passed": false
+  },
+  "redundant": {
+    "criteria": {
+      "early": true,
+      "3": false,
+      "4": false,
+      "late": false,
+      "all": true,
+      "all_weighted": false,
+      "late_weighted": false,
+      "folds": false,
+      "contacts": false
+    },
+    "fold_wins": 1,
+    "passed": false
+  }
+}

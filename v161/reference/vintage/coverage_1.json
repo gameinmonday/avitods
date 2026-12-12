@@ -1,0 +1,17 @@
+{
+  "established": {
+    "rows": 1554,
+    "queries": 893,
+    "eligible": 431
+  },
+  "single": {
+    "rows": 1014,
+    "queries": 719,
+    "eligible": 352
+  },
+  "repeated": {
+    "rows": 540,
+    "queries": 365,
+    "eligible": 175
+  }
+}

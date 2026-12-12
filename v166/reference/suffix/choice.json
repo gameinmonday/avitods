@@ -1,0 +1,15 @@
+{
+  "primary": "variant",
+  "anchor": "V161 repeated",
+  "sources": {
+    "v166/suffix.py": "5e9d972d5b3be5397d022889649e96333b29703739be7a62dc6b7ae7dfbcbf77",
+    "v166/early.py": "871684c890fda4c37746d9be0ea615afdb250541362cc3f923dd893680f40358",
+    "v164/context.py": "69cd1f5a240093227f1ee79187492f1d4293a40b61c9c5d0ead43c992c62c02b"
+  },
+  "hypothesis": "The query specifies one named suffix after a numeric core. If at least one title has that exact pair, a title missing the core, or specifying a conflicting suffix for the same core, may be less relevant.",
+  "development": "Only D0–2 labels via v166.early. The normalized gains for titles without the numeric core were 22.91 vs 33.78 under V161 top-16 softmax, for an incompatible suffix 3.26 vs 6.03. Both below forecast on each of three days. Bare models, partial suffixes, longer suffixes and single-letter CPU and other codes had no consistent evidence for a penalty.",
+  "rule": "Require an exact number and named suffix elsewhere in this slate. Exclude previously viewed items. Apply -.28 for missing number or incompatible suffix. No adjustment for uncertain qualifiers, longer and shorter matching prefixes, or a different unrequested field. Separate controls use the same coefficient. No brand-list or price requirement.",
+  "gate": "Positive D0–2, D3, 3+ of 5 D3 subsets, D4, overall, late, weighted overall and late. Check direct contacts. Historical dates reused.",
+  "sha256": "de71acf85734d9033aeeddbf35897a974244c90602a6806587f112fbe980c6c8",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

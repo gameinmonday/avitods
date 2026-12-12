@@ -1,0 +1,11 @@
+{
+  "primary": "established",
+  "anchor": "V150 both",
+  "diagnostic": "a9d3b60b655bab376666516698130603ddec2ad304a17143287549ba3cfcaab8",
+  "hypothesis": "Personal interest in a listing already long on the market may make its age less of a negative. This measures age at historical interaction, independent of time since the interaction and of neighbouring publication times.",
+  "development": "V150 top 16, D0–D2, estimated item age at last view 90–365 d and over 365 d. Actual normalized mass 131.15/111.96 and 100.92/85.36. Both bins have positive residuals on each of the three days. Exploratory, many diagnostic groups inspected. No later days in the diagnostic.",
+  "rule": "Require a positive item view count and a finite lag. Prior age in hours = 24 * age_days - 3 - lag_hours. Three hours is the observed common lower bound from V49. If prior age is over 90 days add .14. This is approximately half of log(1.17) divided by .56. Controls separate one and multiple views.",
+  "gate": "Require positive early, D3 with at least three positive parts, D4, all, late, weighted all and late vs V150. Review direct contact contribution. Reused historical dates.",
+  "sha256": "d502ddc8fdb6ea90768b41c058c21a9a44eacc4ff96df9ec56751dba3ada1fde",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

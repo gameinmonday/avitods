@@ -1,0 +1,10 @@
+{
+  "selected": "repeated",
+  "sha256": "76e184dbb72aa0c758d2099b12962db7bbd1750ffb496d432acd0b04465c4a5e",
+  "source_sha256": {
+    "v161/vintage.py": "d502ddc8fdb6ea90768b41c058c21a9a44eacc4ff96df9ec56751dba3ada1fde",
+    "v150/decision.py": "9de2483fb6229f6c01f685713076a54b9662fe250f246e7af73bed0b53aa03b1"
+  },
+  "prior": "52fdfde506af8bd9043ef3bc2f1f9b225ec3ceb0f010ce2c3df7231e5428c7c9",
+  "rule": "Add .14 for at least two views of an item whose adjusted age was greater than 90 days at the most recent view."
+}

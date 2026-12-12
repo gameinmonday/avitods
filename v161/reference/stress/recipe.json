@@ -1,0 +1,150 @@
+{
+  "masks": 12,
+  "shares": [
+    0.20311223099972758,
+    0.21298692454372106,
+    0.19160310542086625,
+    0.20794742576954509,
+    0.18435031326614001
+  ],
+  "cutoffs": [
+    0,
+    24,
+    48,
+    72,
+    96
+  ],
+  "models": [
+    "repeated"
+  ],
+  "refs": [
+    "v150",
+    "v146"
+  ],
+  "coefficients": {
+    "3": {
+      "dates": [
+        0,
+        1
+      ],
+      "coefficient": [
+        -0.3,
+        -0.11988432896152341
+      ],
+      "slope": 0.5481933908087229,
+      "effective_penalty": 0.44
+    },
+    "4": {
+      "dates": [
+        0,
+        1,
+        2
+      ],
+      "coefficient": [
+        -0.3,
+        -0.12880419022382097
+      ],
+      "slope": 0.5488742481998768,
+      "effective_penalty": 0.44
+    }
+  },
+  "coverage": {
+    "3": {
+      "cutoffs": {
+        "0": {
+          "rows": 368,
+          "queries": 273,
+          "eligible": 140,
+          "removed_bonuses": 0,
+          "hidden_item_rows": 0
+        },
+        "24": {
+          "rows": 245,
+          "queries": 183,
+          "eligible": 97,
+          "removed_bonuses": 123,
+          "hidden_item_rows": 660
+        },
+        "48": {
+          "rows": 124,
+          "queries": 97,
+          "eligible": 49,
+          "removed_bonuses": 244,
+          "hidden_item_rows": 1507
+        },
+        "72": {
+          "rows": 69,
+          "queries": 57,
+          "eligible": 30,
+          "removed_bonuses": 299,
+          "hidden_item_rows": 1829
+        },
+        "96": {
+          "rows": 45,
+          "queries": 37,
+          "eligible": 17,
+          "removed_bonuses": 323,
+          "hidden_item_rows": 2047
+        }
+      },
+      "passes": 61
+    },
+    "4": {
+      "cutoffs": {
+        "0": {
+          "rows": 423,
+          "queries": 306,
+          "eligible": 150,
+          "removed_bonuses": 0,
+          "hidden_item_rows": 0
+        },
+        "24": {
+          "rows": 307,
+          "queries": 225,
+          "eligible": 105,
+          "removed_bonuses": 116,
+          "hidden_item_rows": 810
+        },
+        "48": {
+          "rows": 198,
+          "queries": 149,
+          "eligible": 67,
+          "removed_bonuses": 225,
+          "hidden_item_rows": 1562
+        },
+        "72": {
+          "rows": 124,
+          "queries": 92,
+          "eligible": 41,
+          "removed_bonuses": 299,
+          "hidden_item_rows": 2093
+        },
+        "96": {
+          "rows": 73,
+          "queries": 63,
+          "eligible": 25,
+          "removed_bonuses": 350,
+          "hidden_item_rows": 2367
+        }
+      },
+      "passes": 61
+    }
+  },
+  "checks": "Independently reconstruct the 24 prior-search masks. Zero hidden item view counts before applying V161 repeated. Check that surviving bonuses use finite lags above the horizon, prior age over 90 days and at least two views. Verify full per-query NDCG, V118 counts, V146 and V150 replicate gains, aggregate scores, direct components and weighted horizons.",
+  "source_sha256": {
+    "v161/stress.py": "c6cea0625ca3eebd995be2cc8d1e63b0b7d2df4dfe5adfb22a052b6628f24572",
+    "v161/vintage.py": "d502ddc8fdb6ea90768b41c058c21a9a44eacc4ff96df9ec56751dba3ada1fde",
+    "v150/stress.py": "ac10a15b9699dfa0ae6fa7f71ffdd9465ec89b8c052891f919eb49dc5c66f814",
+    "v150/intent.py": "ee37ee4be8b3cf38b2e623e95b8902dc829dea52543e748e9d0bcd84ee3a13ed",
+    "v149/opaque.py": "5100f5fb065d8841dac0dda1c90530e24f74d1d5f34de4c41609245e289a6b9e",
+    "v148/rental.py": "f17f7df584bfe154171a64e2477ab8d3776912e926cfcf31bef5373fa1e2feb9",
+    "v146/fit.py": "2677c9cdebc7bcf83ab632b70bf7cd4cf3c6a9974c8506b8fc359cd0a896f888",
+    "v146/stress.py": "0259f515f1d984fe909dcc27d4338cc8b45cecc3875ce6ef3f7bbbb1f8276e1f",
+    "v142/stress.py": "cf6311d79c73bd84a242a2169bdb21edc272ed9e633c3666f607c9d494ed66d0",
+    "v131/stress.py": "9dd30c36eb89ad4662414f1ec04e5c6e0f80437d57e32eb258c95ccc719c4f23",
+    "v126/stress.py": "822bf965ce686f731b566c734fbe0dda310938ab19e3cec44584e81679c33fc9",
+    "v118/stress.py": "ed729cb55e07824836347e8c3bd47d186272c40e678bbae82edd7ea498c954b7",
+    "v109/stress.py": "164689d6f9eab1c68b6cba0d1f8f6c5f578382fc4ee71ebc160ed3b2e1df4ccf"
+  },
+  "peak_mib": 2745.15625
+}

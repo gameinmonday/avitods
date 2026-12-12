@@ -1,0 +1,49 @@
+{
+  "sha256": {
+    "submission-top10.txt": "cac3eb6b386a175722d9d8c69492b87b1b74957a9787d5d95837bfa70915ec41",
+    "submission.csv": "b69c0d108e93e922f69670bb5258601147874de5e1dbc9b45cc5d7b9591479e7",
+    "submission.csv.gz": "d148e780273e59712b4814f9d7040fed8b487e0d7ca8a5e91bf3caf7c922f1bd"
+  },
+  "matches_frozen_release": {
+    "submission-top10.txt": true,
+    "submission.csv": true,
+    "submission.csv.gz": true
+  },
+  "mode": "reuse explicit components",
+  "version": 161,
+  "commands": [
+    "python -m v161.export"
+  ],
+  "source_sha256": {
+    "v161/export.py": "d13dd06467897465ddae51e6ae657d787d4ef7dacadef5060bdd44752b239c9a",
+    "v161/decision.py": "76e184dbb72aa0c758d2099b12962db7bbd1750ffb496d432acd0b04465c4a5e",
+    "v161/vintage.py": "d502ddc8fdb6ea90768b41c058c21a9a44eacc4ff96df9ec56751dba3ada1fde",
+    "v150/decision.py": "9de2483fb6229f6c01f685713076a54b9662fe250f246e7af73bed0b53aa03b1",
+    "v150/export.py": "6b47b72136859edde0ac059f72bfd5e466073f2f2372ab7a304f126c259c4bd2",
+    "v150/intent.py": "ee37ee4be8b3cf38b2e623e95b8902dc829dea52543e748e9d0bcd84ee3a13ed",
+    "v149/opaque.py": "5100f5fb065d8841dac0dda1c90530e24f74d1d5f34de4c41609245e289a6b9e",
+    "v149/reference.py": "82b8589f7be43de52446391b3411ac9a17aedb844ca7c25f6d23b5e63a907b50",
+    "v148/rental.py": "f17f7df584bfe154171a64e2477ab8d3776912e926cfcf31bef5373fa1e2feb9",
+    "v146/decision.py": "ec92abaa93c1f397cf593a571f65215b48c00668f60b3c21fed5cab6c9aae3a4",
+    "v146/fit.py": "2677c9cdebc7bcf83ab632b70bf7cd4cf3c6a9974c8506b8fc359cd0a896f888",
+    "v146/baseline.py": "efdde29cd3468ebc7f7496cb94e049c8b5f0ccf7230553d44831981c44db6726",
+    "v146/export.py": "562db806344fa5e502915950aa7028b9ef1b4f0a538ec4d153f9d7f044ac4fc4",
+    "v146/reference/calibration/fit_test.json": "dbc39b4269d53a9a243bc161825ef9176417d85f456a31c1af2e6451beaa1524",
+    "v142/decision.py": "11ce0bb39d33ecff3f2927a26864374e4a30759760d8147e957b6c7fe7bd10d8",
+    "v142/add.py": "bb36000ed75f64c8ee37eb1aadee196a2f86361de608c04cade66295071032fb",
+    "v142/export.py": "a8908320942e1403ac622d37352ce17cc2059ae71abcd2ab258687c1f3ae85d7",
+    "v140/preposition.py": "4aa4996271d51bfd7c93dc449e41a632423c50c669899cb986ac60881b2af68b",
+    "v134/grammar.py": "36862e032d30ebeb027ced374a1f69cff82dc5395bc591db9646c1af4445d421",
+    "v118/decision.py": "01c18a0fce432fdac3f053e4ffb56725bcf513a64e36fafd389d605370dfface",
+    "v118/skip.py": "9cf0e62bf053e94080fa2a41b3a5648d0252f28e27cdd71004b7419051eba8a9",
+    "v118/trajectory.py": "0d8e0677309876a7fa8f1a12ee37c97bd4ee616e88cc0a4bd31c6b5128d7c777",
+    "v118/export.py": "7ad838b111c28ca3c4da256213d392d0d8cb019d9ecbbf8710e7829de8b2ad7c",
+    "v109/decision.py": "73b56ecf1948e75f707c2e91ba2c9540c680b8e59ac38396cdfbc0d530c2f0c0",
+    "v45/reproduce.py": "7115735fba12ad9864fe596df7e00fcb00b8cf95a8dbd84e15d64c79abfc2ca4",
+    "v108/signals.py": "e88497b5348d5b956cf2ffacca3335ceb1831af1f0f58d3e59505005c5f9d24d",
+    "v108/predict.py": "ffa5d39e204b0f9becb8c23b4bd11c1e3d5e06ee68926dc486c56e04e033c780",
+    "v107/model.py": "55fb16bd87b062d20373c46b2ed5cd222f9a55e637d9c477d1a442a571252e84",
+    "v109/reference/combined/test.pt": "e2e65fa3088cc3a85a84832c5e5974ba428841387eaaa1c53958bad6a644a174"
+  },
+  "score_array_sha256": "9e9659ac8fb81008cd3681366eaa57a10c10e306da2329eaad75ad5b3b277898"
+}

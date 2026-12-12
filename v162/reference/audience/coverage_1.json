@@ -1,0 +1,14 @@
+{
+  "selective": {
+    "rows": 26225,
+    "queries": 1464
+  },
+  "conflict": {
+    "rows": 190,
+    "queries": 155
+  },
+  "redundant": {
+    "rows": 26035,
+    "queries": 1460
+  }
+}
