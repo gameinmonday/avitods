@@ -1,0 +1,20 @@
+{
+  "cheap": {
+    "up": 0,
+    "down": 1196,
+    "slates": 671,
+    "eligible": 236
+  },
+  "minority": {
+    "up": 0,
+    "down": 1745,
+    "slates": 925,
+    "eligible": 325
+  },
+  "intent": {
+    "up": 397,
+    "down": 1196,
+    "slates": 692,
+    "eligible": 241
+  }
+}

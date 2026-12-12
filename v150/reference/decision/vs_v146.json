@@ -1,0 +1,41 @@
+{
+  "prior_packed_sha256": "dd0b8b3fdd5e7a61d5692d3f0a0b9d5cc4452fd774a49d3c0682a0501030e8c7",
+  "prior_scores_sha256": "ff26b9b2186681fdf8b38630fc7c3c5b3a89710f560ae0e3a9956b95bb3ba66c",
+  "affected_searches": 1545,
+  "changed_scores": 3923,
+  "by_day": {
+    "8": {
+      "queries": 338,
+      "rows": 867
+    },
+    "9": {
+      "queries": 333,
+      "rows": 756
+    },
+    "10": {
+      "queries": 257,
+      "rows": 704
+    },
+    "11": {
+      "queries": 352,
+      "rows": 887
+    },
+    "12": {
+      "queries": 265,
+      "rows": 709
+    }
+  },
+  "features": [
+    "391eca2ae463b001f6af276e3a58807a977526034cd6cf08e99841b6aeb385db",
+    "9f90f547ca884712879921ffb4b774b2444f03c7421cb1adacefd198788c9454",
+    "b810d214e04855bdc93fb54d7b9a1395c08c630ddb0cd8bd372be88576470089"
+  ],
+  "rental_up": 451,
+  "rental_down": 1175,
+  "compatibility": 2298,
+  "changed_top1": 26,
+  "changed_top9_positions": 1267,
+  "changed_top10_order": 452,
+  "changed_top10_set": 188,
+  "changed_positions": 1502
+}

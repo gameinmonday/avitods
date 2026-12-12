@@ -1,0 +1,11 @@
+{
+  "primary": "cheap",
+  "anchor": "V142 purpose",
+  "parser": "f17f7df584bfe154171a64e2477ab8d3776912e926cfcf31bef5373fa1e2feb9",
+  "hypothesis": "A low rental fee can mimic an unusually affordable sale price. Use only the query, title, in-slate prices, category and prior item views. No ID or training labels in the rule.",
+  "rule": "A title must offer rental without an explicit sale, buyout, negation or steel-products exception. Exclude business category 116 and previously viewed candidates. Require no explicit rental request, at least 3 ordinary positive-price listings, at most 25% rental-only titles, and a rental price >0 and <=25% of the ordinary median. Subtract .20.",
+  "controls": "Minority omits the price ratio. Intent includes the primary rule, and separately adds .12 for a rental-only title if the query explicitly requests rental and an ordinary positive-price alternative exists.",
+  "gate": "Require positive early, D3 with at least three parts, D4, late, all, weighted late and weighted all against V142 purpose. Inspect contacts and require stress and temporal gap before adoption. Repeated dates.",
+  "sha256": "2701b3b225e2d86843b984829f82e03da011a356cc2abd1dad41fb242b212caa",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

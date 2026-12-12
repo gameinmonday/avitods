@@ -1,0 +1,14 @@
+{
+  "both": {
+    "rows": 2480,
+    "queries": 1100
+  },
+  "rental": {
+    "rows": 793,
+    "queries": 430
+  },
+  "cheap": {
+    "rows": 665,
+    "queries": 417
+  }
+}

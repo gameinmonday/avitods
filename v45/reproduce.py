@@ -1,6 +1,7 @@
-"""Build the V45, V59, V67, V79, V81, V102, V109, V118, V142 or V146 submission from original CSVs and frozen release recipes.
+"""Build the V45, V59, V67, V79, V81, V102, V109, V118, V142, V146 or V150 submission from original CSVs and frozen release recipes.
 
 Examples (from the released repository):
+  python -m v45.reproduce --version 150 --data-dir data --work-dir ../v150-clean
   python -m v45.reproduce --version 146 --data-dir data --work-dir ../v146-clean
   python -m v45.reproduce --version 142 --data-dir data --work-dir ../v142-clean
   python -m v45.reproduce --version 118 --data-dir data --work-dir ../v118-clean
@@ -101,7 +102,7 @@ def render(cmd):
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--version",choices=["45","59","67","79","81","102","109","118","142","146"],default="45",help="Submission recipe to build (default 45).")
+    ap.add_argument("--version",choices=["45","59","67","79","81","102","109","118","142","146","150"],default="45",help="Submission recipe to build (default 45).")
     ap.add_argument("--audit-tiny",action="store_true",help="Also train V6 from scratch and compare forecasts. Export still uses the original V6 checkpoint.")
     ap.add_argument("--source",type=Path,default=ROOT,help="Release Git checkout or extracted release source including v45/reference.")
     ap.add_argument("--data-dir",type=Path,help="Directory with the three original competition inputs. Default: SOURCE/data.")
@@ -117,19 +118,21 @@ def main():
     if not raw["pack_submission.py"].is_file():raw["pack_submission.py"]=src/"data/pack_submission.py"
     components=component_paths(src)
     missing=[str(path) for path in raw.values() if not path.is_file()]
+    number=int(args.version)
     release="v"+args.version
-    outputs={"v45":"catalog/catalog","v59":"rediscovery/affordable","v67":"vote/mean_cutoff","v79":"price_anchor/recent_budget","v81":"window/two_days","v102":"burst/different","v109":"decision/veto","v118":"decision/intermittent","v142":"decision/purpose","v146":"decision/separate"}
+    outputs={"v45":"catalog/catalog","v59":"rediscovery/affordable","v67":"vote/mean_cutoff","v79":"price_anchor/recent_budget","v81":"window/two_days","v102":"burst/different","v109":"decision/veto","v118":"decision/intermittent","v142":"decision/purpose","v146":"decision/separate","v150":"decision/both"}
     reference=release+"/reference/"+outputs[release]+"/export.json"
-    extra=["v58/reference/reach/choice.json","v59/reference/rediscovery/choice.json",reference] if release in ("v59","v67","v79","v81","v102","v109","v118","v142","v146") else []
-    if release in ("v67","v79","v81","v102","v109","v118","v142","v146"):
+    extra=["v58/reference/reach/choice.json","v59/reference/rediscovery/choice.json",reference] if number>=59 else []
+    if number>=67:
         extra.extend(["v67/reference/vote/choice.json","v67/reference/vote/seed67031.pt","v67/reference/vote/seed67049.pt"])
-    if release in ("v79","v81","v102","v109","v118","v142","v146"):extra.append("v79/reference/price_anchor/choice.json")
-    if release in ("v81","v102","v109","v118","v142","v146"):extra.append("v81/reference/window/choice.json")
-    if release in ("v102","v109","v118","v142","v146"):extra.append("v102/reference/burst/choice.json")
-    if release in ("v109","v118","v142","v146"):extra.extend(["v109/reference/combined/test.pt","v109/reference/combined/test.json","v109/reference/decision/choice.json"])
-    if release in ("v118","v142","v146"):extra.extend(["v118/reference/decision/choice.json",*(f"v118/reference/chain/coverage_test{d}.json" for d in range(8,13))])
-    if release=="v146":extra.extend(["v146/reference/decision/choice.json","v146/reference/calibration/fit_test.json","v142/reference/decision/purpose/export.json","v142/reference/decision/vs_v118.json"])
-    if release in ("v142","v146"):extra.extend(["v142/reference/decision/choice.json","v118/reference/decision/intermittent/export.json","v140/reference/preposition/coverage_test.json"])
+    if number>=79:extra.append("v79/reference/price_anchor/choice.json")
+    if number>=81:extra.append("v81/reference/window/choice.json")
+    if number>=102:extra.append("v102/reference/burst/choice.json")
+    if number>=109:extra.extend(["v109/reference/combined/test.pt","v109/reference/combined/test.json","v109/reference/decision/choice.json"])
+    if number>=118:extra.extend(["v118/reference/decision/choice.json",*(f"v118/reference/chain/coverage_test{d}.json" for d in range(8,13))])
+    if number>=150:extra.extend(["v150/reference/decision/choice.json","v146/reference/decision/separate/export.json"])
+    if number>=146:extra.extend(["v146/reference/decision/choice.json","v146/reference/calibration/fit_test.json","v142/reference/decision/purpose/export.json","v142/reference/decision/vs_v118.json"])
+    if number>=142:extra.extend(["v142/reference/decision/choice.json","v118/reference/decision/intermittent/export.json","v140/reference/preposition/coverage_test.json"])
     if not reuse:extra.append("v6/reference/tiny.pt")
     if args.audit_tiny and reuse:ap.error("--audit-tiny requires the full build mode")
     missing.extend(str(src/name) for name in FROZEN+extra if not (src/name).is_file())
@@ -137,20 +140,21 @@ def main():
     if args.navec and (reuse or not args.navec.is_file()):
         ap.error("--navec requires a local file and the full (training) mode")
     pkgs=versions(reuse)
-    if release in ("v142","v146") and reuse:pkgs.update({k:v for k,v in versions(False).items() if k.startswith("pymorphy3")})
+    if number>=142 and reuse:pkgs.update({k:v for k,v in versions(False).items() if k.startswith("pymorphy3")})
     commands=(production(args.audit_tiny) if not reuse else [])+[("-m",release+".export")]
     plan={"mode":"reuse explicit components" if reuse else "train V3, use published V6 weights, build V9 phrase features",
           "commands":list(map(render,commands)),"reference_python":"3.12","current_python":sys.version.split()[0],
           "packages":pkgs,"g++":shutil.which("g++"),"missing_files":missing,
-          "frozen_upper_layers":["V6 tiny.pt","V22 production.pt","V24 fitted coefficients","V27 five routing classifiers"]+(["V67 two additional V6 networks"] if release in ("v67","v79","v81","v102","v109","v118","v142","v146") else []),
+          "frozen_upper_layers":["V6 tiny.pt","V22 production.pt","V24 fitted coefficients","V27 five routing classifiers"]+(["V67 two additional V6 networks"] if number>=67 else []),
           "components_source":str(cache) if reuse else None,
           "destination":str(args.work_dir.resolve()) if args.work_dir else "a new persistent version-specific build directory",
           "external_asset":None if reuse else str(args.navec or "Navec archive via original SHA-256-verified downloader"),
           "component_paths":[str(p) for p in components]}
-    if release in ("v109","v118","v142","v146"):plan["frozen_upper_layers"].append("V109 conditional normalized gain network")
-    if release in ("v118","v142","v146"):plan["frozen_upper_layers"].append("V118 two earlier slates, no new weights")
-    if release=="v146":plan["frozen_upper_layers"].append("V146 regularized coefficients for preposition effects")
-    if release in ("v142","v146"):plan["frozen_upper_layers"].append("V142 preposition, case and intended use")
+    if number>=109:plan["frozen_upper_layers"].append("V109 conditional normalized gain network")
+    if number>=118:plan["frozen_upper_layers"].append("V118 two earlier slates, no new weights")
+    if number>=150:plan["frozen_upper_layers"].append("V150 rental offers and uninflected model compatibility")
+    if number>=146:plan["frozen_upper_layers"].append("V146 regularized coefficients for preposition effects")
+    if number>=142:plan["frozen_upper_layers"].append("V142 preposition, case and intended use")
     print(json.dumps(plan,indent=2,ensure_ascii=False),flush=True)
     if args.plan:return
     errors=[]

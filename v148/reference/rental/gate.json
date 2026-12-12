@@ -1,0 +1,44 @@
+{
+  "cheap": {
+    "fold_wins": 2,
+    "checks": {
+      "early": true,
+      "3": false,
+      "4": true,
+      "late": true,
+      "all": true,
+      "all_shift": true,
+      "late_shift": false,
+      "folds": false
+    },
+    "passed": false
+  },
+  "minority": {
+    "fold_wins": 2,
+    "checks": {
+      "early": false,
+      "3": false,
+      "4": true,
+      "late": true,
+      "all": false,
+      "all_shift": false,
+      "late_shift": false,
+      "folds": false
+    },
+    "passed": false
+  },
+  "intent": {
+    "fold_wins": 2,
+    "checks": {
+      "early": true,
+      "3": true,
+      "4": true,
+      "late": true,
+      "all": true,
+      "all_shift": true,
+      "late_shift": true,
+      "folds": false
+    },
+    "passed": false
+  }
+}

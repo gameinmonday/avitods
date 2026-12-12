@@ -1,0 +1,77 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "top_indices": 287393,
+  "queries_with_changed_top1_vs_v15": 1158,
+  "queries_with_changed_top10_order_vs_v15": 17850,
+  "test_fingerprint": "e67d5baccf816b64fcfcd41adbb07da8ddbd851b570cc7ddff737dcf96ea066c",
+  "csv_sha256": "fb60822655bc1f839c621eb0f067403d038145321449e1336bc2bd7a90519349",
+  "csv_gz_sha256": "ab2d48130d92f7f348fa52be1521e84e0a07d7fdcdbe4cb1ee0c269d5eda1677",
+  "packed_bytes": 262203,
+  "packed_sha256": "1b235dc4030c66915508579acc220751a1923a0763c4c6eada747ec3fc06091a",
+  "v15_packed_sha256": "2a303b51da154dcca94b37bc4a93e14094e16881c75c2db1431546224cf276ac",
+  "identical_to_v15_packed": false,
+  "choice_sha256": "1f6c348993dc7d55900cae1db6ceb83e0d242aaa4a39c2ced43d0ce0159ba095",
+  "accepted": [
+    "both"
+  ],
+  "vs_v15": {
+    "changed_top1": 1158,
+    "changed_top9_positions": 53358,
+    "changed_top10_order": 17850,
+    "changed_top10_set": 8474,
+    "changed_positions": 63694
+  },
+  "vs_blend99": {
+    "changed_top1": 1254,
+    "changed_top9_positions": 57695,
+    "changed_top10_order": 19084,
+    "changed_top10_set": 9241,
+    "changed_positions": 68914
+  },
+  "source": "V146 with V148 rental intent and V149 compatibility for uninflected model names.",
+  "n_changed_scores": 979632,
+  "n_queries_changed": 29368,
+  "score_vector_sha256": "52fdfde506af8bd9043ef3bc2f1f9b225ec3ceb0f010ce2c3df7231e5428c7c9",
+  "vs_v146": {
+    "prior_packed_sha256": "dd0b8b3fdd5e7a61d5692d3f0a0b9d5cc4452fd774a49d3c0682a0501030e8c7",
+    "prior_scores_sha256": "ff26b9b2186681fdf8b38630fc7c3c5b3a89710f560ae0e3a9956b95bb3ba66c",
+    "affected_searches": 1545,
+    "changed_scores": 3923,
+    "by_day": {
+      "8": {
+        "queries": 338,
+        "rows": 867
+      },
+      "9": {
+        "queries": 333,
+        "rows": 756
+      },
+      "10": {
+        "queries": 257,
+        "rows": 704
+      },
+      "11": {
+        "queries": 352,
+        "rows": 887
+      },
+      "12": {
+        "queries": 265,
+        "rows": 709
+      }
+    },
+    "features": [
+      "391eca2ae463b001f6af276e3a58807a977526034cd6cf08e99841b6aeb385db",
+      "9f90f547ca884712879921ffb4b774b2444f03c7421cb1adacefd198788c9454",
+      "b810d214e04855bdc93fb54d7b9a1395c08c630ddb0cd8bd372be88576470089"
+    ],
+    "rental_up": 451,
+    "rental_down": 1175,
+    "compatibility": 2298,
+    "changed_top1": 26,
+    "changed_top9_positions": 1267,
+    "changed_top10_order": 452,
+    "changed_top10_set": 188,
+    "changed_positions": 1502
+  }
+}

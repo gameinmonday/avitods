@@ -1,0 +1,14 @@
+{
+  "selected": "both",
+  "sha256": "9de2483fb6229f6c01f685713076a54b9662fe250f246e7af73bed0b53aa03b1",
+  "source_sha256": {
+    "v150/intent.py": "ee37ee4be8b3cf38b2e623e95b8902dc829dea52543e748e9d0bcd84ee3a13ed",
+    "v149/opaque.py": "5100f5fb065d8841dac0dda1c90530e24f74d1d5f34de4c41609245e289a6b9e",
+    "v149/reference.py": "82b8589f7be43de52446391b3411ac9a17aedb844ca7c25f6d23b5e63a907b50",
+    "v148/rental.py": "f17f7df584bfe154171a64e2477ab8d3776912e926cfcf31bef5373fa1e2feb9",
+    "v146/decision.py": "ec92abaa93c1f397cf593a571f65215b48c00668f60b3c21fed5cab6c9aae3a4",
+    "v134/grammar.py": "36862e032d30ebeb027ced374a1f69cff82dc5395bc591db9646c1af4445d421"
+  },
+  "prior": "ff26b9b2186681fdf8b38630fc7c3c5b3a89710f560ae0e3a9956b95bb3ba66c",
+  "rule": "Apply V149 strong and V148 intent to V146 separate. Use the original text and per-search prices. No user or target IDs as predictors."
+}

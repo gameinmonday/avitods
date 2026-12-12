@@ -1,0 +1,14 @@
+{
+  "model": {
+    "rows": 948,
+    "queries": 377
+  },
+  "all_names": {
+    "rows": 1826,
+    "queries": 837
+  },
+  "strong": {
+    "rows": 1479,
+    "queries": 678
+  }
+}

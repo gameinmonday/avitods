@@ -1,0 +1,14 @@
+{
+  "primary": "both",
+  "anchor": "V146 separate",
+  "source": {
+    "v149/reference.py": "82b8589f7be43de52446391b3411ac9a17aedb844ca7c25f6d23b5e63a907b50",
+    "v148/rental.py": "f17f7df584bfe154171a64e2477ab8d3776912e926cfcf31bef5373fa1e2feb9",
+    "v149/opaque.py": "5100f5fb065d8841dac0dda1c90530e24f74d1d5f34de4c41609245e289a6b9e"
+  },
+  "hypothesis": "A compatibility mention and a rental price can identify different kinds of false positives. Combine V149 strong with V148 intent, testing their incremental value vs V146 after both were observed on these dates.",
+  "rule": "Sum the two original corrections. Compare with V148 intent or cheap alone on top of V146. No new coefficients.",
+  "gate": "Positive early, D3 (3/5 parts), D4, all and late weighted and unweighted vs V146. Require nonnegative direct contacts, temporal and missing history checks. Reused dates.",
+  "sha256": "ee37ee4be8b3cf38b2e623e95b8902dc829dea52543e748e9d0bcd84ee3a13ed",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

@@ -1,0 +1,10 @@
+{
+  "primary": "model",
+  "anchor": "V146 separate",
+  "source": "82b8589f7be43de52446391b3411ac9a17aedb844ca7c25f6d23b5e63a907b50",
+  "hypothesis": "Model names such as PS5 are not represented in the Russian paradigm. A title with an explicit compatibility preposition can describe a different product.",
+  "rule": "Require a nonnumeric product token, no V134 query noun, no explicit preposition in the query, a direct alternative and no prior item view. Penalize compatibility mentions by .30. Primary requires digits in the query. Controls remove that condition or keep strong prepositions only. No weight search.",
+  "gate": "Positive early, D3 including 3/5, D4, late, all, reweighted late and all vs V146. Inspect actions and stress, dates reused.",
+  "sha256": "5100f5fb065d8841dac0dda1c90530e24f74d1d5f34de4c41609245e289a6b9e",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}
