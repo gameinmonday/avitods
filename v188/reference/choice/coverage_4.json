@@ -1,0 +1,14 @@
+{
+  "crowded": {
+    "rows": 7177,
+    "queries": 1864
+  },
+  "price": {
+    "rows": 163951,
+    "queries": 17322
+  },
+  "joint": {
+    "rows": 166352,
+    "queries": 17374
+  }
+}

@@ -1,0 +1,460 @@
+{
+  "experiment": "V183 expensive versus V178 veto with V180 spacing",
+  "train_days": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "test_days": [
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "sources": {
+    "v185/audit.py": "8c5ed65259369c0d35eefbeffbd08c90d2ade0240874590c4c958f57f1b3d914",
+    "v183/duplicate.py": "72c80c27332431f34d6d01480dcaef1a19c109a998e35c8887a4e0d0f3432a47",
+    "v180/context.py": "724ebe6a933e7b74b21e824d27704afb252b53ed420961710c6d86ccad2b182e",
+    "v41/template.py": "fb3878673f9bfe0b2f15877cd3ca2130920d542396e99db8d7b1078c49cd29aa"
+  },
+  "raw_vs_float32_penalty_disagreements": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "test": 0
+  },
+  "raw_test_signatures_reproduced": true,
+  "method": "Exact Shapley split of the full within-query gain among active families, including all subsets. Direct recomputation for individual signature removal and whole price filters. No output contains signatures, titles, search IDs or item IDs.",
+  "flags": [
+    "missing",
+    "nonpositive",
+    "one",
+    "two_to_ten",
+    "eleven_to_100",
+    "over_100"
+  ],
+  "extreme": "Missing or minimum <=10, maximum >=100M, or max > 100*min within family.",
+  "signatures": {
+    "0": {
+      "eligible_queries": 6577,
+      "active_families": 1410,
+      "unique_signatures": 981,
+      "max_occurrences": 18,
+      "max_active_groups_per_query": 8,
+      "occurrences": {
+        "n": 981,
+        "top1": 0.01276595744680851,
+        "top5": 0.03333333333333333,
+        "top10": 0.05460992907801418,
+        "top20": 0.09007092198581562,
+        "effective_n": 638.439306358381
+      },
+      "positive_net": {
+        "n": 85,
+        "top1": 0.06929420605665851,
+        "top5": 0.3054431487478926,
+        "top10": 0.4937353946662905,
+        "top20": 0.703033615935577,
+        "effective_n": 30.10090907583082
+      },
+      "negative_net": {
+        "n": 53,
+        "top1": 0.0833952018518178,
+        "top5": 0.39346602019366855,
+        "top10": 0.6019964240891581,
+        "top20": 0.8361986073303913,
+        "effective_n": 21.157735460428796
+      },
+      "absolute_net": {
+        "n": 138,
+        "top1": 0.03809011357301464,
+        "top5": 0.18362589642976157,
+        "top10": 0.35025155971592037,
+        "top20": 0.5462891922913837,
+        "effective_n": 50.85288148871869
+      },
+      "absolute_contribution": {
+        "n": 138,
+        "top1": 0.03650304512972963,
+        "top5": 0.17789324851310173,
+        "top10": 0.33772442337393993,
+        "top20": 0.5255939222482415,
+        "effective_n": 53.27209921426086
+      },
+      "positive_mass": 0.0006840956362711718,
+      "negative_mass": -0.0005751513013288628,
+      "min_delta_after_single_signature_removal": 5.426935979495339e-05,
+      "max_delta_after_single_signature_removal": 0.0001569091938119652,
+      "signatures_reversing_gain": 0
+    },
+    "1": {
+      "eligible_queries": 6422,
+      "active_families": 1326,
+      "unique_signatures": 879,
+      "max_occurrences": 18,
+      "max_active_groups_per_query": 7,
+      "occurrences": {
+        "n": 879,
+        "top1": 0.013574660633484163,
+        "top5": 0.05429864253393665,
+        "top10": 0.0889894419306184,
+        "top20": 0.13499245852187028,
+        "effective_n": 458.8402922755737
+      },
+      "positive_net": {
+        "n": 67,
+        "top1": 0.09299220307624133,
+        "top5": 0.4067645531814283,
+        "top10": 0.5785717042456779,
+        "top20": 0.7505658868057555,
+        "effective_n": 21.96287709866816
+      },
+      "negative_net": {
+        "n": 43,
+        "top1": 0.11131823418994598,
+        "top5": 0.43119949387809803,
+        "top10": 0.6243103989862316,
+        "top20": 0.8605335908467515,
+        "effective_n": 18.604132522129643
+      },
+      "absolute_net": {
+        "n": 110,
+        "top1": 0.05178820423097817,
+        "top5": 0.25070722860691635,
+        "top10": 0.4181323376992074,
+        "top20": 0.5998505619433337,
+        "effective_n": 40.559841645753934
+      },
+      "absolute_contribution": {
+        "n": 110,
+        "top1": 0.07069187409751167,
+        "top5": 0.25436926460694365,
+        "top10": 0.4527386475541499,
+        "top20": 0.6420965208599094,
+        "effective_n": 36.23742112041424
+      },
+      "positive_mass": 0.0004840368339593923,
+      "negative_mass": -0.0004210882882082077,
+      "min_delta_after_single_signature_removal": 1.3826017444468724e-05,
+      "max_delta_after_single_signature_removal": 0.00010982335043258925,
+      "signatures_reversing_gain": 0
+    },
+    "2": {
+      "eligible_queries": 5958,
+      "active_families": 1193,
+      "unique_signatures": 827,
+      "max_occurrences": 25,
+      "max_active_groups_per_query": 5,
+      "occurrences": {
+        "n": 827,
+        "top1": 0.020955574182732608,
+        "top5": 0.0595138306789606,
+        "top10": 0.08801341156747694,
+        "top20": 0.1332774518021794,
+        "effective_n": 415.78995033596226
+      },
+      "positive_net": {
+        "n": 58,
+        "top1": 0.10632729859125925,
+        "top5": 0.4011632677648338,
+        "top10": 0.6044661196475111,
+        "top20": 0.8239444053750605,
+        "effective_n": 20.62185007422585
+      },
+      "negative_net": {
+        "n": 23,
+        "top1": 0.19361327756848956,
+        "top5": 0.7477973718450734,
+        "top10": 0.9374049263457706,
+        "top20": 0.9935662724721478,
+        "effective_n": 7.868016019045582
+      },
+      "absolute_net": {
+        "n": 81,
+        "top1": 0.06863485107227643,
+        "top5": 0.3007643000259122,
+        "top10": 0.5240431673714258,
+        "top20": 0.7540810929217763,
+        "effective_n": 27.64154958974904
+      },
+      "absolute_contribution": {
+        "n": 81,
+        "top1": 0.06783342635284667,
+        "top5": 0.28771209606404685,
+        "top10": 0.5184638294232574,
+        "top20": 0.7698599989238978,
+        "effective_n": 27.781691621125947
+      },
+      "positive_mass": 0.0005825909793054308,
+      "negative_mass": -0.00031994357923758557,
+      "min_delta_after_single_signature_removal": 0.00020070207505466263,
+      "max_delta_after_single_signature_removal": 0.000324592725081028,
+      "signatures_reversing_gain": 0
+    },
+    "3": {
+      "eligible_queries": 5938,
+      "active_families": 1191,
+      "unique_signatures": 841,
+      "max_occurrences": 16,
+      "max_active_groups_per_query": 8,
+      "occurrences": {
+        "n": 841,
+        "top1": 0.01343408900083963,
+        "top5": 0.0436607892527288,
+        "top10": 0.06968933669185559,
+        "top20": 0.10999160369437447,
+        "effective_n": 519.0197585071348
+      },
+      "positive_net": {
+        "n": 37,
+        "top1": 0.12250242594092786,
+        "top5": 0.46891813472173205,
+        "top10": 0.7564108898868018,
+        "top20": 0.9300214576991938,
+        "effective_n": 14.919234603320671
+      },
+      "negative_net": {
+        "n": 38,
+        "top1": 0.10934228204936687,
+        "top5": 0.4646884926885919,
+        "top10": 0.6820826022356643,
+        "top20": 0.889977104427276,
+        "effective_n": 16.693989319053856
+      },
+      "absolute_net": {
+        "n": 75,
+        "top1": 0.06602025691218533,
+        "top5": 0.2569331346988388,
+        "top10": 0.4778789618295606,
+        "top20": 0.7270766425519788,
+        "effective_n": 31.053857667610377
+      },
+      "absolute_contribution": {
+        "n": 75,
+        "top1": 0.06436936478862401,
+        "top5": 0.25050830528745943,
+        "top10": 0.4659291959395332,
+        "top20": 0.7131092033894768,
+        "effective_n": 32.1144137586997
+      },
+      "positive_mass": 0.0005679217870597665,
+      "negative_mass": -0.0004858729104081196,
+      "min_delta_after_single_signature_removal": 1.2477079992118592e-05,
+      "max_delta_after_single_signature_removal": 0.0001351753294616384,
+      "signatures_reversing_gain": 0
+    },
+    "4": {
+      "eligible_queries": 6397,
+      "active_families": 1435,
+      "unique_signatures": 919,
+      "max_occurrences": 27,
+      "max_active_groups_per_query": 7,
+      "occurrences": {
+        "n": 919,
+        "top1": 0.018815331010452963,
+        "top5": 0.05783972125435541,
+        "top10": 0.09268292682926828,
+        "top20": 0.14982578397212543,
+        "effective_n": 408.00970873786395
+      },
+      "positive_net": {
+        "n": 60,
+        "top1": 0.09001807252929031,
+        "top5": 0.42104981673488173,
+        "top10": 0.6342398982667897,
+        "top20": 0.8175095547046494,
+        "effective_n": 20.18251158100479
+      },
+      "negative_net": {
+        "n": 45,
+        "top1": 0.11569993841807566,
+        "top5": 0.43804325162029867,
+        "top10": 0.6358383749457717,
+        "top20": 0.8665212667371891,
+        "effective_n": 17.684505148150777
+      },
+      "absolute_net": {
+        "n": 105,
+        "top1": 0.05103176039207122,
+        "top5": 0.24904836895721955,
+        "top10": 0.43483360705876417,
+        "top20": 0.6349321893701189,
+        "effective_n": 37.69276803290445
+      },
+      "absolute_contribution": {
+        "n": 105,
+        "top1": 0.049931303739479675,
+        "top5": 0.24367785200208378,
+        "top10": 0.4254567889364456,
+        "top20": 0.6212404149463344,
+        "effective_n": 38.98029527093303
+      },
+      "positive_mass": 0.0005323885275408628,
+      "negative_mass": -0.0004067244624429491,
+      "min_delta_after_single_signature_removal": 7.773947601197823e-05,
+      "max_delta_after_single_signature_removal": 0.00017272206035568783,
+      "signatures_reversing_gain": 0
+    },
+    "early": {
+      "eligible_queries": 18957,
+      "active_families": 3929,
+      "unique_signatures": 2476,
+      "max_occurrences": 29,
+      "max_active_groups_per_query": 8,
+      "occurrences": {
+        "n": 2476,
+        "top1": 0.007381012980402138,
+        "top5": 0.03105115805548486,
+        "top10": 0.055230338508526336,
+        "top20": 0.08017307202850599,
+        "effective_n": 1130.5046503112412
+      },
+      "positive_net": {
+        "n": 204,
+        "top1": 0.03454169269685195,
+        "top5": 0.14623069391688912,
+        "top10": 0.27953145228219356,
+        "top20": 0.4435582590844755,
+        "effective_n": 70.92400226981685
+      },
+      "negative_net": {
+        "n": 116,
+        "top1": 0.0461387392153347,
+        "top5": 0.19847446831697946,
+        "top10": 0.3791594025113335,
+        "top20": 0.5893760626273941,
+        "effective_n": 44.47423307884086
+      },
+      "absolute_net": {
+        "n": 320,
+        "top1": 0.01975336662960472,
+        "top5": 0.08918957687704272,
+        "top10": 0.16859780770001456,
+        "top20": 0.32218514115408475,
+        "effective_n": 114.51543049762513
+      },
+      "absolute_contribution": {
+        "n": 320,
+        "top1": 0.028023707248247227,
+        "top5": 0.10382392119837851,
+        "top10": 0.17836681304205415,
+        "top20": 0.3150109951086255,
+        "effective_n": 109.65768922186858
+      },
+      "positive_mass": 0.0005636322161674824,
+      "negative_mass": -0.0004219623495570537,
+      "min_delta_after_single_signature_removal": 0.00012220105580552584,
+      "max_delta_after_single_signature_removal": 0.00016113867741533147,
+      "signatures_reversing_gain": 0
+    },
+    "late": {
+      "eligible_queries": 12335,
+      "active_families": 2626,
+      "unique_signatures": 1683,
+      "max_occurrences": 43,
+      "max_active_groups_per_query": 8,
+      "occurrences": {
+        "n": 1683,
+        "top1": 0.016374714394516376,
+        "top5": 0.045316070068545315,
+        "top10": 0.06778370144706777,
+        "top20": 0.10472201066260473,
+        "effective_n": 690.277877877878
+      },
+      "positive_net": {
+        "n": 96,
+        "top1": 0.061048336592082815,
+        "top5": 0.2394265310587605,
+        "top10": 0.4530090364854309,
+        "top20": 0.6961499136523905,
+        "effective_n": 34.25453077447031
+      },
+      "negative_net": {
+        "n": 83,
+        "top1": 0.057608909774513724,
+        "top5": 0.2709453009453712,
+        "top10": 0.46296178960392154,
+        "top20": 0.6614751083121976,
+        "effective_n": 34.05504098425926
+      },
+      "absolute_net": {
+        "n": 179,
+        "top1": 0.03374307170329297,
+        "top5": 0.13389464060592024,
+        "top10": 0.25352402181388667,
+        "top20": 0.4678478476056765,
+        "effective_n": 67.59888538372279
+      },
+      "absolute_contribution": {
+        "n": 179,
+        "top1": 0.032897201020190454,
+        "top5": 0.13053817228824652,
+        "top10": 0.24716868643125517,
+        "top20": 0.4561198466127013,
+        "effective_n": 70.0663790137005
+      },
+      "positive_mass": 0.0005486058360979796,
+      "negative_mass": -0.0004439378787417709,
+      "min_delta_after_single_signature_removal": 7.117648361771823e-05,
+      "max_delta_after_single_signature_removal": 0.0001302427345581324,
+      "signatures_reversing_gain": 0
+    },
+    "all": {
+      "eligible_queries": 31292,
+      "active_families": 6555,
+      "unique_signatures": 3913,
+      "max_occurrences": 63,
+      "max_active_groups_per_query": 8,
+      "occurrences": {
+        "n": 3913,
+        "top1": 0.009610983981693364,
+        "top5": 0.03188405797101449,
+        "top10": 0.050190694126620895,
+        "top20": 0.07383676582761252,
+        "effective_n": 1371.7723398141954
+      },
+      "positive_net": {
+        "n": 296,
+        "top1": 0.023683245159413245,
+        "top5": 0.09766571227331301,
+        "top10": 0.18245562443221336,
+        "top20": 0.3469651724319968,
+        "effective_n": 103.17446293996379
+      },
+      "negative_net": {
+        "n": 195,
+        "top1": 0.027406082150156677,
+        "top5": 0.11896431141954524,
+        "top10": 0.2280668714380738,
+        "top20": 0.4212108917189223,
+        "effective_n": 78.11082054783431
+      },
+      "absolute_net": {
+        "n": 491,
+        "top1": 0.013365093869779994,
+        "top5": 0.05765699617615641,
+        "top10": 0.10694493759775,
+        "top20": 0.20232721483072102,
+        "effective_n": 181.26824757691494
+      },
+      "absolute_contribution": {
+        "n": 491,
+        "top1": 0.01767105608630042,
+        "top5": 0.06676456687570818,
+        "top10": 0.11607888827390195,
+        "top20": 0.20493487362179924,
+        "effective_n": 178.9764926781011
+      },
+      "positive_mass": 0.0005574409639555034,
+      "negative_mass": -0.00043035688766371224,
+      "min_delta_after_single_signature_removal": 0.00011388206528053336,
+      "max_delta_after_single_signature_removal": 0.00013887847250898864,
+      "signatures_reversing_gain": 0
+    }
+  }
+}

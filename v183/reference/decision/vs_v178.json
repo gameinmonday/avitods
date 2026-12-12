@@ -1,0 +1,35 @@
+{
+  "prior_packed_sha256": "36f0ec687bc60007dd869ac3cf2fe24d66291658593ce903e1bc073e10055a78",
+  "prior_scores_sha256": "721c95c53de2392a2f244d1317a9033a7fb98c5daa4675ae9de413da99442b24",
+  "affected_searches": 4014,
+  "changed_scores": 25586,
+  "by_day": {
+    "8": {
+      "queries": 827,
+      "rows": 5024
+    },
+    "9": {
+      "queries": 801,
+      "rows": 4642
+    },
+    "10": {
+      "queries": 856,
+      "rows": 5574
+    },
+    "11": {
+      "queries": 884,
+      "rows": 6752
+    },
+    "12": {
+      "queries": 646,
+      "rows": 3594
+    }
+  },
+  "uniform_rows": 8056,
+  "above_min_rows": 17140,
+  "changed_top1": 52,
+  "changed_top9_positions": 4549,
+  "changed_top10_order": 1681,
+  "changed_top10_set": 661,
+  "changed_positions": 5421
+}

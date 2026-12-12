@@ -1,0 +1,13 @@
+{
+  "primary": "elapsed",
+  "anchor": "V183 expensive",
+  "sources": {
+    "v186/context.py": "58aa42b7893607f1f498512cd7c38cac4b99cd138a6bf571da490d771cf75296",
+    "v189/rhythm.py": "2cada69fc23d20416720d6b6a39b52fc24f25004595a0af5161d9c9b61073a0b"
+  },
+  "study": "D0–2 score residuals negative for the daily sine component at 2 to 30 days and the pooled group 2+ days, negative for the relative daily phase of older items. Absolute values of z around 2, exploratory. Relative phase uses the circular mean of all other publication ages within one slate. Offset of three hours is a proxy as in V49.",
+  "terms": "Unseen items only, 8+ candidates. Subtract .025 times the sine of the elapsed age over two days. Controls use the relative phase for age above 30 days, or elapsed phase with .04 only between 2 and 30 days.",
+  "gate": "Positive early, D3 with 3/5 parts, D4, late, overall, weighted late and all vs V183. Check direct contacts, time gap and missing histories before adoption.",
+  "sha256": "af4be05b13593b565719a8cf587a9247715b228ac90ccb5d1903d8c136b0e1a1",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

@@ -1,0 +1,17 @@
+{
+  "primary": "measure",
+  "anchor": "V183 expensive",
+  "sources": {
+    "v187/units.py": "aa60fb3a638c9402e81bace02fecfab8053e56f53781ff312a02985623c937d8",
+    "v187/early.py": "70c097b0ce638e8c21bc5093ebd80a955de366d13161073fff6cf50b49dc96c0",
+    "v183/duplicate.py": "72c80c27332431f34d6d01480dcaef1a19c109a998e35c8887a4e0d0f3432a47",
+    "v186/context.py": "58aa42b7893607f1f498512cd7c38cac4b99cd138a6bf571da490d771cf75296"
+  },
+  "hypothesis": "Equivalent product titles may differ only in word order or unit spelling. Group them without erasing the quantities. Test the existing V183 high-price penalty only on new rows.",
+  "development": "D0–2 only. Equal-price triples after unit normalization: 83 rows among top 16 with 0.61 gain vs 0.88 expected. Above-minimum rows in pairs or larger families: 233.29 vs 264.80, negative on each early day for both sizes. Same direction for reordered tokens and for a looser signature.",
+  "rule": "At least three normalized tokens, two lexical. Require two or more different raw ordered token sequences with identical token multisets after unit conversion. Subtract 0.10 from unseen positive prices above family minimum, only when the V183 penalty is zero.",
+  "controls": "reordered uses sorted words before unit conversion. stems also removes selected common words and shortens Russian words of at least seven letters to six.",
+  "gate": "Positive early, D3 and three of its parts, D4, late, all and weighted late and all vs V183. Check direct contact utility separately. Reused dates.",
+  "sha256": "359fdb7bf16e123afb5dc37cc1bce3b4ba388ead60611de426894cbc503e7326",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

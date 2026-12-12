@@ -1,0 +1,15 @@
+{
+  "primary": "crowded",
+  "anchor": "V183 expensive",
+  "sources": {
+    "v188/peers.cpp": "769abeeb12a7206a4eec7dc043af1abd7ca0335ae05975a8267c06d271ee4e61",
+    "v188/early.py": "638e7a7b14dcae64acd55f6116f012fe74ec286990f208b6aeb6dbf8ffe8e3d3",
+    "v186/context.py": "58aa42b7893607f1f498512cd7c38cac4b99cd138a6bf571da490d771cf75296"
+  },
+  "diagnostic": "D0–2 only. All within-slate pairs of V183 top 16 with exactly one active endpoint. Pair logit controls V183 score, log pCTR, log age, log price and prior item view. Weight by action / IDCG divided by number of inactive controls. Each feature examined by the likelihood score and curvature. Rules rounded from exploratory early results, so early results are in-sample development.",
+  "support": "Unseen positive-price items. Require a positive-price competitor in that slate and min/max pCTR >=.80 with both pCTR positive. Exclude V41 exact long-title matches. Content is V31 unique non-query modifiers. Require equal nonempty sets, containment with at least two common words, or at least two shared words covering half of each set.",
+  "rule": "Crowded subtracts .35 in presence of at least two matching offers at the same price. Price adds .09 for any dearer offer and subtracts .13 when at least two non-nested matching offers are cheaper. Joint sums both. Coefficients fixed before D3 and D4.",
+  "gate": "Positive early, D3 with at least three winning folds, D4, all, late and weighted all/late over V183. Review direct contacts, history masks and temporal gap before any release. Historical dates reused.",
+  "sha256": "ff76955207d886031621c680695df8e8f8a9f0ae87eef15277a61fc470623d31",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

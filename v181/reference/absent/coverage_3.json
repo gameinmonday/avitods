@@ -1,0 +1,27 @@
+{
+  "fit_days": [
+    0,
+    1,
+    2
+  ],
+  "links": 4540,
+  "sources": 692,
+  "groups": 374,
+  "pairs": 22590,
+  "shared": 3744,
+  "absent": {
+    "rows": 8839,
+    "slates": 266,
+    "top10": 132
+  },
+  "exact": {
+    "rows": 3004,
+    "slates": 266,
+    "top10": 78
+  },
+  "context": {
+    "rows": 12495,
+    "slates": 374,
+    "top10": 177
+  }
+}

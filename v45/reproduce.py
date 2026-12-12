@@ -1,6 +1,7 @@
-"""Build the V45, V59, V67, V79, V81, V102, V109, V118, V142, V146, V150, V161, V171 or V178 submission from original CSVs and frozen release recipes.
+"""Build the V45, V59, V67, V79, V81, V102, V109, V118, V142, V146, V150, V161, V171, V178 or V183 submission from original CSVs and frozen release recipes.
 
 Examples (from the released repository):
+  python -m v45.reproduce --version 183 --data-dir data --work-dir ../v183-clean
   python -m v45.reproduce --version 178 --data-dir data --work-dir ../v178-clean
   python -m v45.reproduce --version 171 --data-dir data --work-dir ../v171-clean
   python -m v45.reproduce --version 161 --data-dir data --work-dir ../v161-clean
@@ -105,7 +106,7 @@ def render(cmd):
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--version",choices=["45","59","67","79","81","102","109","118","142","146","150","161","171","178"],default="45",help="Submission recipe to build (default 45).")
+    ap.add_argument("--version",choices=["45","59","67","79","81","102","109","118","142","146","150","161","171","178","183"],default="45",help="Submission recipe to build (default 45).")
     ap.add_argument("--audit-tiny",action="store_true",help="Also train V6 from scratch and compare forecasts. Export still uses the original V6 checkpoint.")
     ap.add_argument("--source",type=Path,default=ROOT,help="Release Git checkout or extracted release source including v45/reference.")
     ap.add_argument("--data-dir",type=Path,help="Directory with the three original competition inputs. Default: SOURCE/data.")
@@ -123,7 +124,7 @@ def main():
     missing=[str(path) for path in raw.values() if not path.is_file()]
     number=int(args.version)
     release="v"+args.version
-    outputs={"v45":"catalog/catalog","v59":"rediscovery/affordable","v67":"vote/mean_cutoff","v79":"price_anchor/recent_budget","v81":"window/two_days","v102":"burst/different","v109":"decision/veto","v118":"decision/intermittent","v142":"decision/purpose","v146":"decision/separate","v150":"decision/both","v161":"decision/repeated","v171":"decision/specific","v178":"decision/veto"}
+    outputs={"v45":"catalog/catalog","v59":"rediscovery/affordable","v67":"vote/mean_cutoff","v79":"price_anchor/recent_budget","v81":"window/two_days","v102":"burst/different","v109":"decision/veto","v118":"decision/intermittent","v142":"decision/purpose","v146":"decision/separate","v150":"decision/both","v161":"decision/repeated","v171":"decision/specific","v178":"decision/veto","v183":"decision/expensive"}
     reference=release+"/reference/"+outputs[release]+"/export.json"
     extra=["v58/reference/reach/choice.json","v59/reference/rediscovery/choice.json",reference] if number>=59 else []
     if number>=67:
@@ -133,6 +134,7 @@ def main():
     if number>=102:extra.append("v102/reference/burst/choice.json")
     if number>=109:extra.extend(["v109/reference/combined/test.pt","v109/reference/combined/test.json","v109/reference/decision/choice.json"])
     if number>=118:extra.extend(["v118/reference/decision/choice.json",*(f"v118/reference/chain/coverage_test{d}.json" for d in range(8,13))])
+    if number>=183:extra.extend(["v183/reference/decision/choice.json","v178/reference/decision/veto/export.json"])
     if number>=178:extra.extend(["v178/reference/decision/choice.json","v171/reference/decision/specific/export.json"])
     if number>=171:extra.extend(["v171/reference/decision/choice.json","v168/reference/learn/weights.json","v161/reference/decision/repeated/export.json"])
     if number>=161:extra.extend(["v161/reference/decision/choice.json","v150/reference/decision/both/export.json"])
@@ -158,6 +160,7 @@ def main():
           "component_paths":[str(p) for p in components]}
     if number>=109:plan["frozen_upper_layers"].append("V109 conditional normalized gain network")
     if number>=118:plan["frozen_upper_layers"].append("V118 two earlier slates, no new weights")
+    if number>=183:plan["frozen_upper_layers"].append("V183 discount for duplicate long titles at common or above-minimum prices")
     if number>=178:plan["frozen_upper_layers"].append("V178 winner preservation and V6 membership vote")
     if number>=171:plan["frozen_upper_layers"].append("V171 contrast of learned pair affinity against control items")
     if number>=161:plan["frozen_upper_layers"].append("V161 prior views on already old listings")

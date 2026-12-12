@@ -1,0 +1,14 @@
+{
+  "measure": {
+    "rows": 9036,
+    "queries": 3359
+  },
+  "reordered": {
+    "rows": 8525,
+    "queries": 3155
+  },
+  "stems": {
+    "rows": 16348,
+    "queries": 5326
+  }
+}

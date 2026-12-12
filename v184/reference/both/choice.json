@@ -1,0 +1,14 @@
+{
+  "primary": "veto",
+  "anchor": "V178 veto",
+  "sources": {
+    "v180/context.py": "724ebe6a933e7b74b21e824d27704afb252b53ed420961710c6d86ccad2b182e",
+    "v183/duplicate.py": "72c80c27332431f34d6d01480dcaef1a19c109a998e35c8887a4e0d0f3432a47",
+    "v178/edge.py": "2ec76e0463d6f76f5097f1d4a11a666f3e5fafc5c4688943dfd2d888d597e7e9"
+  },
+  "motivation": "Expensive in V183 is the only candidate with a gain on all five days, but displaces two contacts from the top ten on the pooled sample. Re-use the V178 vote for the new adjustment as well.",
+  "rule": "After V178, use V183 expensive for in-set order. A change of membership requires at least one network anticipating no loss in summed contact probability. The stricter controls require two or three votes.",
+  "gate": "Positive early, D3 with 3 parts, D4, late, all, weighted all and late vs V178. Inspect direct contact utility, gap and stress. Dates reused.",
+  "sha256": "3a03d127070e599889ab847858e4c2320d0aafbeb77c10ae2a7b434e8a2e4940",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

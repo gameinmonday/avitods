@@ -1,0 +1,17 @@
+{
+  "experimental": true,
+  "model": "stems",
+  "rows": 979632,
+  "queries": 29368,
+  "top_indices": 287393,
+  "bytes": 262179,
+  "packed_sha256": "2c89292025355d9ee525cfb4fc0657448b394af62cd3abd4cbd23db951227108",
+  "prior_scores_sha256": "010ec9aabc0a95a0d15bbd4692f9a651adf802cbb41a42ff7277ee6617f0aea0",
+  "vs_v183": {
+    "changed_top1": 128,
+    "changed_top9_positions": 7885,
+    "changed_top10_order": 3280,
+    "changed_top10_set": 860,
+    "changed_positions": 9228
+  }
+}

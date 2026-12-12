@@ -1,0 +1,14 @@
+{
+  "primary": "copies",
+  "anchor": "V178 veto",
+  "sources": {
+    "v41/template.py": "fb3878673f9bfe0b2f15877cd3ca2130920d542396e99db8d7b1078c49cd29aa",
+    "v180/context.py": "724ebe6a933e7b74b21e824d27704afb252b53ed420961710c6d86ccad2b182e",
+    "v183/early.py": "dd7a7f0ba29beea9e6ab4be37f1a7719393f3e456861277792e10868331fa145"
+  },
+  "development": "Only D0–2. For three or more same exact title rows at one common price, unviewed normalized gain among the top 16 under V178 was 15.51 vs 37.71 expected. For above-minimum offers in this family it was 252.64 vs 284.68, and for offers excluding the freshest 297.96 vs 328.14. All three effects negative on each early day. Exploratory comparisons.",
+  "rule": "Unseen rows. V41 exact normalized long titles with at least 3 occurrences in this slate. If the entire family is quoted at the same price, reduce by .40. Controls add a penalty of .10 on rows above the minimum with varied prices, or spare the newest item at a common price.",
+  "gate": "Early, D3 with 3/5 groups, D4, late, all, weighted late/all vs V178 positive. Check contact contribution, partial history and gap. Historical dates reused.",
+  "sha256": "72c80c27332431f34d6d01480dcaef1a19c109a998e35c8887a4e0d0f3432a47",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

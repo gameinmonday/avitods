@@ -1,0 +1,13 @@
+{
+  "primary": "average",
+  "anchor": "V178 veto",
+  "sources": {
+    "v172/seeds.py": "0cf980ddc4763d58b7756911b850859a0c504e0538b177a4b7fdba9313abd767",
+    "v178/edge.py": "2ec76e0463d6f76f5097f1d4a11a666f3e5fafc5c4688943dfd2d888d597e7e9",
+    "v180/context.py": "724ebe6a933e7b74b21e824d27704afb252b53ed420961710c6d86ccad2b182e"
+  },
+  "hypothesis": "Averaging retrieval contrasts can reduce initialization sensitivity of proposed moves. Review replacements after aggregation with the V178 veto. Original three V172 branches without additional tuning.",
+  "gate": "Require improvement on both early and late sets, D3 (at least 3/5 parts), D4, all, weighted all/late vs V178. Gap and missing history before adoption.",
+  "sha256": "7ec36ce547d82426aa0aa3f10ed5a7c5c6028d0e4ecda4628c3d9152d3881c0f",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

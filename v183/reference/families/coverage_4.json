@@ -1,0 +1,14 @@
+{
+  "copies": {
+    "rows": 4489,
+    "queries": 739
+  },
+  "expensive": {
+    "rows": 16878,
+    "queries": 2771
+  },
+  "older": {
+    "rows": 3399,
+    "queries": 739
+  }
+}

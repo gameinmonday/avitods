@@ -1,0 +1,14 @@
+{
+  "selected": "expensive",
+  "sha256": "b9a2f399eee78f85bc125b61f75f7a140a8e8dcb0d38432d09cde668fb832fea",
+  "source_sha256": {
+    "v183/duplicate.py": "72c80c27332431f34d6d01480dcaef1a19c109a998e35c8887a4e0d0f3432a47",
+    "v183/early.py": "dd7a7f0ba29beea9e6ab4be37f1a7719393f3e456861277792e10868331fa145",
+    "v180/context.py": "724ebe6a933e7b74b21e824d27704afb252b53ed420961710c6d86ccad2b182e",
+    "v41/template.py": "fb3878673f9bfe0b2f15877cd3ca2130920d542396e99db8d7b1078c49cd29aa",
+    "v178/decision.py": "185c89dbee0fd5b30f1c0705fe982ac479cecda08fccf98211c9cef644981ee0"
+  },
+  "prior": "721c95c53de2392a2f244d1317a9033a7fb98c5daa4675ae9de413da99442b24",
+  "scale": "a5450fb493fe5af6020630e18461bfc9358c5236abba1c08f860ab1aa85888d4",
+  "rule": "For three or more V41 exact long titles within a query, reduce the score of unseen items by .40 for a single common price or by .10 if above the minimum in a mixed-price group. Apply to the continuous V178 order using sorted V171 values."
+}

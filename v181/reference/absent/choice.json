@@ -1,0 +1,22 @@
+{
+  "primary": "absent",
+  "anchor": "V178 veto",
+  "sources": {
+    "v20/recent.py": "71a2a0a8c9d145708606152c4d99b7709cbb055b4562206044c3587611069c63",
+    "v118/trajectory.py": "0d8e0677309876a7fa8f1a12ee37c97bd4ee616e88cc0a4bd31c6b5128d7c777",
+    "v129/prior.py": "920f24624df75a014e1189db6865a4e6071848a25c682a300d0baa8c60452bec",
+    "v168/recover.py": "f3f07707bc15ed8d26b91c3746225d9390889c67ac4007f8ba1d61acfff43695",
+    "v171/contrast.py": "46196ee2b7659303cf96029584c3167c47cc694004d7a5baea4532362f720173",
+    "v178/edge.py": "2ec76e0463d6f76f5097f1d4a11a666f3e5fafc5c4688943dfd2d888d597e7e9",
+    "v180/context.py": "724ebe6a933e7b74b21e824d27704afb252b53ed420961710c6d86ccad2b182e",
+    "v31/intent.py": "4852a666b1558f5e8d1afba896c0b7c31ace3fad0acbd823dc759bf3fba52043"
+  },
+  "hypothesis": "Use the learned retrieval contrast for a pre-viewed item missing from the current candidates. Require consistent earlier history and a novel modifier shared with an eligible new offer in this slate.",
+  "clock": "Same day only. V118 requires at least two common listings with strictly greater age, 2 to 1800 seconds apart, within 20 seconds of one another. Each source was viewed strictly before the earlier slate. Require category time growing by that delay within 90 seconds. Verify location, category, histories and budget. These are proxy links.",
+  "fit": "Same 216 parameter V168 net. Only past-view flags from earlier dates. Freeze at D2 for both later days. D0 is unchanged. Use the 128 parameter pair head only.",
+  "rule": "Append one missing anchor to a copy of the current slate. Estimate the centered pair head from that anchor, subtract the mean for up to eight current controls. Apply V171 aggregation to matched unseen rows. Restrict each anchor to those with a new shared title modifier, then V178 veto on the proposed reordering versus the previous V178 output.",
+  "controls": "exact changes only matching rows sharing that modifier. context removes the modifier requirement but retains historical and temporal restrictions.",
+  "gate": "Positive early, D3 winning 3 of 5 parts, D4, pooled, late, weighted pooled and late versus V178. Review direct contact actions separately. Reused dates.",
+  "sha256": "251f286ade6314e5aea102123805fc546d23f660618703759d2c5207474d9dea",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}
