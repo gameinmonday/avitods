@@ -1,0 +1,102 @@
+{
+  "8": {
+    "progression": {
+      "active_items": 19248,
+      "active_searches": 571,
+      "prior_searches": 5965,
+      "mean_abs": 0.004645095993508059
+    },
+    "range": {
+      "active_items": 19226,
+      "active_searches": 571,
+      "prior_searches": 5965,
+      "mean_abs": 0.003983678834672682
+    },
+    "paging": {
+      "active_items": 1275,
+      "active_searches": 361,
+      "prior_searches": 5965,
+      "mean_abs": 0.0009343172936345435
+    }
+  },
+  "9": {
+    "progression": {
+      "active_items": 22892,
+      "active_searches": 662,
+      "prior_searches": 6255,
+      "mean_abs": 0.005685583612929142
+    },
+    "range": {
+      "active_items": 22860,
+      "active_searches": 662,
+      "prior_searches": 6255,
+      "mean_abs": 0.004717272944220336
+    },
+    "paging": {
+      "active_items": 1798,
+      "active_searches": 444,
+      "prior_searches": 6255,
+      "mean_abs": 0.001359089234756528
+    }
+  },
+  "10": {
+    "progression": {
+      "active_items": 23724,
+      "active_searches": 692,
+      "prior_searches": 5627,
+      "mean_abs": 0.006313663019904035
+    },
+    "range": {
+      "active_items": 23682,
+      "active_searches": 690,
+      "prior_searches": 5627,
+      "mean_abs": 0.005207733596666419
+    },
+    "paging": {
+      "active_items": 1935,
+      "active_searches": 496,
+      "prior_searches": 5627,
+      "mean_abs": 0.0015387042970035872
+    }
+  },
+  "11": {
+    "progression": {
+      "active_items": 23214,
+      "active_searches": 690,
+      "prior_searches": 6107,
+      "mean_abs": 0.005459467299260941
+    },
+    "range": {
+      "active_items": 23176,
+      "active_searches": 690,
+      "prior_searches": 6107,
+      "mean_abs": 0.004573112209291326
+    },
+    "paging": {
+      "active_items": 1773,
+      "active_searches": 460,
+      "prior_searches": 6107,
+      "mean_abs": 0.001251970325554154
+    }
+  },
+  "12": {
+    "progression": {
+      "active_items": 19811,
+      "active_searches": 582,
+      "prior_searches": 5414,
+      "mean_abs": 0.005389731153532652
+    },
+    "range": {
+      "active_items": 19785,
+      "active_searches": 582,
+      "prior_searches": 5414,
+      "mean_abs": 0.0044485554566520745
+    },
+    "paging": {
+      "active_items": 1636,
+      "active_searches": 409,
+      "prior_searches": 5414,
+      "mean_abs": 0.00132238694742279
+    }
+  }
+}

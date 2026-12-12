@@ -1,0 +1,8 @@
+{
+  "primary": "salience",
+  "anchor": "V81",
+  "diagnosis": "V102 first 3 dates. V81 top 16 underallocates normalized gains for isolated prices (>0.2 log units to nearest neighbour) and both tails of log price relative to the slate, especially high-price outliers. A high percentile with ordinary absolute z appears overvalued.",
+  "rule": "Price salience is the equally weighted mean of a saturating local isolation (20-50% relative price difference) and the standardized log-price tail beyond 0.8 standard deviations. Cap score gain at 0.12, omit price <=10 and slates shorter than 8. Controls separate both effects and net out percentile from tail score.",
+  "gate": "Early, all, late, D3 with 3/5 parts and D4 positive, weighted late and all. Then stress and embargo checks.",
+  "sha256": "3667be2e71dbd59ade14136b5e85e16e1308664039ee713fab626de349a9598b"
+}

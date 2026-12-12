@@ -1,0 +1,11 @@
+{
+  "primary": "matched_price_tilt",
+  "anchor": "V81 two_days",
+  "hypothesis": "A buyer's relative price sensitivity can change between two displays of the identical phrase. Compare the same unchanged-price offers in both displays to control for assortment and item identity, then transfer the inferred price tilt to previously absent offers.",
+  "match": "One calendar date and exact raw query text and category. For each item, inspect its previous 12 occurrences in order of listing age. Same positive price, time interval 20s to 8h, at least 5 shared items with elapsed times spanning <=30s. Pick one prior display with greatest support, then smallest time gap. Anonymized locations or view counts may coincide and do not establish buyer identity.",
+  "estimator": "Across price-stable common items, regress the change in clipped pCTR log odds on centered log price and centered prior log odds. Both covariates trimmed to +/-1.5 then recentered. Include intercept; ridge 1.5 and 0.25 for price and old-score slope. Require sd(log price)>=0.30, multiply by n/(n+6).",
+  "scoring": "Current V81 plus 0.50 times the inferred slope times the offer's difference from the common geometric mean price, limited to the observed common log-price range and +/-1.5, final cap +/-0.15. Only unviewed offers absent by item ID from the entire prior display can receive an edit.",
+  "chronology": "No action labels or learned upstream scores in features. Each score uses only this same-day target slate and a corroborated strictly earlier display. No later test date needed.",
+  "gate": "Positive early, D3 with >=3/5 parts, D4, and pooled/late both raw and V11 weighted versus V81. Print test feature coverage and extra coverage where source location differs; no release.",
+  "sha256": "797251fd519db9aa543881e4f959abbb96e0e3ca2185afd8c0f08d85c1d83f4f"
+}

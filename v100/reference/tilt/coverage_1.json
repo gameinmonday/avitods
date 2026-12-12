@@ -1,0 +1,12 @@
+{
+  "rows": 650481,
+  "queries": 19048,
+  "matched_queries": 1773,
+  "other_location": 109,
+  "other_view_count": 6,
+  "priced_unseen_new": 22251,
+  "changed_items": 19306,
+  "changed_queries": 789,
+  "mean_abs_slope": 0.005569614427102626,
+  "max_abs_change": 0.04906785913935853
+}

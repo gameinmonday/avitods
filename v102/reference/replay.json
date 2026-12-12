@@ -1,0 +1,18 @@
+{
+  "sha256": {
+    "submission-top10.txt": "ccff81260aa0dc050ff55574e5f32982888ce022fab8d58001160cdd006225db",
+    "submission.csv": "d16f92db4648add2a065b532d98f3f7eec77d6eab7b3cb40afb9b2ab6888b819",
+    "submission.csv.gz": "dae30d6ce51f494a46a23edc92b2421fbc91f0cf612f9c0ce0a25d8ffb33b2e5"
+  },
+  "matches_frozen_release": {
+    "submission-top10.txt": true,
+    "submission.csv": true,
+    "submission.csv.gz": true
+  },
+  "mode": "reuse explicit components",
+  "version": 102,
+  "commands": [
+    "python -m v102.export"
+  ],
+  "score_array_sha256": "8e51bd37399748bcc90a5985de3c83bc11258a8ca8de06a7f11d9f34d1bdbb6c"
+}

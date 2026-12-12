@@ -1,0 +1,20 @@
+{
+  "progression": {
+    "active_items": 106656,
+    "active_searches": 3198,
+    "prior_searches": 18349,
+    "mean_abs": 0.008587970080685096
+  },
+  "range": {
+    "active_items": 106491,
+    "active_searches": 3196,
+    "prior_searches": 18349,
+    "mean_abs": 0.007033642827247636
+  },
+  "paging": {
+    "active_items": 9118,
+    "active_searches": 2421,
+    "prior_searches": 18349,
+    "mean_abs": 0.0021589816633141032
+  }
+}

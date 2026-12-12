@@ -1,0 +1,62 @@
+{
+  "8": {
+    "rows": 198917,
+    "queries": 5965,
+    "matched_queries": 256,
+    "other_location": 12,
+    "other_view_count": 2,
+    "priced_unseen_new": 2209,
+    "changed_items": 1982,
+    "changed_queries": 99,
+    "mean_abs_slope": 0.006765167662244163,
+    "max_abs_change": 0.04066758478324138
+  },
+  "9": {
+    "rows": 206947,
+    "queries": 6255,
+    "matched_queries": 257,
+    "other_location": 17,
+    "other_view_count": 1,
+    "priced_unseen_new": 3588,
+    "changed_items": 3506,
+    "changed_queries": 144,
+    "mean_abs_slope": 0.00861775411204265,
+    "max_abs_change": 0.05780029106527246
+  },
+  "10": {
+    "rows": 189393,
+    "queries": 5627,
+    "matched_queries": 230,
+    "other_location": 11,
+    "other_view_count": 4,
+    "priced_unseen_new": 3278,
+    "changed_items": 3192,
+    "changed_queries": 123,
+    "mean_abs_slope": 0.00688962205758845,
+    "max_abs_change": 0.0302770281381307
+  },
+  "11": {
+    "rows": 202955,
+    "queries": 6107,
+    "matched_queries": 277,
+    "other_location": 22,
+    "other_view_count": 2,
+    "priced_unseen_new": 3730,
+    "changed_items": 3672,
+    "changed_queries": 143,
+    "mean_abs_slope": 0.007490572053391986,
+    "max_abs_change": 0.057056651153589766
+  },
+  "12": {
+    "rows": 181420,
+    "queries": 5414,
+    "matched_queries": 291,
+    "other_location": 8,
+    "other_view_count": 2,
+    "priced_unseen_new": 3450,
+    "changed_items": 3390,
+    "changed_queries": 152,
+    "mean_abs_slope": 0.004861587461711235,
+    "max_abs_change": 0.029528011408121273
+  }
+}

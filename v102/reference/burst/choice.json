@@ -1,0 +1,8 @@
+{
+  "primary": "burst",
+  "anchor": "V81",
+  "diagnosis": "V81 top16 on D0-D2 still overestimates same-slate neighbours with publication ages within 39 seconds. Ratios of actual normalized gain to softmax allocation 0.76 under 3s, 0.47 3-17s, 0.57 17-39s, 0.91 39-103s. Historical diagnosis after other experiments.",
+  "rule": "Reduce score by 0.30 at distances up to 30 seconds, linear taper to 0 at 90s. Half change on quantized equal ages and on seen items. Controls: suppress all equal-age effects, suppress all viewed listings.",
+  "gate": "Early, all, late, D3 with 3/5 parts and D4 positive, also weighted late and all. Then stress and embargo checks.",
+  "sha256": "dd052c0c040cb39ae240257c13811f9cbb7589f55e0796ca9dc0dddc9922f68d"
+}

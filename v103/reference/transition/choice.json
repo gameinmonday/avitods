@@ -1,0 +1,15 @@
+{
+  "anchor": "V81 two_days",
+  "primary": "progression",
+  "controls": [
+    "range",
+    "paging"
+  ],
+  "development": "D0-2 exploratory softmax residuals from v103.explore. After lower price replacement, high priced offers in the new range had stronger gain than expected. For stable prices and an unchanged query the mass of actions on repeats was overestimated. Earlier dates and many related rules have already been studied.",
+  "exposure": "Pair each displayed search with the latest coherent earlier one that shares at least two candidate IDs. Require 2 to 1800 seconds, one date, matching location and counts of buyer, category and item views on both links. All shared items must have strictly increased in age with lags agreeing to within 20s. At least two incoming and two outgoing offers. Shared context cannot verify identity.",
+  "shift": "Average sign of price differences between incoming and outgoing, and incoming and shared. Tilt toward upper end of the current range, mildly for stable assortments and more strongly for a price drop. Damp on small changes of membership and previously opened items.",
+  "paging": "For the identical query with little price shift, penalize previously exposed offers without recorded views most strongly at high within-page pCTR. Unrelated subsequent contexts may produce the same observed change.",
+  "features_sha256": "0f351ce20b53e628423f64485e102e02612bbc037fea3fac4d58cc09786ef5c6",
+  "decision": "Positive D0-2, D3 with at least three of five wins, D4, late and all with both uniform and clipped shift weights vs V81. Additional thinning check required before any release.",
+  "sha256": "7159124430f19c183e052f77108f04ea0000a49ee52630460d6211c1ad3c9625"
+}

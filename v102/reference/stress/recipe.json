@@ -1,0 +1,18 @@
+{
+  "masks": 12,
+  "shares": [
+    0.20311223099972758,
+    0.21298692454372106,
+    0.19160310542086625,
+    0.20794742576954509,
+    0.18435031326614001
+  ],
+  "cutoffs": [
+    0,
+    24,
+    48,
+    72,
+    96
+  ],
+  "checks": "Recompute item-view attenuation, aligned on V81. All 12 reference means across two days identical to v81.stress. Paired intervals cluster by repeat graph."
+}

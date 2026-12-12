@@ -1,0 +1,7 @@
+{
+  "primary": "smooth",
+  "baseline": "V81",
+  "plan": "V98 D0 -> D4 favoured applying the weighted pairwise expert globally. In the V81 context re-evaluate on all 5 historical dates with the V27 odds. Smooth with the balanced prior posterior that the search was from train, 1/(1+odds). D0 and D1 keep V81. Controls: both extremes and a halfway step from hard routing towards this posterior.",
+  "risk": "Hypothesis developed after viewing D4. Require D2, D3, at least three D3 folds, D4, late, all, reweighted all and late positive before considering a further stress check. No change in earlier dates, no claim of a new holdout.",
+  "sha256": "0cf581149c2bc4f8f0634c859f223b2da0162ed115105e216adaaf97622de47b"
+}

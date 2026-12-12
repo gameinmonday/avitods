@@ -1,0 +1,85 @@
+{
+  "name": "different",
+  "sha256": "2a59c13d7eae3e03a44e9df861c230eec0dc968e642d9877f309221ca1f4b8cc",
+  "shape": [
+    61,
+    19084,
+    10
+  ],
+  "coverage": [
+    {
+      "hours": 0,
+      "views_hidden": 0,
+      "items": 11021,
+      "queries": 2738,
+      "altered_by_censoring": 0
+    },
+    {
+      "hours": 24,
+      "views_hidden": 810,
+      "items": 11021,
+      "queries": 2738,
+      "altered_by_censoring": 6
+    },
+    {
+      "hours": 48,
+      "views_hidden": 1562,
+      "items": 11021,
+      "queries": 2738,
+      "altered_by_censoring": 7
+    },
+    {
+      "hours": 72,
+      "views_hidden": 2093,
+      "items": 11021,
+      "queries": 2738,
+      "altered_by_censoring": 10
+    },
+    {
+      "hours": 96,
+      "views_hidden": 2367,
+      "items": 11021,
+      "queries": 2738,
+      "altered_by_censoring": 13
+    }
+  ],
+  "verified_original_full_and_masked_top10": true,
+  "verified_v99_scores": [
+    "rules_67",
+    "rules_81",
+    "linear_67",
+    "linear_81",
+    "neural_67",
+    "neural_81",
+    "tilted_67",
+    "tilted_81",
+    "routed_67",
+    "routed_81"
+  ],
+  "verified_routing_odds_sha256": "e2a7c8e31655f94fe2e3b7ceeed9753c063e62940067c42f440f06c120671bb4",
+  "control_top10_sha256": {
+    "plain.npy": "9b9f83e386470708130806f21df6db0ea8fdd18fa5fb73158e7a945d6b0de569",
+    "masked.npy": "138836c2c4cb2cf71c65f55639c0c737b77950d392e361228dd429302717b564"
+  },
+  "masks": 12,
+  "weights": [
+    0.20311223099972758,
+    0.21298692454372106,
+    0.19160310542086625,
+    0.20794742576954509,
+    0.18435031326614001
+  ],
+  "seed": 20261212,
+  "score_dates": [
+    4
+  ],
+  "fit_dates": [
+    0
+  ],
+  "eligible": 6397,
+  "eligible_with_contact": 281,
+  "clusters": 3623,
+  "verified_against_v99_all_summary_controls": true,
+  "design": "V102 different at each horizon. Suppress equal-age observations; halve penalties only for item views still visible after censoring. Full history and identical V99 prior search masks. Reuse of historical days makes this an exploratory comparison.",
+  "intervals": "Pointwise 95% Student intervals on paired NDCG deltas grouped by full-history repeat component. Repeated masks and cutoffs are averaged inside each query."
+}

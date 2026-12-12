@@ -1,0 +1,121 @@
+{
+  "files": {
+    "plain.npy": "9b9f83e386470708130806f21df6db0ea8fdd18fa5fb73158e7a945d6b0de569",
+    "masked.npy": "138836c2c4cb2cf71c65f55639c0c737b77950d392e361228dd429302717b564"
+  },
+  "branches": [
+    "rules_67",
+    "rules_81",
+    "linear_67",
+    "linear_81",
+    "neural_67",
+    "neural_81",
+    "tilted_67",
+    "tilted_81",
+    "routed_67",
+    "routed_81"
+  ],
+  "dtype": "uint8; 255 padding",
+  "full_score_exact": [
+    "rules_67",
+    "rules_81",
+    "linear_67",
+    "linear_81",
+    "neural_67",
+    "neural_81",
+    "tilted_67",
+    "tilted_81",
+    "routed_67",
+    "routed_81"
+  ],
+  "unmasked_991_exact": true,
+  "cutoffs": [
+    0,
+    24,
+    48,
+    72,
+    96
+  ],
+  "cut_coverage": [
+    {
+      "hours": 0,
+      "individual_views_hidden": 0,
+      "budget_affected_items": 23475,
+      "budget_affected_queries": 778
+    },
+    {
+      "hours": 24,
+      "individual_views_hidden": 810,
+      "budget_affected_items": 13059,
+      "budget_affected_queries": 430
+    },
+    {
+      "hours": 48,
+      "individual_views_hidden": 1562,
+      "budget_affected_items": 0,
+      "budget_affected_queries": 0
+    },
+    {
+      "hours": 72,
+      "individual_views_hidden": 2093,
+      "budget_affected_items": 0,
+      "budget_affected_queries": 0
+    },
+    {
+      "hours": 96,
+      "individual_views_hidden": 2367,
+      "budget_affected_items": 0,
+      "budget_affected_queries": 0
+    }
+  ],
+  "replica_history_fraction": [
+    0.41778453154474954,
+    0.4185181303709914,
+    0.4257493188010899,
+    0.4119157409348145,
+    0.4232865227415636,
+    0.41967092852651433,
+    0.4221861245022008,
+    0.41411653741354015,
+    0.4178893313770698,
+    0.42323412282540346,
+    0.42040452735275624,
+    0.4240725214839656
+  ],
+  "same_v81_seed_base": 20261212,
+  "mask_day": 4,
+  "masks": 12,
+  "test_query_weights": [
+    0.20311223099972758,
+    0.21298692454372106,
+    0.19160310542086625,
+    0.20794742576954509,
+    0.18435031326614001
+  ],
+  "linear_weight_sha256": "8cc5efcd682a9466c309b7978efbf0fe1b173d1d5dd1d411a2951244d0dc4896",
+  "network_weight_sha256": "4a9754639a6dc31067c919bab426475eb3380d242dd1d3481282d9968bda5273",
+  "cluster_sha256": "6eddedfdb3edfb88d4e1a05cc88b066d3907175789e3dcb57d583e8fd497d836",
+  "original_predictions_sha256": "806ea66ffacc235c87ff8e32aac6baad591c2e4fd0fffd871d507fdba5aa057c",
+  "full_routed_predictions_sha256": "83b54c5ade5c02a52d2d566ed59e9b417a237ba53d6e5f51c447c86c1f7df8e1",
+  "routing_odds_sha256": "e2a7c8e31655f94fe2e3b7ceeed9753c063e62940067c42f440f06c120671bb4",
+  "eligible_training_dates_routed": [
+    0
+  ],
+  "routing_weights_sha256": "aff09248e2cbb3f3a503550ad55d727c0b1b5d7474f320d80b82c71aee1bc2f0",
+  "masked_top10_input_labels": false,
+  "peak_freeze_rss_mib": 1493.2421875,
+  "training_date": 0,
+  "score_date": 4,
+  "excluded_days": [
+    1,
+    2,
+    3
+  ],
+  "rows": 646811,
+  "queries": 19084,
+  "eligible": 6397,
+  "eligible_contacts": 281,
+  "eligible_clusters": 3623,
+  "interval": "Paired query NDCG differences, clustered on the original full D4 repeat graph. Bonferroni55 covers 55 pairs within one stratum and scenario only. No V11 weights or mixed-day training used.",
+  "limitations": "One observed day previously inspected, known hyperparameters and historical priors. Item-flag censoring keeps the supplied category aggregates fixed. D4 queries are never removed from evaluation, but visibility of their impressions as history is random. Repeated masks are not independent validation days."
+}
