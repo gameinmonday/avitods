@@ -1,0 +1,9 @@
+{
+  "primary": "competing",
+  "anchor": "V109 veto",
+  "source": "125b3862f0ab91c2002bbeb5a8a0a4d221ce0c74a75d88ca1cf553c8df665373",
+  "hypothesis": "A set of equivalent offers may split choice probability. Discount each for the presence of close substitutes, with larger effect for the less competitive offer. No title, listing or action from another slate.",
+  "rule": "Compare positive prices at log distance <=0.55. For an exact title use Jaccard one. Otherwise require at least two shared V31 modifiers and Jaccard >=.5. Similarity is Jaccard squared times exp(-price distance/.24). Sum similarities weighted by probability of preferring the other row under the V109 softmax at inverse temperature .65. Subtract .12*log1p(mass), capped at .25, 70% smaller for previously viewed rows. Controls: exact titles only, or share symmetric .5.",
+  "gate": "Early, D3 (>=3 parts), D4, late, all and reweighted late and all positive vs V109. Then stress and temporal gap. Dates reused.",
+  "sha256": "9d38e1c583c8c0457435f92f3a8f1bad378952702cd7a56c421b6eacec5b8b50"
+}

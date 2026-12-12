@@ -1,0 +1,18 @@
+{
+  "eligible": 31292,
+  "matched_columns": [
+    "day",
+    "fold",
+    "n_contacts",
+    "v12",
+    "v3",
+    "v15",
+    "blend99",
+    "pooled_odds",
+    "v109",
+    "delayed",
+    "once",
+    "repeated"
+  ],
+  "direct_max_absolute_error": 4.547473508864641e-13
+}

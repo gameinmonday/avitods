@@ -1,0 +1,14 @@
+{
+  "share": {
+    "rows": 5227,
+    "queries": 2431
+  },
+  "price": {
+    "rows": 3325,
+    "queries": 1719
+  },
+  "both": {
+    "rows": 3325,
+    "queries": 1719
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "seed": 85011,
+  "batch": 4096,
+  "epochs": 3,
+  "lr": 0.0012,
+  "design": "Use V120 training with 4x teacher mass. For the main model reallocate mass across slates on the same training day by exp(-2 times average row variance across seven z-scored experts under the V120 teacher distribution). Normalize mean per historical day to one. The constant control uses 4x and no reallocation. No labels from predictions of the held-out search. Original V109 on D0.",
+  "history": {
+    "half0": [
+      0
+    ],
+    "half1": [
+      0
+    ],
+    "day1": [
+      0
+    ],
+    "day2": [
+      0,
+      1
+    ],
+    "late": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "primary": "confidence, standalone against V120 and constant. Predefined integrations are veto instead of V109, or veto only when paired with V109. Positive D1+2, D3 3+ parts, D4, late and total raw and reweighted, stress and gap before adoption.",
+  "sha256": "ed1c644bad694aba9ddfb0d6b53b9f2859c719622196ba4e1fc630f0c81f2c35"
+}

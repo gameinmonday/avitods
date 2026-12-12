@@ -1,0 +1,41 @@
+{
+  "local": {
+    "checks": {
+      "day2": false,
+      "day3": false,
+      "day4": true,
+      "folds": false,
+      "late": false,
+      "late_shifted": false,
+      "all": false,
+      "all_shifted": false
+    },
+    "pass_initial": false
+  },
+  "adjacent": {
+    "checks": {
+      "day2": true,
+      "day3": false,
+      "day4": true,
+      "folds": false,
+      "late": false,
+      "late_shifted": true,
+      "all": true,
+      "all_shifted": true
+    },
+    "pass_initial": false
+  },
+  "undiscounted": {
+    "checks": {
+      "day2": false,
+      "day3": false,
+      "day4": true,
+      "folds": false,
+      "late": false,
+      "late_shifted": true,
+      "all": false,
+      "all_shifted": true
+    },
+    "pass_initial": false
+  }
+}

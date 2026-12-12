@@ -1,0 +1,18 @@
+{
+  "intermittent": {
+    "rows": 2559,
+    "queries": 700
+  },
+  "prior": {
+    "rows": 2559,
+    "queries": 700
+  },
+  "both": {
+    "rows": 2559,
+    "queries": 700
+  },
+  "stable": {
+    "rows": 2534,
+    "queries": 698
+  }
+}

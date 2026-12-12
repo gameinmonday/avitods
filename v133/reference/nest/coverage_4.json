@@ -1,0 +1,14 @@
+{
+  "competing": {
+    "rows": 199104,
+    "queries": 17322
+  },
+  "exact": {
+    "rows": 95748,
+    "queries": 12825
+  },
+  "symmetric": {
+    "rows": 199104,
+    "queries": 17322
+  }
+}

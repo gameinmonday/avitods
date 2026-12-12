@@ -1,0 +1,8 @@
+{
+  "primary": "prior",
+  "anchor": "V109 veto",
+  "hypothesis": "V118 relies on present pCTR percentile for salience. For a skipped item, the chance that it was noticed earlier also depends on where it stood against other candidates in A. Its current relevance may have changed following a reformulation. No ranks inferred from clicks.",
+  "rule": "Swap out V118 present salience for salience in A, with the same .30 at or below 50th to 1.00 at or above 85th. Controls use product of both saliences or fade out the original effect when relative pCTR rank improves by 10 to 40 percentile points.",
+  "gate": "Early, D3 with >=3 folds, D4, late, overall and reweighted late and overall gains vs V109. Check direct contact, temporal gap and stress before adoption. Reused dates.",
+  "sha256": "21cc42ea3ea7c12f140c903b23077dc701a304c63fa9f593f15c9ee5829b755b"
+}

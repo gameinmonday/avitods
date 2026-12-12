@@ -1,0 +1,46 @@
+{
+  "seed": 85011,
+  "batch": 4096,
+  "epochs": 3,
+  "lr": 0.0012,
+  "design": "V130 constant with four learned weighted pools of the other listings. In each pool compare four values per candidate to a normalized weighted average of the four values of its peers. The new logit residual is an MLP on those values, signed differences and absolute differences. Uniform control fixes all four sets of weights at one, otherwise same initial weights and architecture. For D0 retain the original V109 predictions.",
+  "history": {
+    "half0": [
+      0
+    ],
+    "half1": [
+      0
+    ],
+    "day1": [
+      0
+    ],
+    "day2": [
+      0,
+      1
+    ],
+    "late": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "primary": "Adaptive standalone vs uniform, V130 constant and V109. Check veto/adaptive + agreement with V109 and uniform in V109. Require positive D1+2, D3 with 3 folds and D4, all/late plain and weighted. Stress and temporal gap before promotion.",
+  "mode": "adaptive",
+  "model": "4697546d1bf4ccffe7563b3f2e7fdb11b176c62f88095a6aea598225e75f09e4",
+  "implementation": "674f6194110d119a556074223c4f129a461c6506204a14034dae89390b7aece4",
+  "loss": "34fdf4dae08b45929eb2a25467746e349bfea1df2f277d2df135a605e4eaba7b",
+  "sha256": {
+    "v120/train.py": "f7b1f063029219e076100423634872a4221411c6766731bd1c4380d6208477b3",
+    "v109/train.py": "df1eafbb9a15971440b97e02e1774cfea5efa023ba9833bada014af0ab80cf25",
+    "v107/model.py": "55fb16bd87b062d20373c46b2ed5cd222f9a55e637d9c477d1a442a571252e84",
+    "v108/signals.py": "e88497b5348d5b956cf2ffacca3335ceb1831af1f0f58d3e59505005c5f9d24d",
+    "v8/data.py": "a044e0f612443374fe7ff377b392908e66773c86e7b31e5c9c164a311aaf0455"
+  }
+}

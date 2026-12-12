@@ -1,0 +1,9 @@
+{
+  "primary": "support",
+  "anchor": "V109 veto",
+  "source": "125b3862f0ab91c2002bbeb5a8a0a4d221ce0c74a75d88ca1cf553c8df665373",
+  "reason": "The symmetric V133 penalty lost on all 5 development and historical dates. A price confirmed by similar, independently posted offers may indicate a common market rather than item cannibalization. This idea is post-hoc and cannot be assessed on new labels.",
+  "rule": "Use half the magnitude of the V133 symmetric penalty as a bonus, attenuated by exp(3*(batch+seconds+catalog)) to suppress synchronized or archived copies. Controls: same half-size bonus without the attenuation, or only residual similarity for titles different from the candidate.",
+  "gate": "Early, D3 (3+ folds), D4, late, full and reweighted late and full vs V109, then stress and gap. Historical dates already used to develop the direction.",
+  "sha256": "2973bb990f29924020e9db41011129fde951ae8b64204ef7700030e4881e0a37"
+}

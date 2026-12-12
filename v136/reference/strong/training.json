@@ -1,0 +1,44 @@
+{
+  "seed": 85011,
+  "batch": 4096,
+  "epochs": 3,
+  "lr": 0.0012,
+  "design": "Teacher CE weight 13.6 on an unmodified V120 soft target for strong. Margin uses the same weight to match pairwise log odds within each slate: weighted square loss for the centered difference between log expected normalized gain and teacher logits under teacher mass. Its curvature at the target matches listwise CE. All real labels, pCTR, training batches, initialization and schedule kept. V109 unchanged D0.",
+  "history": {
+    "half0": [
+      0
+    ],
+    "half1": [
+      0
+    ],
+    "day1": [
+      0
+    ],
+    "day2": [
+      0,
+      1
+    ],
+    "late": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "primary": "Compare centered logit matching against a stronger CE control and V130 constant, then individually compare each veto with the full V109 gate. Require positive development D1–2, D3 including 3/5 folds, D4, pooled and late, weighted pooled and late before any release.",
+  "mode": "strong",
+  "implementation": "7feb7f3993d1a7bcb42edcf8a16a37ab83f55a185e51fbfd6982202707340f3f",
+  "sha256": {
+    "v120/train.py": "f7b1f063029219e076100423634872a4221411c6766731bd1c4380d6208477b3",
+    "v109/train.py": "df1eafbb9a15971440b97e02e1774cfea5efa023ba9833bada014af0ab80cf25",
+    "v107/model.py": "55fb16bd87b062d20373c46b2ed5cd222f9a55e637d9c477d1a442a571252e84",
+    "v108/signals.py": "e88497b5348d5b956cf2ffacca3335ceb1831af1f0f58d3e59505005c5f9d24d",
+    "v8/data.py": "a044e0f612443374fe7ff377b392908e66773c86e7b31e5c9c164a311aaf0455"
+  }
+}

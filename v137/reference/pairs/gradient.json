@@ -1,0 +1,11 @@
+{
+  "pairs": 23,
+  "crossing": 4,
+  "crossing_fraction": 0.2471480340524312,
+  "raw_weight_sum": 1.4795787677489547,
+  "normalized_weight_sum": 3.0000000000000004,
+  "gradient_error": 2.8276714303387962e-11,
+  "diagonal_hessian_error": 1.0616158241383289e-07,
+  "maximum_swap_error": 1.457167719820518e-16,
+  "shift_invariant": true
+}

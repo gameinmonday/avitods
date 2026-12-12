@@ -1,0 +1,11 @@
+{
+  "primary": "share",
+  "anchor": "V109 veto",
+  "source": "36862e032d30ebeb027ced374a1f69cff82dc5395bc591db9646c1af4445d421",
+  "role_inputs": "230811f8a0399c5052a66de17dc8823863c79f96276565df523c8cb4be40beb1",
+  "idea": "V134 prepositional target mentions may be appropriate for queries about related products. Give the strongest adjustment when the page itself provides corroboration from direct product names or typical prices of the product.",
+  "rule": "Use V134 strict, multiply by direct-head share divided by 0.50 clipped at one. The price control scales the strict penalty according to how cheap the listing is relative to the median of positive-price direct-head alternatives, from 0 at equal to 1 at 1/3. Third control takes the geometric mean of both scales. Previously viewed candidates retain V109.",
+  "gate": "Early, D3 with >=3 folds, D4, late and full, reweighted late and full positive vs V109. Review contacts and stress. Uses earlier V134 analysis on the same five dates.",
+  "sha256": "4a2c5db2bf4d596056c67eacd302c402b2ad8e4b71518314dd21076f9936b79e",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

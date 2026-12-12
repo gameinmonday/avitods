@@ -1,0 +1,20 @@
+[
+  {
+    "adaptive": true,
+    "max_error": 1.7881393432617188e-07,
+    "parameters": 81691,
+    "singleton_ok": true,
+    "permutation_ok": true,
+    "identity_initial": true,
+    "own_derivative": 0.0
+  },
+  {
+    "adaptive": false,
+    "max_error": 5.960464477539063e-08,
+    "parameters": 81691,
+    "singleton_ok": true,
+    "permutation_ok": true,
+    "identity_initial": true,
+    "own_derivative": 0.0
+  }
+]

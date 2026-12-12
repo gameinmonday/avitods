@@ -1,0 +1,72 @@
+{
+  "8": {
+    "governed": {
+      "rows": 2568,
+      "queries": 1013
+    },
+    "strict": {
+      "rows": 1633,
+      "queries": 721
+    },
+    "ambiguous": {
+      "rows": 3854,
+      "queries": 1313
+    }
+  },
+  "9": {
+    "governed": {
+      "rows": 3271,
+      "queries": 1171
+    },
+    "strict": {
+      "rows": 1860,
+      "queries": 838
+    },
+    "ambiguous": {
+      "rows": 4691,
+      "queries": 1478
+    }
+  },
+  "10": {
+    "governed": {
+      "rows": 2907,
+      "queries": 983
+    },
+    "strict": {
+      "rows": 1644,
+      "queries": 721
+    },
+    "ambiguous": {
+      "rows": 3851,
+      "queries": 1233
+    }
+  },
+  "11": {
+    "governed": {
+      "rows": 2939,
+      "queries": 1150
+    },
+    "strict": {
+      "rows": 1743,
+      "queries": 834
+    },
+    "ambiguous": {
+      "rows": 4242,
+      "queries": 1405
+    }
+  },
+  "12": {
+    "governed": {
+      "rows": 2353,
+      "queries": 896
+    },
+    "strict": {
+      "rows": 1461,
+      "queries": 629
+    },
+    "ambiguous": {
+      "rows": 3725,
+      "queries": 1182
+    }
+  }
+}

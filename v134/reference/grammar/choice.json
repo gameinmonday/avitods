@@ -1,0 +1,13 @@
+{
+  "primary": "governed",
+  "anchor": "V109 veto",
+  "hypothesis": "A matching noun after a preposition or as the genitive complement of another product noun can describe compatibility rather than the product for sale.",
+  "lexicon": {
+    "pymorphy3": "2.0.6",
+    "russian_dictionary": "417150"
+  },
+  "rule": "First dictionary common noun with nominative reading in the query, before prepositions. Generate the forms in its own paradigm. Penalize a title mentioning the product under a preposition or as a nonnominative genitive after an alternative nominative, only if a direct reading is available elsewhere in the slate. Skip previously viewed items. Penalty 0.14 score units.",
+  "controls": "Strict requires preposition. Ambiguous also allows ambiguous genitive/plural forms after a competing noun, at half penalty.",
+  "gate": "Positive early, D3 with at least three positive folds, D4, all, late and weighted all/late against V109. Then review direct contacts, stress and temporal gap on reused days.",
+  "sha256": "36862e032d30ebeb027ced374a1f69cff82dc5395bc591db9646c1af4445d421"
+}

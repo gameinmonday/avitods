@@ -1,0 +1,50 @@
+{
+  "primary": "local",
+  "anchor": "V109 veto",
+  "schedule": {
+    "0": [],
+    "1": [],
+    "2": [
+      0
+    ],
+    "3": [
+      0,
+      1
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ]
+  },
+  "distance": 3,
+  "rounds": 18,
+  "params": {
+    "num_threads": 1,
+    "deterministic": true,
+    "force_col_wise": true,
+    "seed": 12501,
+    "learning_rate": 0.07,
+    "num_leaves": 4,
+    "max_depth": 2,
+    "min_data_in_leaf": 1000,
+    "min_sum_hessian_in_leaf": 20.0,
+    "lambda_l2": 120.0,
+    "lambda_l1": 2.0,
+    "min_gain_to_split": 0.5,
+    "max_bin": 31,
+    "verbosity": -1,
+    "boost_from_average": false,
+    "metric": "None"
+  },
+  "lightgbm": "4.6.0",
+  "offset": 0.6,
+  "shrink": 0.3,
+  "clip": 0.12,
+  "features": "V125 context, 52 per item. No raw final score or rank in trees.",
+  "pairs": "Freeze complete historical V109 rankings, including lexical tie-breaking. Upper position 1-10, lower one to three places down. Unequal targets only. Use absolute target difference times absolute discount difference divided by full slate IDCG. Discount is zero past ten. Multiply all pair weights by the same scalar to match total mass to the number of eligible training slates.",
+  "controls": "Adjacent positions only with the same discount, or local three-position span weighted only by absolute target difference / IDCG. Score offset and features unchanged.",
+  "loss": "Weighted logistic loss on the difference of 0.6*V109+f(item) at higher and lower target. Accumulate gradients and diagonal Hessian over all incident pairs at both endpoints. Train a shared function of a single candidate. Apply as V125 with centering and clipping.",
+  "gate": "D0 and D1 frozen. Require D2, D3 with 3+ parts, D4, late and pooled positive vs V109. Require positive shifted late and pooled. Inspect direct contacts. Require stress and gap separately before adoption.",
+  "sha256": "3657d773643d60fcca3f25693b750a89627c56927ba4c83c6d019eaf506b5242"
+}

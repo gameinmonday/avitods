@@ -1,0 +1,14 @@
+{
+  "governed": {
+    "rows": 10276,
+    "queries": 3478
+  },
+  "strict": {
+    "rows": 5413,
+    "queries": 2440
+  },
+  "ambiguous": {
+    "rows": 15141,
+    "queries": 4459
+  }
+}

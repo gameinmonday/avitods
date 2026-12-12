@@ -1,0 +1,34 @@
+{
+  "masks": 12,
+  "shares": [
+    0.20311223099972758,
+    0.21298692454372106,
+    0.19160310542086625,
+    0.20794742576954509,
+    0.18435031326614001
+  ],
+  "cutoffs": [
+    0,
+    24,
+    48,
+    72,
+    96
+  ],
+  "variants": [
+    "prior",
+    "both",
+    "stable",
+    "intermittent"
+  ],
+  "source_sha256": {
+    "v131/visibility.py": "21cc42ea3ea7c12f140c903b23077dc701a304c63fa9f593f15c9ee5829b755b",
+    "v131/stress.py": "9dd30c36eb89ad4662414f1ec04e5c6e0f80437d57e32eb258c95ccc719c4f23",
+    "v126/stress.py": "822bf965ce686f731b566c734fbe0dda310938ab19e3cec44584e81679c33fc9",
+    "v118/trajectory.py": "0d8e0677309876a7fa8f1a12ee37c97bd4ee616e88cc0a4bd31c6b5128d7c777",
+    "v118/skip.py": "9cf0e62bf053e94080fa2a41b3a5648d0252f28e27cdd71004b7419051eba8a9",
+    "v118/stress.py": "ed729cb55e07824836347e8c3bd47d186272c40e678bbae82edd7ea498c954b7",
+    "v109/stress.py": "164689d6f9eab1c68b6cba0d1f8f6c5f578382fc4ee71ebc160ed3b2e1df4ccf"
+  },
+  "checks": "Recompute V109 and all V131 variants jointly. Evaluate direct opening and contact contributions with fixed full IDCG. Check V118 counts against the 12 masks and 5 horizons. Verify V109/V118 average NDCG under all horizons and every eligible original row for all variants. Gains are means per eligible slate, slot changes are net counts averaged over masks.",
+  "peak_mib": 2684.46875
+}
