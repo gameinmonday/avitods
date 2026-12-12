@@ -1,0 +1,275 @@
+{
+  "seed": 1780123,
+  "synthetic": {
+    "border": {
+      "counters": {
+        "queries": 2064,
+        "short_queries": 551,
+        "exact_ten": 56,
+        "base_score_ties": 1864,
+        "proposed_score_ties": 1869,
+        "pinned": 898,
+        "pin_restored_top1": 670,
+        "pin_restored_top10_membership": 222,
+        "membership_proposals": 1290,
+        "votes_0": 100,
+        "rejected": 396,
+        "rejected_kept_internal_change": 396,
+        "multiple_replacements": 1189,
+        "order_changed_vs_proposed": 905,
+        "votes_1": 296,
+        "votes_2": 311,
+        "accepted": 894,
+        "votes_3": 583
+      },
+      "vs_v161": {
+        "changed_top1": 852,
+        "changed_top9_positions": 12323,
+        "changed_top10_order": 1695,
+        "changed_top10_set": 894,
+        "changed_positions": 13573,
+        "tenth_slot_changed": 1250,
+        "promoted_into_top10": 4358,
+        "promoted_within_top10": 4497
+      },
+      "vs_v171": {
+        "changed_top1": 768,
+        "changed_top9_positions": 6292,
+        "changed_top10_order": 905,
+        "changed_top10_set": 550,
+        "changed_positions": 6867,
+        "tenth_slot_changed": 575,
+        "promoted_into_top10": 2069,
+        "promoted_within_top10": 1761
+      },
+      "all_ranks_checked": 35727,
+      "mismatches": 0
+    },
+    "veto": {
+      "counters": {
+        "queries": 2064,
+        "short_queries": 551,
+        "exact_ten": 56,
+        "base_score_ties": 1864,
+        "proposed_score_ties": 1869,
+        "pinned": 898,
+        "pin_restored_top1": 670,
+        "pin_restored_top10_membership": 222,
+        "membership_proposals": 1290,
+        "votes_0": 100,
+        "rejected": 100,
+        "rejected_kept_internal_change": 100,
+        "multiple_replacements": 1189,
+        "order_changed_vs_proposed": 734,
+        "votes_1": 296,
+        "accepted": 1190,
+        "votes_2": 311,
+        "votes_3": 583
+      },
+      "vs_v161": {
+        "changed_top1": 862,
+        "changed_top9_positions": 12438,
+        "changed_top10_order": 1695,
+        "changed_top10_set": 1190,
+        "changed_positions": 13705,
+        "tenth_slot_changed": 1267,
+        "promoted_into_top10": 5751,
+        "promoted_within_top10": 3881
+      },
+      "vs_v171": {
+        "changed_top1": 694,
+        "changed_top9_positions": 4861,
+        "changed_top10_order": 734,
+        "changed_top10_set": 306,
+        "changed_positions": 5199,
+        "tenth_slot_changed": 338,
+        "promoted_into_top10": 691,
+        "promoted_within_top10": 793
+      },
+      "all_ranks_checked": 35727,
+      "mismatches": 0
+    },
+    "protect": {
+      "counters": {
+        "queries": 2064,
+        "short_queries": 551,
+        "exact_ten": 56,
+        "base_score_ties": 1864,
+        "proposed_score_ties": 1869,
+        "pinned": 898,
+        "pin_restored_top1": 670,
+        "pin_restored_top10_membership": 222,
+        "membership_proposals": 1290,
+        "votes_0": 100,
+        "rejected": 707,
+        "rejected_kept_internal_change": 707,
+        "multiple_replacements": 1189,
+        "order_changed_vs_proposed": 1091,
+        "votes_1": 296,
+        "votes_2": 311,
+        "votes_3": 583,
+        "accepted": 583
+      },
+      "vs_v161": {
+        "changed_top1": 845,
+        "changed_top9_positions": 12153,
+        "changed_top10_order": 1695,
+        "changed_top10_set": 583,
+        "changed_positions": 13377,
+        "tenth_slot_changed": 1224,
+        "promoted_into_top10": 2869,
+        "promoted_within_top10": 5194
+      },
+      "vs_v171": {
+        "changed_top1": 868,
+        "changed_top9_positions": 7878,
+        "changed_top10_order": 1091,
+        "changed_top10_set": 803,
+        "changed_positions": 8701,
+        "tenth_slot_changed": 823,
+        "promoted_into_top10": 3532,
+        "promoted_within_top10": 2874
+      },
+      "all_ranks_checked": 35727,
+      "mismatches": 0
+    }
+  },
+  "test": {
+    "border": {
+      "counters": {
+        "queries": 29368,
+        "short_queries": 1119,
+        "exact_ten": 62,
+        "base_score_ties": 0,
+        "proposed_score_ties": 0,
+        "pinned": 1574,
+        "pin_restored_top1": 1,
+        "pin_restored_top10_membership": 0,
+        "order_changed_vs_proposed": 102,
+        "membership_proposals": 193,
+        "votes_0": 61,
+        "rejected": 101,
+        "rejected_kept_internal_change": 46,
+        "multiple_replacements": 1,
+        "votes_3": 53,
+        "accepted": 92,
+        "votes_1": 40,
+        "votes_2": 39
+      },
+      "vs_v161": {
+        "changed_top1": 2,
+        "changed_top9_positions": 1496,
+        "changed_top10_order": 712,
+        "changed_top10_set": 92,
+        "changed_positions": 1735,
+        "tenth_slot_changed": 239,
+        "promoted_into_top10": 93,
+        "promoted_within_top10": 813
+      },
+      "vs_v171": {
+        "changed_top1": 1,
+        "changed_top9_positions": 16,
+        "changed_top10_order": 102,
+        "changed_top10_set": 101,
+        "changed_positions": 117,
+        "tenth_slot_changed": 101,
+        "promoted_into_top10": 101,
+        "promoted_within_top10": 15
+      },
+      "all_ranks_checked": 979632,
+      "mismatches": 0
+    },
+    "veto": {
+      "counters": {
+        "queries": 29368,
+        "short_queries": 1119,
+        "exact_ten": 62,
+        "base_score_ties": 0,
+        "proposed_score_ties": 0,
+        "pinned": 1574,
+        "pin_restored_top1": 1,
+        "pin_restored_top10_membership": 0,
+        "order_changed_vs_proposed": 62,
+        "membership_proposals": 193,
+        "votes_0": 61,
+        "rejected": 61,
+        "rejected_kept_internal_change": 26,
+        "multiple_replacements": 1,
+        "votes_3": 53,
+        "accepted": 132,
+        "votes_1": 40,
+        "votes_2": 39,
+        "verified_packed_positions_per_file": 287393,
+        "changed_score_rows_vs_v171": 2209
+      },
+      "vs_v161": {
+        "changed_top1": 2,
+        "changed_top9_positions": 1497,
+        "changed_top10_order": 732,
+        "changed_top10_set": 132,
+        "changed_positions": 1768,
+        "tenth_slot_changed": 271,
+        "promoted_into_top10": 133,
+        "promoted_within_top10": 811
+      },
+      "vs_v171": {
+        "changed_top1": 1,
+        "changed_top9_positions": 12,
+        "changed_top10_order": 62,
+        "changed_top10_set": 61,
+        "changed_positions": 73,
+        "tenth_slot_changed": 61,
+        "promoted_into_top10": 61,
+        "promoted_within_top10": 11
+      },
+      "all_ranks_checked": 979632,
+      "mismatches": 0
+    },
+    "protect": {
+      "counters": {
+        "queries": 29368,
+        "short_queries": 1119,
+        "exact_ten": 62,
+        "base_score_ties": 0,
+        "proposed_score_ties": 0,
+        "pinned": 1574,
+        "pin_restored_top1": 1,
+        "pin_restored_top10_membership": 0,
+        "order_changed_vs_proposed": 141,
+        "membership_proposals": 193,
+        "votes_0": 61,
+        "rejected": 140,
+        "rejected_kept_internal_change": 63,
+        "multiple_replacements": 1,
+        "votes_3": 53,
+        "accepted": 53,
+        "votes_1": 40,
+        "votes_2": 39
+      },
+      "vs_v161": {
+        "changed_top1": 2,
+        "changed_top9_positions": 1492,
+        "changed_top10_order": 690,
+        "changed_top10_set": 53,
+        "changed_positions": 1701,
+        "tenth_slot_changed": 209,
+        "promoted_into_top10": 54,
+        "promoted_within_top10": 815
+      },
+      "vs_v171": {
+        "changed_top1": 1,
+        "changed_top9_positions": 22,
+        "changed_top10_order": 141,
+        "changed_top10_set": 140,
+        "changed_positions": 162,
+        "tenth_slot_changed": 140,
+        "promoted_into_top10": 140,
+        "promoted_within_top10": 21
+      },
+      "all_ranks_checked": 979632,
+      "mismatches": 0
+    }
+  },
+  "check": "Independent Python sort, lexical tie-break, set differences, and per-query vote. Verified all three raw CSV, compressed CSV, NPY and packed TXT artifacts for V161, V171 and V178.",
+  "selected": "veto"
+}

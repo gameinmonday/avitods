@@ -1,0 +1,188 @@
+{
+  "3": [
+    {
+      "rep": -1,
+      "seed": 20261551,
+      "kept": 18301,
+      "total": 18301,
+      "digest": "6b18489cb3342470ab99f0e4d7c96c92dc165162bdfc07754092f20c705a1e6e"
+    },
+    {
+      "rep": 0,
+      "seed": 20261551,
+      "kept": 7611,
+      "total": 18301,
+      "digest": "1738d77b3cb415214cd1b042f4a98c458113d0927e55643a44d069c4ae872908"
+    },
+    {
+      "rep": 1,
+      "seed": 20261552,
+      "kept": 7710,
+      "total": 18301,
+      "digest": "8b64d44c7de34142bca22303b9f920f8d3239784eb8a723e3182855d7b1b763b"
+    },
+    {
+      "rep": 2,
+      "seed": 20261553,
+      "kept": 7726,
+      "total": 18301,
+      "digest": "ea5f99a4d74e14e1fae9a656a5ef5e71fea26da236560c54cc397a91c4566841"
+    },
+    {
+      "rep": 3,
+      "seed": 20261554,
+      "kept": 7746,
+      "total": 18301,
+      "digest": "c84c16d80a6c614a41641e2fe837086c01d17641405116bfb2341ab3b1ccede6"
+    },
+    {
+      "rep": 4,
+      "seed": 20261555,
+      "kept": 7686,
+      "total": 18301,
+      "digest": "e9c7bacdc47bb55c55c3532c283f860e6bb9a384380008573bb954d767bfe9ab"
+    },
+    {
+      "rep": 5,
+      "seed": 20261556,
+      "kept": 7637,
+      "total": 18301,
+      "digest": "73ace629674101c68c79934d349a931d4864a3d2e49c6c7305122b060f16b8d0"
+    },
+    {
+      "rep": 6,
+      "seed": 20261557,
+      "kept": 7742,
+      "total": 18301,
+      "digest": "55821941ef8c8fd79c7ecdb1369b9724a2e2be8262d4f2af10498eb32f70a632"
+    },
+    {
+      "rep": 7,
+      "seed": 20261558,
+      "kept": 7710,
+      "total": 18301,
+      "digest": "cc1067830db0f6dd3bcef5abc10244a83711c8c174281d37a473fe150dac1e8d"
+    },
+    {
+      "rep": 8,
+      "seed": 20261559,
+      "kept": 7655,
+      "total": 18301,
+      "digest": "6086e50d50cb843c977f64a2b2177749f54d4532e328794a21f791f3e4617004"
+    },
+    {
+      "rep": 9,
+      "seed": 20261560,
+      "kept": 7640,
+      "total": 18301,
+      "digest": "cea1d67db7a958939952000cc4d2637988add91a5de6177a73cc02213375bf55"
+    },
+    {
+      "rep": 10,
+      "seed": 20261561,
+      "kept": 7681,
+      "total": 18301,
+      "digest": "d0996d01f7ff4b0ea51af8bca47d5ead88e33cbf39778bf257e3dc85387ae175"
+    },
+    {
+      "rep": 11,
+      "seed": 20261562,
+      "kept": 7700,
+      "total": 18301,
+      "digest": "b1b892d5bac2768ce07ad406c2d5d6157e20e8e2050c5cdb1faa66b5bf489b7a"
+    }
+  ],
+  "4": [
+    {
+      "rep": -1,
+      "seed": 20261664,
+      "kept": 19084,
+      "total": 19084,
+      "digest": "3e16764590a94af3c1bfa24d304973f7118f741985a5c6445c979c2790e8dffa"
+    },
+    {
+      "rep": 0,
+      "seed": 20261664,
+      "kept": 7973,
+      "total": 19084,
+      "digest": "cb2f2c44fe3b06880c98c1e41f8e8b66a914b4ad74a110775a21bc4aeedadf8e"
+    },
+    {
+      "rep": 1,
+      "seed": 20261665,
+      "kept": 7987,
+      "total": 19084,
+      "digest": "5b90f7389ab55bd62f6dfa73faf7e305b24d9c0683068e1f0b580cf46f0a1b54"
+    },
+    {
+      "rep": 2,
+      "seed": 20261666,
+      "kept": 8125,
+      "total": 19084,
+      "digest": "cd389a26c9bb17f7410a570a231c8decd1910cfcfa7c94de99cd012dd44cfd2f"
+    },
+    {
+      "rep": 3,
+      "seed": 20261667,
+      "kept": 7861,
+      "total": 19084,
+      "digest": "ab7e36d00ca1496fcaf1899d9351ea7ab8ce2d3ff680e80a000956172a9394b1"
+    },
+    {
+      "rep": 4,
+      "seed": 20261668,
+      "kept": 8078,
+      "total": 19084,
+      "digest": "a93878f300f3a20fed73bde5034eb786dc4c991a9b5394dc34e6312d2e5d6dc7"
+    },
+    {
+      "rep": 5,
+      "seed": 20261669,
+      "kept": 8009,
+      "total": 19084,
+      "digest": "0ae5a7eaa1e9169ac529ec67dac4c3cacf00dac6841b90691f0625bc83c0e950"
+    },
+    {
+      "rep": 6,
+      "seed": 20261670,
+      "kept": 8057,
+      "total": 19084,
+      "digest": "2b5e19f4d1de0bd9412ea56ccabec41ea2f98d750436222d87a6a587dd2b1328"
+    },
+    {
+      "rep": 7,
+      "seed": 20261671,
+      "kept": 7903,
+      "total": 19084,
+      "digest": "e2e0f73f41db9594b021271ce93689581f0ec4cf5ccdd09b3be9a6225c1c89f1"
+    },
+    {
+      "rep": 8,
+      "seed": 20261672,
+      "kept": 7975,
+      "total": 19084,
+      "digest": "6d05d6be05d4ac1dd8f9355f885f617db5c8b7fcf1c98ef7ed2d27d2830f2926"
+    },
+    {
+      "rep": 9,
+      "seed": 20261673,
+      "kept": 8077,
+      "total": 19084,
+      "digest": "4e964c5ae70f556ba5a993a304093f41e7d40a8c499076c9a32a2aa41cf61570"
+    },
+    {
+      "rep": 10,
+      "seed": 20261674,
+      "kept": 8023,
+      "total": 19084,
+      "digest": "091d30d5f52ebde1d7b62b083fa961f0dfedaa24d2f7a14327a91ac5c9a14868"
+    },
+    {
+      "rep": 11,
+      "seed": 20261675,
+      "kept": 8093,
+      "total": 19084,
+      "digest": "6e32c08cbf3486c5a6b61ac781eac7d7ec55a927394fb938c5424bd547dda02e"
+    }
+  ]
+}

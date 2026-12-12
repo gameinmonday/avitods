@@ -1,0 +1,14 @@
+{
+  "primary": "border",
+  "anchor": "V161 repeated",
+  "sources": {
+    "v171/contrast.py": "46196ee2b7659303cf96029584c3167c47cc694004d7a5baea4532362f720173",
+    "v177/anchors.py": "12e7c825482339af34f5b50122f0a914702e6db8534dfd8964e4b85650655357",
+    "v176/guard.py": "5705224d0d8847a58b07e2a2a57a8bbb530cc55de76c81cee2dbd8d01ab9145e"
+  },
+  "motivation": "The V177 ordering protects a viewed winner, but replacing a listing around rank ten can displace contacts. Use class probability estimates to check the membership change alone. Keep order adjustments even after a rejected replacement.",
+  "rule": "Pin the first item only if previously viewed. Accept the change in top ten membership if the sum of contact probabilities is nondecreasing under two or more V6 seeds. Control veto uses one seed of support. Control protect requires unanimous support.",
+  "gate": "Positive early, D3 with 3 parts, D4, all, late and weighted all and late vs V161. Review contact gains, partial history and gap. Historical dates extensively reused.",
+  "sha256": "2ec76e0463d6f76f5097f1d4a11a666f3e5fafc5c4688943dfd2d888d597e7e9",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

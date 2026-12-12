@@ -1,0 +1,13 @@
+{
+  "heads": {
+    "20262.npy": "2969705e76c3f04d689c17c8bc63c84afa605edcab24099882c39e238eb5bac2",
+    "67031.npy": "4178f0e74d33de60adbce9b883387348d4ad963de33f16a2d6c34695dc09681f",
+    "67049.npy": "f90732bd47bb0a9505e8abef7b38aca603c9dc35a38bfb6e5db9a84ce3aa9dce"
+  },
+  "verified_v161_top10": true,
+  "selected_for_masks": [
+    "border",
+    "veto",
+    "protect"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "selected": "veto",
+  "sha256": "185c89dbee0fd5b30f1c0705fe982ac479cecda08fccf98211c9cef644981ee0",
+  "source_sha256": {
+    "v178/edge.py": "2ec76e0463d6f76f5097f1d4a11a666f3e5fafc5c4688943dfd2d888d597e7e9",
+    "v171/decision.py": "bfe2b59e34f3dc87c2f844237bf8902a39bcff2b1a1a9f483ef5dae3ead50799",
+    "v67/export.py": "6b015f5365743855fb2165d374fc95eb5550d449e01c567d81a9021f33470a9d",
+    "v10/tiny_contacts.py": "5aea8c394c04267ba85826b3ad048420865df8025a2461a67898bdef9dee8695"
+  },
+  "priors": {
+    "161": "9e9659ac8fb81008cd3681366eaa57a10c10e306da2329eaad75ad5b3b277898",
+    "171": "a5450fb493fe5af6020630e18461bfc9358c5236abba1c08f860ab1aa85888d4"
+  },
+  "heads": {
+    "67031": "752a169ae635517a29c943406f3b80cec290dfa43996b408b9ece6122b84ae38",
+    "67049": "0ec2c53648caa20a01aa02ec92aae4becacb49fdcb814cc94bb5143b6310ba3f"
+  },
+  "rule": "Always protect the previously seen winner. For a change of top ten membership require at least one V6 seed predicting nonnegative net change in summed P(contact). Keep the proposed reordering among the incumbent ten otherwise."
+}

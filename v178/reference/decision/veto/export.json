@@ -1,0 +1,70 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "top_indices": 287393,
+  "queries_with_changed_top1_vs_v15": 1165,
+  "queries_with_changed_top10_order_vs_v15": 17951,
+  "test_fingerprint": "e67d5baccf816b64fcfcd41adbb07da8ddbd851b570cc7ddff737dcf96ea066c",
+  "csv_sha256": "e44e3067cb30e6718c06ba684df849aaa8824fe607ab07545c45dc1e2b76bb67",
+  "csv_gz_sha256": "826b1185b0c5f5dabb401d33a5c5368fe3fb0af79d1a164d9e33ba210952c8cb",
+  "packed_bytes": 262191,
+  "packed_sha256": "36f0ec687bc60007dd869ac3cf2fe24d66291658593ce903e1bc073e10055a78",
+  "v15_packed_sha256": "2a303b51da154dcca94b37bc4a93e14094e16881c75c2db1431546224cf276ac",
+  "identical_to_v15_packed": false,
+  "choice_sha256": "ec533d17d961ece2bdaec049262cfaab5bd3255d39e6d844cbb562a4f5fc4de1",
+  "accepted": [
+    "veto"
+  ],
+  "vs_v15": {
+    "changed_top1": 1165,
+    "changed_top9_positions": 53933,
+    "changed_top10_order": 17951,
+    "changed_top10_set": 8507,
+    "changed_positions": 64353
+  },
+  "vs_blend99": {
+    "changed_top1": 1261,
+    "changed_top9_positions": 58204,
+    "changed_top10_order": 19168,
+    "changed_top10_set": 9266,
+    "changed_positions": 69495
+  },
+  "source": "V171 with a viewed-winner lock and V6 contact vote on changes of top-ten membership.",
+  "n_changed_scores": 979632,
+  "n_queries_changed": 29368,
+  "score_vector_sha256": "721c95c53de2392a2f244d1317a9033a7fb98c5daa4675ae9de413da99442b24",
+  "vs_v171": {
+    "prior_packed_sha256": "1ea50e7ef390559790be264378f2b6a00bb2ce92bd6d602b1c5292be92569f01",
+    "prior_scores_sha256": "a5450fb493fe5af6020630e18461bfc9358c5236abba1c08f860ab1aa85888d4",
+    "affected_searches": 62,
+    "changed_scores": 2209,
+    "by_day": {
+      "8": {
+        "queries": 17,
+        "rows": 595
+      },
+      "9": {
+        "queries": 16,
+        "rows": 549
+      },
+      "10": {
+        "queries": 15,
+        "rows": 575
+      },
+      "11": {
+        "queries": 9,
+        "rows": 310
+      },
+      "12": {
+        "queries": 5,
+        "rows": 180
+      }
+    },
+    "head_sha256": "7fe03fbe140106f980f708d8b258956344994ce1b559bdafdaa0fb4027378286",
+    "changed_top1": 1,
+    "changed_top9_positions": 12,
+    "changed_top10_order": 62,
+    "changed_top10_set": 61,
+    "changed_positions": 73
+  }
+}
