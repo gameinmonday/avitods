@@ -1,0 +1,22 @@
+{
+  "1": {
+    "historical": 175,
+    "persist": 0,
+    "wide": 215
+  },
+  "2": {
+    "historical": 276,
+    "persist": 2,
+    "wide": 399
+  },
+  "3": {
+    "historical": 417,
+    "persist": 40,
+    "wide": 489
+  },
+  "4": {
+    "historical": 325,
+    "persist": 30,
+    "wide": 385
+  }
+}

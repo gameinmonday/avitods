@@ -1,0 +1,37 @@
+{
+  "seed": 85011,
+  "batch": 4096,
+  "epochs": 3,
+  "lr": 0.0012,
+  "design": "Same V85 loss, data, underlying initial weights, rate, schedule and complete slate batches. Add an 80 to 16 to 2 network predicting changes in both logits from the 40 hidden values and 40 within-slate z values with a variance floor of .04. Last weights start at zero.",
+  "history": {
+    "half0": [
+      0
+    ],
+    "half1": [
+      0
+    ],
+    "day1": [
+      0
+    ],
+    "day2": [
+      0,
+      1
+    ],
+    "late": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "primary": "Compare standalone p*h against V85, V86 and V6. Require gains on early, both late days and weighted late to consider rolling into the ensemble. Blend and cutoff checks compare against V102. Ensemble changes must independently pass the chronological gate.",
+  "sha256": "dc39574973713dca26299d40e03fffecd14b5c3472df024377bd6f43d0a2a40b",
+  "model_sha256": "55fb16bd87b062d20373c46b2ed5cd222f9a55e637d9c477d1a442a571252e84"
+}

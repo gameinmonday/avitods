@@ -1,0 +1,8 @@
+{
+  "primary": "surprise",
+  "anchor": "V102 different",
+  "hypothesis": "V102 D0–2 V81 softmax diagnostics: normalized gain was about 0.85 of expectation at the exact median among unviewed offers, 1.10 just below it. Common prices can match the user budget accidentally. Use expected fraction matching that exact price under a random listing from this search, so that rare exact matches get little penalty.",
+  "formula": "Unseen offers, median price and category views known. Discount exact matches by .15 scaled to 1 at a 10 percent prevalence among competing candidates; half strength for singleton reference. Controls: flat penalty, favour nearby substitutes, penalise only the extreme lower tail. No added outcomes.",
+  "gate": "Early, D3 3/5, D4, late and pooled positive vs V102. Require shifted late and all positive then both stress tests.",
+  "sha256": "07a258cf12cb982d377d45cc21da0e014a55775ab9e3f6c6ac182cd99396a6c5"
+}

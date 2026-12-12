@@ -1,0 +1,14 @@
+{
+  "selected": "veto",
+  "sha256": "73b56ecf1948e75f707c2e91ba2c9540c680b8e59ac38396cdfbc0d530c2f0c0",
+  "source_sha256": {
+    "v109/verify.py": "920bcbe99a2aef67d2d9e5b61d73322915148e3c54872d753de53076cbf6c321",
+    "v109/train.py": "df1eafbb9a15971440b97e02e1774cfea5efa023ba9833bada014af0ab80cf25",
+    "v107/model.py": "55fb16bd87b062d20373c46b2ed5cd222f9a55e637d9c477d1a442a571252e84",
+    "v108/signals.py": "e88497b5348d5b956cf2ffacca3335ceb1831af1f0f58d3e59505005c5f9d24d",
+    "v108/predict.py": "ffa5d39e204b0f9becb8c23b4bd11c1e3d5e06ee68926dc486c56e04e033c780"
+  },
+  "weights": "e2e65fa3088cc3a85a84832c5e5974ba428841387eaaa1c53958bad6a644a174",
+  "prior": "8e51bd37399748bcc90a5985de3c83bc11258a8ca8de06a7f11d9f34d1bdbb6c",
+  "rule": "Cancel the V67 exchange when the challenger expected normalized gain from V109 is no larger than the incumbent. All later adjustments unchanged."
+}

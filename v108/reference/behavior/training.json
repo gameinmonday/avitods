@@ -1,0 +1,37 @@
+{
+  "seed": 85011,
+  "batch": 4096,
+  "epochs": 3,
+  "lr": 0.0012,
+  "design": "Expand 55 inputs of V85 with 18 pre-show and context features from V108. Zero initial weights on new coordinates; all original V85 weights, data, optimizer and dropout stream matched. No labels from other rows in features. Within day 0 cross-fit, remove other half from repeat histories.",
+  "history": {
+    "half0": [
+      0
+    ],
+    "half1": [
+      0
+    ],
+    "day1": [
+      0
+    ],
+    "day2": [
+      0,
+      1
+    ],
+    "late": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "primary": "Standalone score p*h vs V85. Also test paired differences of the two tiny networks, their agreement at the cutoff and raw replacement of the one percent contribution vs V102. Require positive early, D3 with at least 3 folds, D4, late and all, reweighted late and all; perform shift checks before a release.",
+  "sha256": "60645e170172780881b1645cccfaca83d458f189e72bbb883b04aa31bc063858",
+  "inputs": "e88497b5348d5b956cf2ffacca3335ceb1831af1f0f58d3e59505005c5f9d24d"
+}

@@ -1,0 +1,39 @@
+{
+  "seed": 85011,
+  "history": {
+    "half0": [
+      0
+    ],
+    "half1": [
+      0
+    ],
+    "day1": [
+      0
+    ],
+    "day2": [
+      0,
+      1
+    ],
+    "late": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "primary": "joint full model",
+  "design": "Same V107 loss, initialization, dropout sequence, data, inference and shuffles. Expand the numerical coordinates, start new weights at zero as in V108. Complete the 2 x 2 design comparing V85, V107, V108 and V109. Compare full standalone normalized gains and run adoption checks on the best historical micro solution.",
+  "gate": "Standalone gains do not license a release. An integrated change must beat V102 on early, day 3 including at least 3 folds, day 4, late, and pooled and reweighted late and pooled. Then require both strict shift checks.",
+  "sha256": {
+    "v109/train.py": "df1eafbb9a15971440b97e02e1774cfea5efa023ba9833bada014af0ab80cf25",
+    "v107/train.py": "dc39574973713dca26299d40e03fffecd14b5c3472df024377bd6f43d0a2a40b",
+    "v107/model.py": "55fb16bd87b062d20373c46b2ed5cd222f9a55e637d9c477d1a442a571252e84",
+    "v108/signals.py": "e88497b5348d5b956cf2ffacca3335ceb1831af1f0f58d3e59505005c5f9d24d"
+  }
+}

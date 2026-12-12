@@ -1,0 +1,19 @@
+{
+  "prior_packed_sha256": "ccff81260aa0dc050ff55574e5f32982888ce022fab8d58001160cdd006225db",
+  "prior_scores_sha256": "8e51bd37399748bcc90a5985de3c83bc11258a8ca8de06a7f11d9f34d1bdbb6c",
+  "swaps": 3981,
+  "affected_searches": 995,
+  "changed_scores": 1990,
+  "by_day": {
+    "8": 212,
+    "9": 208,
+    "10": 169,
+    "11": 223,
+    "12": 183
+  },
+  "changed_top1": 0,
+  "changed_top9_positions": 250,
+  "changed_top10_order": 736,
+  "changed_top10_set": 643,
+  "changed_positions": 919
+}

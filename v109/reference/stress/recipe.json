@@ -1,0 +1,154 @@
+{
+  "masks": 12,
+  "shares": [
+    0.20311223099972758,
+    0.21298692454372106,
+    0.19160310542086625,
+    0.20794742576954509,
+    0.18435031326614001
+  ],
+  "cutoffs": [
+    0,
+    24,
+    48,
+    72,
+    96
+  ],
+  "coverage": {
+    "3": [
+      {
+        "kept": 18301,
+        "swaps": 2482,
+        "cancelled": 589
+      },
+      {
+        "kept": 7611,
+        "swaps": 2482,
+        "cancelled": 564
+      },
+      {
+        "kept": 7710,
+        "swaps": 2482,
+        "cancelled": 564
+      },
+      {
+        "kept": 7726,
+        "swaps": 2482,
+        "cancelled": 571
+      },
+      {
+        "kept": 7746,
+        "swaps": 2482,
+        "cancelled": 560
+      },
+      {
+        "kept": 7686,
+        "swaps": 2482,
+        "cancelled": 562
+      },
+      {
+        "kept": 7637,
+        "swaps": 2482,
+        "cancelled": 568
+      },
+      {
+        "kept": 7742,
+        "swaps": 2482,
+        "cancelled": 567
+      },
+      {
+        "kept": 7710,
+        "swaps": 2482,
+        "cancelled": 566
+      },
+      {
+        "kept": 7655,
+        "swaps": 2482,
+        "cancelled": 576
+      },
+      {
+        "kept": 7640,
+        "swaps": 2482,
+        "cancelled": 570
+      },
+      {
+        "kept": 7681,
+        "swaps": 2482,
+        "cancelled": 566
+      },
+      {
+        "kept": 7700,
+        "swaps": 2482,
+        "cancelled": 557
+      }
+    ],
+    "4": [
+      {
+        "kept": 19084,
+        "swaps": 2453,
+        "cancelled": 635
+      },
+      {
+        "kept": 7973,
+        "swaps": 2453,
+        "cancelled": 607
+      },
+      {
+        "kept": 7987,
+        "swaps": 2453,
+        "cancelled": 622
+      },
+      {
+        "kept": 8125,
+        "swaps": 2453,
+        "cancelled": 610
+      },
+      {
+        "kept": 7861,
+        "swaps": 2453,
+        "cancelled": 616
+      },
+      {
+        "kept": 8078,
+        "swaps": 2453,
+        "cancelled": 623
+      },
+      {
+        "kept": 8009,
+        "swaps": 2453,
+        "cancelled": 608
+      },
+      {
+        "kept": 8057,
+        "swaps": 2453,
+        "cancelled": 606
+      },
+      {
+        "kept": 7903,
+        "swaps": 2453,
+        "cancelled": 606
+      },
+      {
+        "kept": 7975,
+        "swaps": 2453,
+        "cancelled": 620
+      },
+      {
+        "kept": 8077,
+        "swaps": 2453,
+        "cancelled": 618
+      },
+      {
+        "kept": 8023,
+        "swaps": 2453,
+        "cancelled": 614
+      },
+      {
+        "kept": 8093,
+        "swaps": 2453,
+        "cancelled": 609
+      }
+    ]
+  },
+  "checks": "Recompute V109 earlier slate features and inference on complete affected slates after each exposure mask. View censoring applies to the downstream V102 terms as before. Supplied history counts in the neural network inputs held constant, as in V6. All 12 V102 reference means identical."
+}

@@ -1,0 +1,11 @@
+{
+  "primary": "paired",
+  "anchor": "V102 different",
+  "controls": [
+    "veto",
+    "blend"
+  ],
+  "rule": "Before adding context to V102 change only the one percent neural term. Keep the frozen blend99 and add one percent of the paired difference of query-standardized V107 and V85 gains. Recompute V12 and V67 exchange. Control vetoes V67 swaps if V107 disagrees, other control replaces the 1% with V107. All higher-level layers are held fixed.",
+  "gate": "Improvement on early dates, D3 with >=3 positive folds, D4, late, total, weighted late and total, then stress and shift checks.",
+  "sha256": "a6d65e410b3c96974d83fd0e6c2892bb7ec693a65a78c3580b4c5381e1ad44ba"
+}

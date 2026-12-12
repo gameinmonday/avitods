@@ -1,0 +1,8 @@
+{
+  "anchor": "V102 different",
+  "primary": "tie",
+  "plan": "V85,107,108,109 averaged 0.300228 standalone. Only on slates left unchanged by the V67 cutoff, use their common preference to break a tie of exactly four to four in the V3 ballots. Require original mean micro probabilities to increase on both heads. No score margin tuning. Preserve the V67 choices for all other slates.",
+  "controls": "Require >=5 votes instead if the mean V6 vote was insufficient, veto unchanged V67 edits only on unanimous disagreement, or replace 1 percent by the mean normalized predictions. The first two rules may make one change at the cutoff. Keep the later V102 residuals.",
+  "gate": "Positive early, D3 including at least 3 folds, D4, late, all, shifted late and shifted all vs V102; then both thinned shift tests.",
+  "sha256": "1e3ea01ea390216e62d11d47258a564073911790b5d07e364e00e23f8379cd89"
+}

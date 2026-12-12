@@ -1,0 +1,8 @@
+{
+  "primary": "conditional",
+  "anchor": "V109 veto",
+  "motivation": "The V109 veto reduced NDCG on slates with contacts. Separate direct contact effects and changes in other openings. Check whether preserving swaps with an increasing estimated contact fraction can avoid the observed debit.",
+  "rule": "Keep the swap when the incoming item has higher P(contact given action) under the mean V6 heads, or require all three independently; third control protects pairs with more than a 1.5x increase of contact probability. Only cases that V109 would have undone can change.",
+  "gate": "Early, D3 3/5 parts, D4, late, all, shifted late and all positive relative to V109. Positive contact-stratum effect, nonnegative direct contact component. Stress before release.",
+  "sha256": "12ca57e4fc3c2f2e813495b4494782d9212e900b52d32988eb4a5f246784f9b7"
+}

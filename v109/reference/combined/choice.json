@@ -1,0 +1,6 @@
+{
+  "primary": "paired",
+  "plan": "Same interventions and V102 gate as V107-8. V109 uses both changes. The paired control is V85. Also report all four standalone networks and the four-way mean before touching V102.",
+  "hypothesis": "Adaptive query-wise normalization may be more effective with behavior and activation features visible in hidden vectors.",
+  "sha256": "920bcbe99a2aef67d2d9e5b61d73322915148e3c54872d753de53076cbf6c321"
+}

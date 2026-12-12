@@ -1,0 +1,35 @@
+{
+  "primary": "historical",
+  "anchor": "V102 different",
+  "schedule": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      0,
+      1,
+      2
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "hypothesis": "A seller posting many listings can have one listing left in today’s most relevant group. Earlier simultaneous peers may reveal this even if none remain. Use previous dates and pre-show features only.",
+  "rule": "For each exact item take the most recent date with at least one neighbouring listing published within (0,90) seconds. Require consistent item age progression with dates and unchanged price. Apply half the V102 effect when the current nearest gap exceeds 90s. Controls require two separate dates of support or accept ties in prior dates.",
+  "acceptance": "D0 unchanged, early and D3 3/5, D4, late, and all positive vs V102 including shifted late and shifted total. Conditional upon these run shift checks before a release.",
+  "sha256": "2d527e415e2e52906485592f2e16884d76770e7f419353b1a8d07f877eee0f37"
+}

@@ -1,0 +1,14 @@
+{
+  "initialized_like_v85": true,
+  "query_count": 53,
+  "checked_batches": [
+    2,
+    64,
+    4096
+  ],
+  "first_query_max_delta": 3.725290298461914e-09,
+  "max_batch_delta": 1.4901161193847656e-08,
+  "max_reverse_delta": 2.60770320892334e-08,
+  "partial_query_rejected": true,
+  "parameters": 79163
+}
