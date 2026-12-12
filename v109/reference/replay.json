@@ -1,0 +1,37 @@
+{
+  "sha256": {
+    "submission-top10.txt": "3ec285b6f690638140e033e0b7a428c2de962898a383c061176a0b29a0e847e2",
+    "submission.csv": "cd2c2ee8a567893bd00ad995d684899a7212401e1db9c1feb777ec5d6c2341cc",
+    "submission.csv.gz": "3969c0e68ad73cef4dbefdda2c94e4923e75cf1d488fd65534c766253d4caf08"
+  },
+  "matches_frozen_release": {
+    "submission-top10.txt": true,
+    "submission.csv": true,
+    "submission.csv.gz": true
+  },
+  "mode": "reuse explicit components",
+  "version": 109,
+  "commands": [
+    "python -m v109.export"
+  ],
+  "source_commit": "a6e6920198e55736bb6bb167cade04be5d81c949",
+  "score_array_sha256": "1bec70e5616af19c7183da9e43cdc359e28fc0c802cbe85d0aa151c8465941dd",
+  "micro107_standalone_check": {
+    "rows": 979632,
+    "queries": 29368,
+    "both_heads_exact": true,
+    "features_recomputed": true
+  },
+  "micro108_standalone_check": {
+    "rows": 979632,
+    "queries": 29368,
+    "both_heads_exact": true,
+    "features_recomputed": true
+  },
+  "micro109_standalone_check": {
+    "rows": 979632,
+    "queries": 29368,
+    "both_heads_exact": true,
+    "features_recomputed": true
+  }
+}
