@@ -1,0 +1,14 @@
+{
+  "selected": "middle",
+  "sha256": "304e7f603c7e38396b30c787da3d9ac5712d0e1aa85eeb0687d203351460e517",
+  "source_sha256": {
+    "v201/decision.py": "6d340acd22e8f2241cab464d09d119ed137cb5739152194b1a8feefdea5c3e14",
+    "v201/sequence.py": "b0adf1a8b58775ef5f1cfc2c83e3fb5848e887093475086e82d47f14a302210e",
+    "v196/history.py": "a5e36489f68eb8a3a04b09b4ceef251445096beee15807d10faa8a96916ce11f",
+    "v180/context.py": "724ebe6a933e7b74b21e824d27704afb252b53ed420961710c6d86ccad2b182e",
+    "v206/export.py": "4c029972825ff2763c97d17c64c118cfe3686591016816bed1e916b7ab0eba8f"
+  },
+  "prior": "1293dcba56b093a2157c6e6fa9ae07a3b085b856034a698de3553fac4cfb6fed",
+  "prior_packed": "b101a8c689f59bd98ac9d26106d88faa35ac3029b8cd0e4c16693eb13f7aad62",
+  "rule": "Preserve V201 outside positions 4..10. For each eligible unseen offer, x=tanh(log(price/median)/.25), B=mean sign(median-other_price) among other unseen peers, W the pCTR-weighted mean. Apply clip(.10*x*B+clip(.60*x*(B-W),-.20,.20),-.25,.25) inside the band and reassign sorted V201 magnitudes to those positions."
+}

@@ -1,0 +1,38 @@
+{
+  "inputs": {
+    "mode": "row",
+    "h": 1,
+    "seeds": [
+      207101,
+      207102,
+      207103
+    ],
+    "src": {
+      "v207/boost.py": "25455de737f1c374c17f231981285365bfbae753dc696ed847edbcd74ba9ccb1",
+      "v207/groups.py": "f9a8416f6b3cd97d87555ad029468c8ad6a4ff73ad7ed9ceb15d033a71e6320e",
+      "v203/data.py": "1b57d2b217eaa610ea65435ef707907255145864ab938ca22efca55b5f24b4fb",
+      "v190/tokens.py": "772dca41fa75d868a1a8b0fd14afa37292c9b853b30f04bf2c3bfe746e993cf1"
+    }
+  },
+  "training": 6577,
+  "alternatives": 221231,
+  "features": 96,
+  "out": {
+    "1": {
+      "sha": "3dfd4ebe82ca1596f0419cf79821699dd3b7c0407740d04c7e6a6dbe07f05dd3",
+      "rows": 650481,
+      "nests": 650481,
+      "displays": 19048,
+      "multi": 18932,
+      "median": 35
+    },
+    "4": {
+      "sha": "e4f46a8a3a9d1074152407daacf0fb3d25ecaa284d6c6b9bbb711395040ee7b0",
+      "rows": 646811,
+      "nests": 646811,
+      "displays": 19084,
+      "multi": 18941,
+      "median": 35
+    }
+  }
+}

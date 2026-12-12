@@ -1,0 +1,18 @@
+{
+  "visible": {
+    "rows": 3793,
+    "queries": 1227
+  },
+  "direct": {
+    "rows": 3044,
+    "queries": 1021
+  },
+  "both": {
+    "rows": 2521,
+    "queries": 844
+  },
+  "corrective": {
+    "rows": 3991,
+    "queries": 1349
+  }
+}

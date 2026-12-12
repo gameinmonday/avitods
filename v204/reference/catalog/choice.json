@@ -1,0 +1,26 @@
+{
+  "primary": "directed",
+  "anchor": "V201 follow",
+  "sources": {
+    "v201/sequence.py": "b0adf1a8b58775ef5f1cfc2c83e3fb5848e887093475086e82d47f14a302210e",
+    "v198/slate.py": "cc9b591c710c589f157335e83f6d4e8dcf6b26249403704ceb020c6357793b29",
+    "v200/evaluate.py": "b7d79ff323df11a4d1dd718272c55cadf89ec360a3c8b9de73543d55cf739965",
+    "v204/fit.py": "ab83b4c202654ae676225fbe34d5cc16228b3e7a129c074e7fed5b2d9cd71155",
+    "v204/pairs.cpp": "051849221616dcd5380fbb8043cf0d7adf182c88adeb76df3d6e732da64c2cbd",
+    "v204/early.py": "13c3b44bba918ac7059585d58ae75d44d040687de13feaea072319ee5499f607",
+    "v204/rules.py": "680c75902f40e5403a9b0f1d352d0e77edaffecfd9c79f469266752a73159f6b",
+    "v204/screen.py": "1eef0a50236982113a53dc8fabfb50f0fcf91b3de3a24966928c5acd4344de04",
+    "v204/compare.py": "87f251a247257f0fa0545b4392502f9038d8e0309e1cc378c070951d10fb48bf",
+    "results_v204/proxy.json": "5f115eb4d1b04d554ef28c6c9a870fae65d63446f404f204b045b89b5def0386",
+    "results_v204/screen.csv": "98ab36d3df78cf4abc18975ab27459e5af16e149c8893af42d2d30d522d77cfd",
+    "results_v204/segments.csv": "97221b2abb582223cef0da2a23b2575396e80888dcd64e6b5fbb2288359493fc"
+  },
+  "hypothesis": "A newer or cheaper near-duplicate may reveal a catalog listing that remains overestimated. Estimate the likeness of a pair to staggered co-posts without targets. Seller identity cannot be observed.",
+  "proxy": "Balanced regularized logistic regression on 48 features of titles and prices. Positive pairs 0 < time difference <= 40s. For each endpoint, corrupt the other endpoint by the nearest eligible item at least a day away in the same slate and same location. Two opposite folds on D0. Train D0 for D1, D0–1 for D2, D0–2 for D3–4. Gap uses D0 only.",
+  "development": "Exploratory screen on D0–2 only. For pairs 90s to one day apart: residuals negative on every day for identical titles with proxy logit >=0, also for newer and cheaper peers at >=1.5. Directional rule had the largest early gain, but changing membership hurt direct contacts. Freeze membership for the primary.",
+  "rule": "Both titles 4+ tokens with >=2 lexical tokens, same location and positive prices. Only change unseen items. Require 90s < posting gap <= one day. Subtract .2 for a matching normalized title if proxy logit >=0, another .1 if also has any cheaper peer at >=0. Subtract .15 each if there is a newer peer, a newer and cheaper peer, or >=2 peers in one time band (split at 1h), all at >=1.5. Cap .4. Compare quantized logits (0.05 units). Keep V201 first 10 items and rerank within those ten.",
+  "controls": "Free unlocks the cutoff. Copy only uses the matching title rule with a .3 penalty and fixed ten. Dense uses a .3 penalty for two or more peers at >=2.5 in the same time band with no age limit. Series uses .3 on copies, .2 on equal price or newer cheaper and .15 on a corroborating second peer up to .4. Last two allow crossing the cutoff.",
+  "gate": "Positive D0–2, D3 (3/5 groups), D4, late, all, weighted late/all vs V201. Inspect direct contact, D0-only transfer, masked histories if warranted. Dates reused.",
+  "sha256": "264df1bc90859a41ab046664f9f65889e7e33e06292f6430851cf2f5dac0b06b",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

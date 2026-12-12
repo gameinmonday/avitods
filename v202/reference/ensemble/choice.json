@@ -1,0 +1,21 @@
+{
+  "primary": "teacher",
+  "anchor": "V183 expensive",
+  "seeds": [
+    190101,
+    202101,
+    202102,
+    202103,
+    202104
+  ],
+  "source": {
+    "v190/tokens.py": "772dca41fa75d868a1a8b0fd14afa37292c9b853b30f04bf2c3bfe746e993cf1",
+    "v190/tilt.py": "381cd7bffd1bd36390876a918fab86d7622de8b0403e029ccb2d441da198794d",
+    "v190/retrieval.py": "e48148f7b65ced78e02a06b3bedbe149264ee381a0c00365946ca7f48287f9b9",
+    "v190/diagnose.py": "0ddde8d8fd36174f9a6e62b5b8004448072a6b003a333ffd7b8077de01634386"
+  },
+  "question": "V190 teacher was positive on D4 and on both domain-weighted summaries but negative overall. Does averaging five instances improve transfer? Same unrestricted slate reranking, same age splits, all three original hypotheses retained. Mean features before clipping.",
+  "gate": "Unweighted early D1+D2, D3 (three subgroups), D4, late, all, weighted late/all and D0→4 positive over V183. Check direct actions, masked history and stability across seeds. D0 unchanged. Reused dates.",
+  "sha256": "6597db8950689d65ad7b9918cda8e250e98c6b9c490e5f17d264f77c3e197315",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

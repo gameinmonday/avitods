@@ -1,0 +1,235 @@
+{
+  "rows": 31292,
+  "exact_research_order": true,
+  "verified_direct_contacts": true,
+  "days": [
+    {
+      "day": 0,
+      "rows": 696351,
+      "queries": 20258,
+      "evaluated": 6577,
+      "comparison": {
+        "v201": {
+          "ndcg": 0.31975393580840367,
+          "direct_contacts": 0.010800776602926406
+        },
+        "catalog": {
+          "ndcg": 0.31984312131688897,
+          "direct_contacts": 0.010790567942322766
+        },
+        "joint": {
+          "ndcg": 0.31995878619428497,
+          "direct_contacts": 0.010798791507064313
+        }
+      },
+      "catalog": {
+        "changed_top1": 77,
+        "changed_top10_order": 1222,
+        "changed_positions": 4652,
+        "changed_top10_set": 0
+      },
+      "budget": {
+        "changed_top1": 0,
+        "changed_top10_order": 5284,
+        "changed_positions": 15500,
+        "changed_top10_set": 0
+      },
+      "joint": {
+        "changed_top1": 77,
+        "changed_top10_order": 6272,
+        "changed_positions": 19732,
+        "changed_top10_set": 0
+      }
+    },
+    {
+      "day": 1,
+      "rows": 650481,
+      "queries": 19048,
+      "evaluated": 6422,
+      "comparison": {
+        "v201": {
+          "ndcg": 0.3188696219325306,
+          "direct_contacts": 0.012980338322677117
+        },
+        "catalog": {
+          "ndcg": 0.31912381715170024,
+          "direct_contacts": 0.012981061848238966
+        },
+        "joint": {
+          "ndcg": 0.3191703203100051,
+          "direct_contacts": 0.01299400605320724
+        }
+      },
+      "catalog": {
+        "changed_top1": 66,
+        "changed_top10_order": 1114,
+        "changed_positions": 4080,
+        "changed_top10_set": 0
+      },
+      "budget": {
+        "changed_top1": 0,
+        "changed_top10_order": 5167,
+        "changed_positions": 15246,
+        "changed_top10_set": 0
+      },
+      "joint": {
+        "changed_top1": 66,
+        "changed_top10_order": 6026,
+        "changed_positions": 18768,
+        "changed_top10_set": 0
+      }
+    },
+    {
+      "day": 2,
+      "rows": 618995,
+      "queries": 18349,
+      "evaluated": 5958,
+      "comparison": {
+        "v201": {
+          "ndcg": 0.31644961301993807,
+          "direct_contacts": 0.013657536647744441
+        },
+        "catalog": {
+          "ndcg": 0.31649830008424534,
+          "direct_contacts": 0.013655877359796783
+        },
+        "joint": {
+          "ndcg": 0.31659274421797906,
+          "direct_contacts": 0.01365244549342283
+        }
+      },
+      "catalog": {
+        "changed_top1": 41,
+        "changed_top10_order": 981,
+        "changed_positions": 3574,
+        "changed_top10_set": 0
+      },
+      "budget": {
+        "changed_top1": 0,
+        "changed_top10_order": 4873,
+        "changed_positions": 14262,
+        "changed_top10_set": 0
+      },
+      "joint": {
+        "changed_top1": 41,
+        "changed_top10_order": 5646,
+        "changed_positions": 17440,
+        "changed_top10_set": 0
+      }
+    },
+    {
+      "day": 3,
+      "rows": 628634,
+      "queries": 18301,
+      "evaluated": 5938,
+      "comparison": {
+        "v201": {
+          "ndcg": 0.307367206722841,
+          "direct_contacts": 0.0130458901768404
+        },
+        "catalog": {
+          "ndcg": 0.3074876648344589,
+          "direct_contacts": 0.013058082930408808
+        },
+        "joint": {
+          "ndcg": 0.30752781549580893,
+          "direct_contacts": 0.013052244171170685
+        }
+      },
+      "catalog": {
+        "changed_top1": 40,
+        "changed_top10_order": 877,
+        "changed_positions": 3130,
+        "changed_top10_set": 0
+      },
+      "budget": {
+        "changed_top1": 0,
+        "changed_top10_order": 4857,
+        "changed_positions": 13833,
+        "changed_top10_set": 0
+      },
+      "joint": {
+        "changed_top1": 40,
+        "changed_top10_order": 5579,
+        "changed_positions": 16672,
+        "changed_top10_set": 0
+      }
+    },
+    {
+      "day": 4,
+      "rows": 646811,
+      "queries": 19084,
+      "evaluated": 6397,
+      "comparison": {
+        "v201": {
+          "ndcg": 0.3096078353461708,
+          "direct_contacts": 0.012655874546294158
+        },
+        "catalog": {
+          "ndcg": 0.30966614404994736,
+          "direct_contacts": 0.012656768130077677
+        },
+        "joint": {
+          "ndcg": 0.3097544710271943,
+          "direct_contacts": 0.01264064379130192
+        }
+      },
+      "catalog": {
+        "changed_top1": 50,
+        "changed_top10_order": 911,
+        "changed_positions": 3360,
+        "changed_top10_set": 0
+      },
+      "budget": {
+        "changed_top1": 0,
+        "changed_top10_order": 5090,
+        "changed_positions": 14422,
+        "changed_top10_set": 0
+      },
+      "joint": {
+        "changed_top1": 50,
+        "changed_top10_order": 5788,
+        "changed_positions": 17314,
+        "changed_top10_set": 0
+      }
+    },
+    {
+      "day": "gap",
+      "rows": 646811,
+      "queries": 19084,
+      "evaluated": 6397,
+      "comparison": {
+        "v201": {
+          "ndcg": 0.3079676167041165,
+          "direct_contacts": 0.012746239423231269
+        },
+        "catalog": {
+          "ndcg": 0.30799704116857735,
+          "direct_contacts": 0.012745432095533322
+        },
+        "joint": {
+          "ndcg": 0.30805857002015147,
+          "direct_contacts": 0.012751038159610895
+        }
+      },
+      "catalog": {
+        "changed_top1": 45,
+        "changed_top10_order": 1040,
+        "changed_positions": 3827,
+        "changed_top10_set": 0
+      },
+      "budget": {
+        "changed_top1": 0,
+        "changed_top10_order": 5177,
+        "changed_positions": 14897,
+        "changed_top10_set": 0
+      },
+      "joint": {
+        "changed_top1": 45,
+        "changed_top10_order": 5978,
+        "changed_positions": 18230,
+        "changed_top10_set": 0
+      }
+    }
+  ]
+}

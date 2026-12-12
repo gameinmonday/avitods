@@ -1,0 +1,21 @@
+{
+  "selected": "joint",
+  "sha256": "4aeb5d7d167169398976ab972187746a495bd425065ecb35e67c4473c8328c45",
+  "source_sha256": {
+    "v201/decision.py": "6d340acd22e8f2241cab464d09d119ed137cb5739152194b1a8feefdea5c3e14",
+    "v201/sequence.py": "b0adf1a8b58775ef5f1cfc2c83e3fb5848e887093475086e82d47f14a302210e",
+    "v196/history.py": "a5e36489f68eb8a3a04b09b4ceef251445096beee15807d10faa8a96916ce11f",
+    "v180/context.py": "724ebe6a933e7b74b21e824d27704afb252b53ed420961710c6d86ccad2b182e",
+    "v198/slate.py": "cc9b591c710c589f157335e83f6d4e8dcf6b26249403704ceb020c6357793b29",
+    "v206/decision.py": "304e7f603c7e38396b30c787da3d9ac5712d0e1aa85eeb0687d203351460e517",
+    "v204/rules.py": "680c75902f40e5403a9b0f1d352d0e77edaffecfd9c79f469266752a73159f6b",
+    "v204/fit.py": "ab83b4c202654ae676225fbe34d5cc16228b3e7a129c074e7fed5b2d9cd71155",
+    "v204/pairs.cpp": "051849221616dcd5380fbb8043cf0d7adf182c88adeb76df3d6e732da64c2cbd",
+    "v209/refit.py": "09c0cc18a6f09b94f28b19fb66b13a8f9c650c83a548da447b0492710ade8e79",
+    "v209/export.py": "347dab7cd8772e5c0b2b257ef3a83d7e2a36acbfeebcbc93f78125a00f4fc2da"
+  },
+  "prior": "1293dcba56b093a2157c6e6fa9ae07a3b085b856034a698de3553fac4cfb6fed",
+  "prior_packed": "b101a8c689f59bd98ac9d26106d88faa35ac3029b8cd0e4c16693eb13f7aad62",
+  "weights_sha256": "6b6f9b102ef010cdc45903dc2c0a4d113e72457d0f7e1e4f0d4bb76f181e304a",
+  "rule": "Within V201 top ten sort by V201 plus the V204 directed correction. Retain the prior score distribution, apply V206 price competition on places 4 to 10 and preserve the score distribution once more."
+}

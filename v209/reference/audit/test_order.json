@@ -1,0 +1,28 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "catalog": {
+    "changed_top1": 72,
+    "changed_top10_order": 1355,
+    "changed_positions": 4996,
+    "changed_top10_set": 0
+  },
+  "budget": {
+    "changed_top1": 0,
+    "changed_top10_order": 7289,
+    "changed_positions": 20913,
+    "changed_top10_set": 0
+  },
+  "joint": {
+    "changed_top1": 72,
+    "changed_top10_order": 8372,
+    "changed_positions": 25386,
+    "changed_top10_set": 0
+  },
+  "exact_test_vector": true,
+  "research_permutation_on_test_matches": true,
+  "unchanged_after10": true,
+  "budget_keeps_top3": true,
+  "preserved_score_distribution": true,
+  "day_counts_verified": true
+}

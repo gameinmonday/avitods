@@ -1,0 +1,38 @@
+{
+  "8": {
+    "total": 5965,
+    "candidate": 3822,
+    "order": 1731,
+    "changed_ranks": 4950
+  },
+  "9": {
+    "total": 6255,
+    "candidate": 3828,
+    "order": 1662,
+    "changed_ranks": 4812
+  },
+  "10": {
+    "total": 5627,
+    "candidate": 3330,
+    "order": 1432,
+    "changed_ranks": 4126
+  },
+  "11": {
+    "total": 6107,
+    "candidate": 3038,
+    "order": 1311,
+    "changed_ranks": 3725
+  },
+  "12": {
+    "total": 5414,
+    "candidate": 2592,
+    "order": 1167,
+    "changed_ranks": 3331
+  },
+  "all": {
+    "total": 29368,
+    "candidate": 16610,
+    "order": 7303,
+    "changed_ranks": 20944
+  }
+}

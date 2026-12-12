@@ -1,0 +1,24 @@
+{
+  "verified": "Matches V201 control for all 61 conditions per path and all twelve masks per period. Contact and open membership are invariant at each query. V196 sources and V200 mask hashes checked before and after the replay.",
+  "input_sha256": {
+    "gap": "c0b12f040c6ada7953b941ab400523edc892cb77155d0b46894e264769aee785",
+    "d3": "d85aa9bea8574bbb776f34796e20ac0364d8c600a9b090c7f55ac3a32e27e3ef",
+    "d4": "a4e8698fb42f3d1bcd52807f389ea8eba60b87774fb33328185a5465b1b4ede3"
+  },
+  "source_sha256": {
+    "v206/checks.py": "52a4d87865ec82f945bf1258c966c49b93565bd7df13bfc2e9ef60bc532446c7",
+    "v206/gap.py": "bcc8ad9cf54b3eca9a5f28cc567831973804092d989b37c88580c3ef4cfec58f",
+    "v206/interior.py": "d70275f6e47de8349f671ade99c1f09815326b00ef0d2362fed1f49979d12546",
+    "v206/prior.sha256": "d5338dadd476b14f7aa893640039001105a9f90643f323bb04359c62b3bfcadb"
+  },
+  "checked_files": {
+    "d3.csv": "0593d19a76297469a0397739974e5adc97babae45a3319b85a723673bfe715c3",
+    "d3_masks.csv": "0f69626eb64c6e668ddb7dd03b5c567b434cd706f1516f287f1fdf0a6d056af1",
+    "d4.csv": "ee49ce14e6e0c2d2f9741852a0e7ed2cb8c48bb1957d1614ef57b2234d9fbf90",
+    "d4_masks.csv": "6089a8fba5d2d11d0230643e5143e5ee1b8bee9b37983e6a2014f154bb23009e",
+    "gap.csv": "794cd01b3abfdf0d464878b7350c74f7b900dd5cddac3558b53406982b6041e5",
+    "gap_masks.csv": "c15cbe5ca26d018f2618ed31ccdfb4e677c8b26c9b99930f2d70581a12e4b026",
+    "late.csv": "915c19f347b68323eec3b2fa25b4541d1c3158bce34524a18653a6bdb62b2679",
+    "late_masks.csv": "76f05caa0ebb61d9f042c4c43de516b1fd4dbb843a50201db59994d8674a2cfe"
+  }
+}

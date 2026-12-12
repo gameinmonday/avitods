@@ -1,0 +1,26 @@
+{
+  "copy": {
+    "rows": 6894,
+    "queries": 1763
+  },
+  "dense": {
+    "rows": 4533,
+    "queries": 1167
+  },
+  "proxy": {
+    "rows": 11579,
+    "queries": 2855
+  },
+  "pressure": {
+    "rows": 8416,
+    "queries": 2421
+  },
+  "series": {
+    "rows": 11490,
+    "queries": 3004
+  },
+  "directed": {
+    "rows": 11162,
+    "queries": 3350
+  }
+}

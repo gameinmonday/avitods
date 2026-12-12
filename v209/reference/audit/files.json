@@ -1,0 +1,22 @@
+{
+  "leader_changes": 72,
+  "rows": 979632,
+  "queries": 29368,
+  "verified_positions": 287393,
+  "index_bytes": 1,
+  "order_changes": 8372,
+  "changed_positions": 25386,
+  "test_fingerprint": "e67d5baccf816b64fcfcd41adbb07da8ddbd851b570cc7ddff737dcf96ea066c",
+  "sha256": {
+    "scores.npy": "537818f5d6a8a1ded0069222d5670620c782a0fcd82f880ad1123e5ea6ecaabb",
+    "submission.csv": "518d0946c2235639867d1ffa22ffa4e1f9a62cc699337fe98e52f31d140f552f",
+    "submission.csv.gz": "5971a20e9c80c865dd8846515231e8ff52501ed9effcfc8e11138b70da304469",
+    "submission-top10.txt": "fb7329c7c1785c31e7660eba5524bcee10f6ae9148d7cc32b040e0f0231abb56"
+  },
+  "test_and_template_order": true,
+  "verified_v201": true,
+  "regenerated_four_hashes": true,
+  "verified_gzip": true,
+  "exact_score_roundtrip": true,
+  "verified_decoded_top10": true
+}

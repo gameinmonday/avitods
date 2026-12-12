@@ -1,0 +1,23 @@
+{
+  "primary": "middle",
+  "controls": [
+    "middle_supply",
+    "middle_gap"
+  ],
+  "anchor": "V201 follow",
+  "sources": {
+    "v186/context.py": "58aa42b7893607f1f498512cd7c38cac4b99cd138a6bf571da490d771cf75296",
+    "v180/context.py": "724ebe6a933e7b74b21e824d27704afb252b53ed420961710c6d86ccad2b182e",
+    "v201/sequence.py": "b0adf1a8b58775ef5f1cfc2c83e3fb5848e887093475086e82d47f14a302210e",
+    "v196/history.py": "a5e36489f68eb8a3a04b09b4ceef251445096beee15807d10faa8a96916ce11f",
+    "v196/scarcity.py": "396bece1b8468a96e4d081825bcdd87d755aaf2bc65d8c004042b9b930175cf3",
+    "v196/interior.py": "d4ee15c2940fdf45f079b0f9d53329b84fd0cee2d49ef469fe2cda2bd9dcd0a9",
+    "v200/evaluate.py": "b7d79ff323df11a4d1dd718272c55cadf89ec360a3c8b9de73543d55cf739965",
+    "v206/prior.sha256": "d5338dadd476b14f7aa893640039001105a9f90643f323bb04359c62b3bfcadb"
+  },
+  "development": "Preserve all V196 parameters. V196 middle was suggested by the observed prefix decomposition, so reported validation and gap scores are exploratory.",
+  "rule": "Use continuous V201 values after the view-order bonus and title adjustment. Freeze V201 ranks 1–3 and after 10. Only sort positions 4–10 by continuous V201 plus the combined price-side correction (controls isolate supply and pCTR-weighted terms). Preserve lexical item tie breaks.",
+  "gate": "Positive D0–2 aggregate, D3 with 3 of 5 positive groups, D4, late, total and both weighted summaries vs V201. Inspect direct contact, D0→4 and censored histories. Historical dates reused.",
+  "sha256": "d70275f6e47de8349f671ade99c1f09815326b00ef0d2362fed1f49979d12546",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

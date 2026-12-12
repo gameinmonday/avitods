@@ -1,0 +1,18 @@
+{
+  "primary": "joint",
+  "anchor": "V201 follow",
+  "sources": {
+    "v186/context.py": "58aa42b7893607f1f498512cd7c38cac4b99cd138a6bf571da490d771cf75296",
+    "v194/interval.py": "0889c68144501994222c1fa65af3ad89bef5dc5524ff9614c4df037899114942",
+    "v198/slate.py": "cc9b591c710c589f157335e83f6d4e8dcf6b26249403704ceb020c6357793b29",
+    "v199/evidence.py": "8b8fc2c7b9965b7788c4cfba517611e25179c0d7da7daa2521592e55d1fca18d",
+    "v199/middle.py": "54881f08ea15d416e72ae238cb98364c9db9468079f3cccb12d0c20e77cf6e35",
+    "v201/sequence.py": "b0adf1a8b58775ef5f1cfc2c83e3fb5848e887093475086e82d47f14a302210e"
+  },
+  "motivation": "The V199 middle correction applies to unseen short titles only. The V194 following bonus applies to previously viewed items only. Their direct effects do not overlap, although changes can interact through ranks. V199 has broad uncertainty in D0→4. The first discount jump exceeds .36, which can dominate several successful changes below it.",
+  "rule": "Apply the V194 following bonus, keep the resulting ten, and reorder jointly using V198 reordered and V199 middle.",
+  "controls": "guard also freezes the V201 winner. common replaces V199 middle with V199 common. combined keeps the V201 winner and applies both non-overlapping V199 effects inside the remaining nine.",
+  "gate": "Relative to V201 follow require positive D0–2 aggregate, D3 including at least three positive groups, D4, late, all, weighted late/all. Check history masks on D3+D4 and D0→4, direct contact utility and sensitivity to the largest effects. Dates reused, no new holdout.",
+  "sha256": "1482be58a88c3a045204c654b1a2b754e142ed70d64106bfc643b3483fb6f7ed",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

@@ -1,0 +1,19 @@
+{
+  "primary": "joint",
+  "anchor": "V201 follow",
+  "source": {
+    "v203/check.py": "81e60792fb0976b7d5301cb366757fcbf5f4dabeeb7efade1791562ba6aaa577",
+    "v204/rules.py": "680c75902f40e5403a9b0f1d352d0e77edaffecfd9c79f469266752a73159f6b",
+    "v204/fit.py": "ab83b4c202654ae676225fbe34d5cc16228b3e7a129c074e7fed5b2d9cd71155",
+    "v204/pairs.cpp": "051849221616dcd5380fbb8043cf0d7adf182c88adeb76df3d6e732da64c2cbd",
+    "v196/scarcity.py": "396bece1b8468a96e4d081825bcdd87d755aaf2bc65d8c004042b9b930175cf3",
+    "v196/history.py": "a5e36489f68eb8a3a04b09b4ceef251445096beee15807d10faa8a96916ce11f",
+    "v198/slate.py": "cc9b591c710c589f157335e83f6d4e8dcf6b26249403704ceb020c6357793b29",
+    "v201/sequence.py": "b0adf1a8b58775ef5f1cfc2c83e3fb5848e887093475086e82d47f14a302210e",
+    "v180/context.py": "724ebe6a933e7b74b21e824d27704afb252b53ed420961710c6d86ccad2b182e"
+  },
+  "rule": "Apply the frozen V204 directed correction inside V201 top ten, then V206 middle on the resulting places 4 to 10. Assign sorted pre-permutation V201 values to preserve the scale between stages. Controls reverse the two stages or restrict both to 4-10 simultaneously. No change to membership, no coefficient search.",
+  "gate": "Positive on D0–2 aggregate, both D3 and D4, at least three D3 parts, positive normal and weighted late and all and D0 to D4. Check paired effects vs both components and masked history. No new dates.",
+  "sha256": "1d2aa5a6bf4c4339d3fdbb97ba60bbc7a27d57da6e848c48cdd10f4d07d54acf",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

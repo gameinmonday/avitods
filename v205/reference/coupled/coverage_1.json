@@ -1,0 +1,22 @@
+{
+  "joint": {
+    "rows": 6931,
+    "queries": 2162,
+    "winners": 107
+  },
+  "guard": {
+    "rows": 6721,
+    "queries": 2126,
+    "winners": 0
+  },
+  "common": {
+    "rows": 366,
+    "queries": 77,
+    "winners": 4
+  },
+  "combined": {
+    "rows": 7074,
+    "queries": 2201,
+    "winners": 0
+  }
+}

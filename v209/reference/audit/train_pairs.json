@@ -1,0 +1,76 @@
+{
+  "rows": 3241272,
+  "queries": 95040,
+  "day_rows": {
+    "0": 696351,
+    "1": 650481,
+    "2": 618995,
+    "3": 628634,
+    "4": 646811
+  },
+  "statistics": {
+    "all_pairs": 57702155,
+    "source_precision_crossings_0": 0,
+    "source_precision_crossings_40": 160,
+    "source_precision_crossings_90": 105,
+    "source_precision_crossings_3600": 9,
+    "source_precision_crossings_86400": 1,
+    "training_shape_aliases": 206,
+    "within_40s": 77164,
+    "active_pairs": 432422,
+    "within_hour": 108569,
+    "scoring_shape_aliases": 461,
+    "different_discounts_if_literal_unchanged_model": 0,
+    "discount_rows": 64310
+  },
+  "gap_rows": 646811,
+  "exact_proxy_entries": 123168336,
+  "exact_gap_entries": 24578818,
+  "active_bands": [
+    "(90,3600]",
+    "(3600,86400]"
+  ],
+  "features": 48,
+  "quantized_copy_threshold": 60,
+  "quantized_peer_threshold": 90,
+  "calendar_time": "float32 difference in days times 86400 seconds",
+  "refits": [
+    {
+      "observations": 15964,
+      "max_coefficient_error": 0.0,
+      "iterations": 82
+    },
+    {
+      "observations": 14354,
+      "max_coefficient_error": 0.0,
+      "iterations": 95
+    },
+    {
+      "observations": 30318,
+      "max_coefficient_error": 0.0,
+      "iterations": 108
+    },
+    {
+      "observations": 66896,
+      "max_coefficient_error": 0.0,
+      "iterations": 159
+    },
+    {
+      "observations": 93732,
+      "max_coefficient_error": 0.0,
+      "iterations": 172
+    },
+    {
+      "observations": 151092,
+      "max_coefficient_error": 0.0,
+      "iterations": 176
+    }
+  ],
+  "oriented_pairs_by_day": [
+    30318,
+    36578,
+    26836,
+    27716,
+    29644
+  ]
+}

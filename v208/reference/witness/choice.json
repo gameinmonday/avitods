@@ -1,0 +1,18 @@
+{
+  "primary": "visible",
+  "anchor": "V201 follow",
+  "sources": {
+    "v205/coupled.py": "1482be58a88c3a045204c654b1a2b754e142ed70d64106bfc643b3483fb6f7ed",
+    "v208/early.py": "a646bce30d572998beb98857a05efffc6faf160fde623d9415e445a854b09f76",
+    "v199/middle.py": "54881f08ea15d416e72ae238cb98364c9db9468079f3cccb12d0c20e77cf6e35",
+    "v201/sequence.py": "b0adf1a8b58775ef5f1cfc2c83e3fb5848e887093475086e82d47f14a302210e",
+    "results_v208/early/daily.csv": "9582457cbd0bc96670f9cac5d9bf68b80d1b524100f44123f62f4c721f81acda"
+  },
+  "motivation": "If the cheapest alternative is barely relevant to the query, treating that offer as a price anchor can lead to spurious comparisons. V205 guard was sensitive to the cold history masks. The two diagnostics use the V201 top ten and the raw pCTR ordering. No new numerical thresholds.",
+  "development": "Exploratory analysis on D0–2 only in v208.early. Use the same price shifts as V199 without changing their size or sign. Both V205 and previous analyses used these dates.",
+  "rule": "Preserve V201 top position and top-ten membership. Apply V199 middle only if an item at the comparison price is in the V201 ten. Evaluate the rule again under every censored history, preserving the incumbent V201 ranking for that history.",
+  "controls": "direct requires some minimum-price item to have at least the candidate pCTR. both requires the two checks to pass at group level, potentially by different tied listings. Corrective is an additional exploratory control suggested by the D0–2 diagnostic before evaluation. Apply the moderate bonus when the cheapest item has at least as high a pCTR (+18.93 versus -0.06 normalized gain residual). Apply the high-price penalty when the cheaper item has lower pCTR (-13.33 residual and negative on each early date).",
+  "gate": "Relative to V201 require positive D0–2 pooled, D3 including three of its parts, D4, late, all, weighted late/all, full and masked D0→4 transfer, and masked late. Check direct contacts separately.",
+  "sha256": "43bc88ae75b446961df35ac62ef67bff71342a74ee01a72ddd7b23639e7e50ec",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

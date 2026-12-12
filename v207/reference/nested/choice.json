@@ -1,0 +1,15 @@
+{
+  "primary": "pooled",
+  "anchor": "V201 follow",
+  "source": {
+    "v207/boost.py": "25455de737f1c374c17f231981285365bfbae753dc696ed847edbcd74ba9ccb1",
+    "v207/groups.py": "f9a8416f6b3cd97d87555ad029468c8ad6a4ff73ad7ed9ceb15d033a71e6320e",
+    "v203/check.py": "81e60792fb0976b7d5301cb366757fcbf5f4dabeeb7efade1791562ba6aaa577",
+    "v209/combine.py": "1d2aa5a6bf4c4339d3fdbb97ba60bbc7a27d57da6e848c48cdd10f4d07d54acf"
+  },
+  "training": "Chronological D0→1, D0–1→2, D0–2→3,4, gap D0→4. D0 unchanged. Only training displays with any action. Fit grouped multinomial cross-entropy on target mass / IDCG. Group alternatives by first word beyond query, by relative price and by common category history. Each starts with log pCTR sum. Separate per-offer model uses the same loss and rows.",
+  "rule": "Compare log predicted mass for each group against logsumexp of predicted individual members. Center residual per display and subtract the expected offset over all offers. Clip at ±0.10 after multiplying by 0.10. Average across groupings. Sort the V201 first ten or only positions 4-10, without changing membership. Flat local score as control.",
+  "gate": "D1–2 and both D3/D4 positive, at least three D3 parts, positive normal and weighted all and late and D0→D4. Inspect direct contact and stability. Dates reused.",
+  "sha256": "224099fc93cce4073e2ad42c3257406607693ed633ea719454c8be666af7221a",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

@@ -1,0 +1,23 @@
+{
+  "primary": "context",
+  "anchor": "V201 follow",
+  "seeds": [
+    203101
+  ],
+  "modes": [
+    "edge",
+    "plain",
+    "local"
+  ],
+  "source": {
+    "v203/data.py": "1b57d2b217eaa610ea65435ef707907255145864ab938ca22efca55b5f24b4fb",
+    "v203/model.py": "1ccc37a202c6391fe151435b1ab1d5d66c1fe5f36922b9e49cec4ab2a88fe531",
+    "v203/train.py": "2cdc46caed31e62836c40bee77c2b6b745ad93021e7234371d9a649037fd8c99",
+    "v203/check.py": "81e60792fb0976b7d5301cb366757fcbf5f4dabeeb7efade1791562ba6aaa577",
+    "v196/interior.py": "d4ee15c2940fdf45f079b0f9d53329b84fd0cee2d49ef469fe2cda2bd9dcd0a9"
+  },
+  "rule": "Use chronological OOF logits only, D0 unchanged. Compare set, neutral attention and local model at same .04 z-score weight inside 10. Separate auxiliary measures for attention-only component, full reranking, inner 4-10, and action logit plus conditional contact value.",
+  "gate": "D1–2 and both D3 and D4, weighted and normal, contact and D0→4. Dates reused. Seed 203101 independently, then fixed three-seed mean across all controls.",
+  "sha256": "f9f11ee35c4fa9a5ac07a6fa68b2669a820d0cb30dec0c8602737d8ff20f5a08",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

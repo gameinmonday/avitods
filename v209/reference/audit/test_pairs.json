@@ -1,0 +1,35 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "day_rows": {
+    "8": 198917,
+    "9": 206947,
+    "10": 189393,
+    "11": 202955,
+    "12": 181420
+  },
+  "statistics": {
+    "all_pairs": 16839929,
+    "source_precision_crossings_0": 0,
+    "source_precision_crossings_40": 49,
+    "source_precision_crossings_90": 30,
+    "source_precision_crossings_3600": 1,
+    "source_precision_crossings_86400": 0,
+    "active_pairs": 123453,
+    "within_hour": 28597,
+    "scoring_shape_aliases": 141,
+    "different_discounts_if_literal_unchanged_model": 0,
+    "discount_rows": 17081
+  },
+  "gap_rows": 0,
+  "exact_proxy_entries": 37226016,
+  "exact_gap_entries": 0,
+  "active_bands": [
+    "(90,3600]",
+    "(3600,86400]"
+  ],
+  "features": 48,
+  "quantized_copy_threshold": 60,
+  "quantized_peer_threshold": 90,
+  "calendar_time": "float32 difference in days times 86400 seconds"
+}
