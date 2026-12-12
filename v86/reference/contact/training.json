@@ -1,0 +1,36 @@
+{
+  "seed": 85011,
+  "batch": 4096,
+  "epochs": 3,
+  "lr": 0.0012,
+  "design": "V85 with the conditional contact loss and the expected linear gain score of V6. Same training rows, dropout, initialization (including zero bias for head 2), AdamW, epochs, batch order and no post-training calibration.",
+  "history": {
+    "half0": [
+      0
+    ],
+    "half1": [
+      0
+    ],
+    "day1": [
+      0
+    ],
+    "day2": [
+      0,
+      1
+    ],
+    "late": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "primary": "Disallow V67 swaps if the new network disagrees, otherwise keep V81. Controls use it alone as the last needed cut-off vote instead of two V67 heads, and add one percent of its log expected normalized gains before V12 in place of V6. Compare with V81 on all days, D3 >=3 folds, D4, early, weighted overall/late.",
+  "sha256": "2aaa821e818427d5e22af1e82e6983bd046344d820ed879d9fafbc4b775bd185"
+}

@@ -1,0 +1,15 @@
+{
+  "primary": "pair_posterior",
+  "controls": [
+    "exact_pairs",
+    "unconditioned"
+  ],
+  "anchor": "Frozen V81 two_days on V67 mean_cutoff. Match both archived per-query metrics.",
+  "hypothesis": "For exactly two historical category views with observed prices, their arithmetic midpoint is the supplied median M. Without a visible previously viewed listing, use the price distribution of other current category peers and this constraint to infer plausible historical price alternatives.",
+  "eligibility": "One search, exactly two views, positive finite median and prices, identical category-history count, time and median signature, no previously viewed listing in this signature, and at least six currently priced comparable listings. The time field only identifies identical signatures. No age, day, price history or actions are used as predictors.",
+  "estimate": "Each pair of distinct peer rows (u,v), both different from scored i, has weight exp(-abs(log((u+v)/(2*M)))/.035) for distance <=.15. Treat both latent historical prices symmetrically. K(i,u)=exp(-abs(log(i/u))/.55). Compare expected K to K(i,M). Shrink by e/(e+4) where e is the total weight of unordered pairs. Center shifts within the current logical-category subgroup and clip .16 times the centered change to +/- .12.",
+  "controls_rule": "Exact pairs use the same method with midpoint equal to M (absolute tolerance .01, relative 1e-6). Unconditioned uses the mean K to other individual peers with the primary reliability, ignoring the price-pair midpoint constraint in its prior.",
+  "assumptions": "Current assortment approximates the historic assortment. Missing historical prices or two views of the same listing can change interpretation of the aggregate median. The exercise reconstructs a distribution, not a known past price.",
+  "gate": "Primary must improve early D0-2, D3 (at least three of five folds), D4, pooled and late under raw and fixed V11 odds, vs V81. Secondary reference V67. Reused validation dates.",
+  "sha256": "1d94bc09939b046a3ecdcb403dc0a88f7d08b0c36a0d1fed37c964f80274509f"
+}

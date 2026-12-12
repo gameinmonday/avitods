@@ -1,0 +1,27 @@
+{
+  "primary": "peer",
+  "idea": "In the supplied search slates all location codes are identical. The local pooled term duplicates the slate mean. Change only this pool to close substitutes, using log price windows with width log(1.6). Stagger their origin by one third for each seed to smooth the group edges. Separate missing price bucket. Reuse the same 3 seeds, train optimizer, EMA, final two epochs, and test-time averaging as V2. All training uses active past searches.",
+  "windows": {
+    "half0": "results_all_days/work/day0_fold0",
+    "half1": "results_all_days/work/day0_fold1",
+    "day1": "all_days/work/day1",
+    "day2": "fold2",
+    "late": ".",
+    "test": "."
+  },
+  "seeds": [
+    418,
+    971,
+    6082
+  ],
+  "epochs": [
+    3,
+    4
+  ],
+  "controls": [
+    "replace",
+    "ballot"
+  ],
+  "gate": "Positive early, D3 with at least 3 winning folds, D4, pooled and late unweighted and shifted versus V81. Stress before release.",
+  "sha256": "ae09d65f98dab15b0c6cb5bc5d31e311ee6f163e79a9968494808462da6ac4f8"
+}

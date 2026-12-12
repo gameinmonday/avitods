@@ -1,0 +1,11 @@
+{
+  "day": 3,
+  "training_dates": [
+    0,
+    1
+  ],
+  "historical_informative_pairs": 16963,
+  "eligible_pairs": 138001,
+  "changed_queries": 3848,
+  "positive_weight_pairs_for_future": 6813
+}

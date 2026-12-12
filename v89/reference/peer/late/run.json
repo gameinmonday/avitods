@@ -1,0 +1,12 @@
+{
+  "input": {
+    "train": {
+      "queries": 95040,
+      "rows": 3241272
+    }
+  },
+  "active_train": 18882,
+  "predicted": 1275445,
+  "sha256": "89b12ce8afeefc194266917f36ed15905fcb153d67d8b95cc483f3632d7d0d9a",
+  "stage": "late"
+}

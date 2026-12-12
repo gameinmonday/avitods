@@ -1,0 +1,70 @@
+{
+  "primary": "substitute_duel",
+  "anchor": "V81 two_days",
+  "schedule": {
+    "0": [],
+    "1": [],
+    "2": [
+      0
+    ],
+    "3": [
+      0,
+      1
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "feature_names": [
+    "log_price",
+    "log_age",
+    "budget_distance",
+    "view_count",
+    "pctr_percentile",
+    "log_title_modifiers",
+    "peer_price_distance",
+    "peer_price_discount",
+    "location_share",
+    "modifier_jaccard",
+    "exact_title",
+    "same_location",
+    "both_priced",
+    "same_budget",
+    "v81_gap",
+    "rank_of_upper",
+    "rank_distance",
+    "comparable_others",
+    "log_query_size"
+  ],
+  "params": {
+    "objective": "binary",
+    "num_leaves": 5,
+    "max_depth": 3,
+    "learning_rate": 0.055,
+    "min_data_in_leaf": 110,
+    "lambda_l2": 20.0,
+    "max_bin": 31,
+    "metric": "None",
+    "num_threads": 1,
+    "deterministic": true,
+    "force_col_wise": true,
+    "verbosity": -1,
+    "seed": 88023
+  },
+  "trees": 50,
+  "pairs": "Top 13 in V81, max 3 positions apart, upper in top10, V81 gap <=0.85. Exact title or nonempty intersection of title words absent from query with Jaccard>=.20. Require unique V81 endpoint scores. Modifier token identity only, per V31.",
+  "peers": "Each endpoint takes the mean log-price of other linked alternatives incident to it in that same V81 pair graph, excluding its present opponent. No other query used.",
+  "training": "Add both orientations of pairs where labels differ. Binary preference weighted by absolute gain difference / full-query ideal DCG * absolute top10 discount difference. Nonconstant, complete historical eligible queries. Fixed 0.7*V81 pair-score difference as offset.",
+  "inference": "Antisymmetrize the tree logit correction, shrink to .35 and add the signed 0.7*V81 gap. Only adjacent pairs with gap<=.20 and positive challenger log-odds after shrink. Exchange at most one pair per search, maximizing the discounted excess win probability. Position 10 can exchange with position 11. All comparisons within identical existing scores excluded.",
+  "gate": "Positive D2, D3 with >=3/5 fold wins, D4 and weighted and unweighted late/all versus V81.",
+  "sha256": "a45f2e20d3bf3747208452ff7f51046ef44f27980b7c833982c20a412ea0c87d"
+}

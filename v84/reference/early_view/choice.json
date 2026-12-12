@@ -1,0 +1,9 @@
+{
+  "primary": "early_view",
+  "anchor": "V81 two_days",
+  "motivation": "On visible past views, listing age in hours minus time since the latest recorded view has a 3h lower bound. Approximate how long the listing had been present at that view. The three hour offset is a proxy, with no use of absolute timestamps.",
+  "rule": "If a known item was last viewed very soon after its publication, increase the score of other recently posted, unseen listings in this same slate, with a larger increase for listings published after that old view. Give a smaller bonus on the item itself for a repeated view. Max 0.16. Use elapsed times supplied in the row. No cross-slate matching.",
+  "controls": "Repeat bonus alone or unseen alternative alone. No test-day information.",
+  "gate": "Require positive early, both late days, at least 3/5 D3 folds and positive late and total both raw and shifted vs V81 two_days.",
+  "sha256": "d6c46e7f5954ac26dec6eec0e6c5b233d061b801fc716f1d5bc4faeea83d456f"
+}

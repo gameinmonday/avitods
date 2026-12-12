@@ -1,0 +1,41 @@
+{
+  "seed": 85011,
+  "batch": 4096,
+  "epochs": 3,
+  "lr": 0.0012,
+  "design": "V6 architecture, trained from scratch with the engagement probability p and h=E[target/IDCG | engagement]. Use binary cross entropy with soft h targets for engaged rows and the usual complete-slate loss for log(p*h). No calibration examples held out. Auxiliary text-to-pCTR Huber. No prior label injection.",
+  "history": {
+    "half0": [
+      0
+    ],
+    "half1": [
+      0
+    ],
+    "day1": [
+      0
+    ],
+    "day2": [
+      0,
+      1
+    ],
+    "late": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "primary": "Disallow V67 swaps if the new network disagrees, otherwise keep V81. Controls use it alone as the last needed cut-off vote instead of two V67 heads, and add one percent of its log expected normalized gains before V12 in place of V6. Compare with V81 on all days, D3 >=3 folds, D4, early, weighted overall/late.",
+  "choices": [
+    "veto",
+    "utility",
+    "blend"
+  ],
+  "sha256": "b7872eb036860e5e1f2b91e9761ac5cf0ebce65e98e8f7338c6b1ad1afcd7bf0"
+}

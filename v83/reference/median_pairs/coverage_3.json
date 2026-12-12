@@ -1,0 +1,10 @@
+{
+  "eligible_subgroups": 337,
+  "eligible_rows": 10360,
+  "rows_reliability_above_half": 5281,
+  "affected": {
+    "pair_posterior": 7496,
+    "exact_pairs": 3232,
+    "unconditioned": 7496
+  }
+}

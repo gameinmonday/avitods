@@ -1,0 +1,8 @@
+{
+  "primary": "veto",
+  "anchor": "V81 two_days",
+  "idea": "The 48h pricing rule is stronger than V67 overall but slightly weaker on slates with contacts. Compare the same 3 out-of-fold networks before and after V81. Cancel the edit for a search only if all three predict a reduction of the sum of P(contact) discounted in the top ten.",
+  "controls": "Veto by two networks, veto by all three using expected target instead of contact. Check both full and contact subsets. No threshold fit and no extra retrospective information.",
+  "gate": "Require positive early, D3 (3/5 parts), D4, all, late, both weighted and unweighted vs V81. Require positive aggregate contact subset vs V81. Require stress test before release.",
+  "sha256": "e71297084c2de08f59a5e6ec2a2dcf20b7bfa27b3c93f6339ef6f3622e25a3ab"
+}

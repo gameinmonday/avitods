@@ -1,0 +1,8 @@
+{
+  "primary": "conditional",
+  "anchor": "V81 two_days",
+  "motivation": "V85 alone beats V6 across five dates. Replacing the 1% blend by its log expected reward hurts. Retain the original calibrated probability of action and replace just the conditional utility. Keep V67 boundary policy.",
+  "controls": "Use raw predicted V85 normalized gain (no log transform), or introduce a damped offset .18*log(E[y/IDCG|action] / E[y|action]) at the end of V81. The latter estimates the cost of normalization projected onto the V85 and matched V86 outputs. Center within list and cap at 0.1. No new parameters fitted.",
+  "gate": "Improve early and both late dates, D3 >=3 folds, both raw and shifted total and late vs V81. Stress before release.",
+  "sha256": "d5e9f33b79fc8a492e799bd349c8fd7108b821fea6abe9155a7da67a3f12b258"
+}

@@ -1,6 +1,8 @@
 # Ранжирование объявлений для поиска
 
-[V81 с просмотренными товарами за 48 часов](v81/README.md) получила 0,313649 NDCG@10 на пяти исторических днях. Для сборки установите зависимости из раздела о V3 и выполните `python -m v45.reproduce --version 81 --data-dir data --work-dir ../v81-clean`. [Сравнение по дням](v81/reference/comparison.csv) · [Проверка на неполной истории](v81/reference/stress/summary.csv) · [V79](v79/README.md) · [V67](v67/README.md) · [V59](v59/README.md) · [V45](v45/README.md)
+[V81 с просмотренными товарами за 48 часов](v81/README.md) получила 0,313649 NDCG@10 на пяти исторических днях. Для сборки установите зависимости из раздела о V3 и выполните `python -m v45.reproduce --version 81 --data-dir data --work-dir ../v81-clean`. [Сравнение по дням](v89/reference/comparison.csv) · [Проверка на неполной истории](v81/reference/stress/summary.csv) · [V79](v79/README.md) · [V67](v67/README.md) · [V59](v59/README.md) · [V45](v45/README.md)
+
+[Отдельная нейросеть V85](v85/README.md) предсказывает нормированный вклад и даёт 0,296485 NDCG@10. Код, веса и сравнение с V6 и V86 доступны отдельно.
 
 ## Базовый ансамбль V3
 
