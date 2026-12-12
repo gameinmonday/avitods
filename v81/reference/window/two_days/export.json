@@ -1,0 +1,54 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "top_indices": 287393,
+  "queries_with_changed_top1_vs_v15": 1039,
+  "queries_with_changed_top10_order_vs_v15": 17049,
+  "test_fingerprint": "e67d5baccf816b64fcfcd41adbb07da8ddbd851b570cc7ddff737dcf96ea066c",
+  "csv_sha256": "e059d816d38bd45ecae63ec00f696bcda51400b408bbd85054db781c0edea483",
+  "csv_gz_sha256": "ea27020e86d07f7c65133cf1921746d5e2b85c60e4a305b389e6cd140bca0f89",
+  "packed_bytes": 262207,
+  "packed_sha256": "5c3c6cad4f7a47ed6f09bc8fc7c34ac6ce5b5a75a92c17e2169c116bf2f944f5",
+  "v15_packed_sha256": "2a303b51da154dcca94b37bc4a93e14094e16881c75c2db1431546224cf276ac",
+  "identical_to_v15_packed": false,
+  "choice_sha256": "295c1bfdc5ed4a3b2656ada5c65d470c046d99d156b80e8cb06546485af4dc60",
+  "accepted": [
+    "two_days"
+  ],
+  "vs_v15": {
+    "changed_top1": 1039,
+    "changed_top9_positions": 48971,
+    "changed_top10_order": 17049,
+    "changed_top10_set": 7474,
+    "changed_positions": 58422
+  },
+  "vs_blend99": {
+    "changed_top1": 1141,
+    "changed_top9_positions": 53466,
+    "changed_top10_order": 18825,
+    "changed_top10_set": 9070,
+    "changed_positions": 64561
+  },
+  "source": "V67 plus price anchor from views strictly less than 48h old. Selected after comparison of three windows.",
+  "n_changed_scores": 979632,
+  "n_queries_changed": 29368,
+  "score_vector_sha256": "e6b0d4114a02b215cf3a29e8dff9a50aa4bf7ef439e58b78d7102839c4b9fb5f",
+  "vs_v67": {
+    "prior_packed_sha256": "5d966ccca5b5c08cf8e87778cb68c67b25cfb45912a4cbd5de6ebece8a927a9f",
+    "prior_scores_sha256": "1f93005f0677d45425410dc34740a560a50f9c04e01c5c89d731615230c90c2a",
+    "changed_scores": 11092,
+    "affected_searches": 376,
+    "by_day": {
+      "8": 308,
+      "9": 68,
+      "10": 0,
+      "11": 0,
+      "12": 0
+    },
+    "changed_top1": 1,
+    "changed_top9_positions": 338,
+    "changed_top10_order": 154,
+    "changed_top10_set": 36,
+    "changed_positions": 398
+  }
+}

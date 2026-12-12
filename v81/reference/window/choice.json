@@ -1,0 +1,11 @@
+{
+  "primary": "last_day",
+  "controls": [
+    "two_days",
+    "smooth"
+  ],
+  "idea": "V79 gave no clear benefit under simulated loss of the last 1–4 days of history. Use a recent price only while its actual age is below one 24h action horizon. Controls use two days, and an additional 24h half life.",
+  "restriction": "Within-query group and observed category count/price/time. Keep all previous item view flags intact. This eligibility requirement uses only the age of a supplied pre-show view. It never uses a day ID. V67 is unchanged if no sufficiently recent comparable viewed item exists.",
+  "gate": "Early, D3>=3 folds, D4, late and all raw and shifted positive vs V67. Require positive mixed late under V79 stress vs both V67 and V79 for a test candidate. These are exploratory analyses on previously used days.",
+  "sha256": "80e7f92712a03fcb66ff15f2095ac458799fd23b9699836afd6a9d09f56ccc12"
+}

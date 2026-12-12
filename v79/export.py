@@ -22,7 +22,7 @@ def filehash(path):
         return hashlib.file_digest(s,'sha256').hexdigest()
 
 
-def score(b,base):
+def load67(b,base):
     cached=PRIOR/'scores.npy'
     if cached.is_file():
         if filehash(cached)!=V67_SCORES:raise ValueError('Archived V67 scores differ from its frozen release')
@@ -33,6 +33,11 @@ def score(b,base):
         if hashlib.sha256(serialized.getbuffer()).hexdigest()!=V67_SCORES:
             raise ValueError('Reconstructed V67 scores differ from the frozen release')
     np.testing.assert_array_equal(b.d.rows,np.arange(len(old)))
+    return old
+
+
+def score(b,base):
+    old=load67(b,base)
     a=np.load(ROOT/'cache/X_test.npy',mmap_mode='r')
     updates,coverage=corrections(b.d.group,a)
     new=old+updates[:,0];del updates

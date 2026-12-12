@@ -1,6 +1,6 @@
 # Ранжирование объявлений для поиска
 
-Для сборки [V67 с тремя микромоделями](v67/README.md) установите зависимости из раздела о V3 ниже и выполните `python -m v45.reproduce --version 67 --data-dir data --work-dir ../v67-clean`. [Сравнение по пяти дням](v80/reference/comparison.csv) · [Проверка на неполной истории](v67/reference/stress/README.md) · [V59](v59/README.md) · [V45](v45/README.md)
+[V81 с просмотренными товарами за 48 часов](v81/README.md) получила 0,313649 NDCG@10 на пяти исторических днях. Для сборки установите зависимости из раздела о V3 и выполните `python -m v45.reproduce --version 81 --data-dir data --work-dir ../v81-clean`. [Сравнение по дням](v81/reference/comparison.csv) · [Проверка на неполной истории](v81/reference/stress/summary.csv) · [V79](v79/README.md) · [V67](v67/README.md) · [V59](v59/README.md) · [V45](v45/README.md)
 
 ## Базовый ансамбль V3
 

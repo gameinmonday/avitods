@@ -1,6 +1,6 @@
 # V67. Три микромодели на границе первой десятки
 
-[Скачать TXT](https://poisk-stepik-d7r3h2.drycharm67.chatgpt.site/#v67) · [CSV и CSV.GZ](https://poisk-stepik-d7r3h2.drycharm67.chatgpt.site/#full67) · [Сравнение по пяти дням](../v80/reference/comparison.csv)
+[Скачать TXT](https://poisk-stepik-d7r3h2.drycharm67.chatgpt.site/#v67) · [CSV и CSV.GZ](https://poisk-stepik-d7r3h2.drycharm67.chatgpt.site/#full67) · [Сравнение по пяти дням](../v81/reference/comparison.csv)
 
 | Версия | День 0 | День 1 | День 2 | День 3 | День 4 | Все дни |
 |---|---:|---:|---:|---:|---:|---:|
