@@ -1,0 +1,8 @@
+{
+  "primary": "both",
+  "anchor": "V109 veto",
+  "diagnostic": "Days 0–2, v121.early. The bottom price decile had +6.8% more mass than expected, and the top percentile +11.9%. This last group typically includes the most expensive item. Many other groupings explored.",
+  "rule": "Monotone ramp for each tail from percentile 0.2 and 0.8 to +0.08 at 0 and 1 respectively, attenuate nominal prices <=10 and slates with a single price. Use the existing average-rank percentile, without re-fitting. Controls separate each tail.",
+  "gate": "Positive pooled D0-2, D3 with 3 folds, D4, total, late and both weighted totals vs V109. Stress and temporal gap before adoption.",
+  "sha256": "a053e416cb8f2b92e3b528c402fa6d01e12854d33afbbc688ab83725d5a2c59f"
+}

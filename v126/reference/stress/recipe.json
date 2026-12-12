@@ -1,0 +1,1435 @@
+{
+  "masks": 12,
+  "shares": [
+    0.20311223099972758,
+    0.21298692454372106,
+    0.19160310542086625,
+    0.20794742576954509,
+    0.18435031326614001
+  ],
+  "cutoffs": [
+    0,
+    24,
+    48,
+    72,
+    96
+  ],
+  "coverage": {
+    "3": [
+      {
+        "kept": 18301,
+        "swaps": 2482,
+        "cancelled": 589,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 1660,
+              "queries": 319
+            },
+            "v118": {
+              "rows": 2728,
+              "queries": 679
+            }
+          }
+        }
+      },
+      {
+        "kept": 7611,
+        "swaps": 2482,
+        "cancelled": 564,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 765,
+              "queries": 167
+            },
+            "v118": {
+              "rows": 1139,
+              "queries": 319
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 768,
+              "queries": 167
+            },
+            "v118": {
+              "rows": 1146,
+              "queries": 319
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 769,
+              "queries": 167
+            },
+            "v118": {
+              "rows": 1152,
+              "queries": 319
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 770,
+              "queries": 167
+            },
+            "v118": {
+              "rows": 1153,
+              "queries": 319
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 770,
+              "queries": 167
+            },
+            "v118": {
+              "rows": 1153,
+              "queries": 319
+            }
+          }
+        }
+      },
+      {
+        "kept": 7710,
+        "swaps": 2482,
+        "cancelled": 564,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 707,
+              "queries": 161
+            },
+            "v118": {
+              "rows": 1022,
+              "queries": 308
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 712,
+              "queries": 161
+            },
+            "v118": {
+              "rows": 1028,
+              "queries": 309
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 713,
+              "queries": 161
+            },
+            "v118": {
+              "rows": 1029,
+              "queries": 309
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 713,
+              "queries": 161
+            },
+            "v118": {
+              "rows": 1029,
+              "queries": 309
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 713,
+              "queries": 161
+            },
+            "v118": {
+              "rows": 1029,
+              "queries": 309
+            }
+          }
+        }
+      },
+      {
+        "kept": 7726,
+        "swaps": 2482,
+        "cancelled": 571,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 682,
+              "queries": 134
+            },
+            "v118": {
+              "rows": 922,
+              "queries": 259
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 689,
+              "queries": 134
+            },
+            "v118": {
+              "rows": 931,
+              "queries": 261
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 690,
+              "queries": 134
+            },
+            "v118": {
+              "rows": 932,
+              "queries": 261
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 690,
+              "queries": 134
+            },
+            "v118": {
+              "rows": 932,
+              "queries": 261
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 690,
+              "queries": 134
+            },
+            "v118": {
+              "rows": 932,
+              "queries": 261
+            }
+          }
+        }
+      },
+      {
+        "kept": 7746,
+        "swaps": 2482,
+        "cancelled": 560,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 927,
+              "queries": 158
+            },
+            "v118": {
+              "rows": 1351,
+              "queries": 300
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 932,
+              "queries": 158
+            },
+            "v118": {
+              "rows": 1365,
+              "queries": 300
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 938,
+              "queries": 158
+            },
+            "v118": {
+              "rows": 1373,
+              "queries": 301
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 938,
+              "queries": 158
+            },
+            "v118": {
+              "rows": 1373,
+              "queries": 301
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 938,
+              "queries": 158
+            },
+            "v118": {
+              "rows": 1373,
+              "queries": 301
+            }
+          }
+        }
+      },
+      {
+        "kept": 7686,
+        "swaps": 2482,
+        "cancelled": 562,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 787,
+              "queries": 135
+            },
+            "v118": {
+              "rows": 1093,
+              "queries": 290
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 793,
+              "queries": 135
+            },
+            "v118": {
+              "rows": 1102,
+              "queries": 291
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 794,
+              "queries": 135
+            },
+            "v118": {
+              "rows": 1104,
+              "queries": 291
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 794,
+              "queries": 135
+            },
+            "v118": {
+              "rows": 1105,
+              "queries": 292
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 794,
+              "queries": 135
+            },
+            "v118": {
+              "rows": 1105,
+              "queries": 292
+            }
+          }
+        }
+      },
+      {
+        "kept": 7637,
+        "swaps": 2482,
+        "cancelled": 568,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 692,
+              "queries": 151
+            },
+            "v118": {
+              "rows": 1164,
+              "queries": 311
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 697,
+              "queries": 151
+            },
+            "v118": {
+              "rows": 1169,
+              "queries": 311
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 698,
+              "queries": 151
+            },
+            "v118": {
+              "rows": 1171,
+              "queries": 311
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 698,
+              "queries": 151
+            },
+            "v118": {
+              "rows": 1171,
+              "queries": 311
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 698,
+              "queries": 151
+            },
+            "v118": {
+              "rows": 1171,
+              "queries": 311
+            }
+          }
+        }
+      },
+      {
+        "kept": 7742,
+        "swaps": 2482,
+        "cancelled": 567,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 771,
+              "queries": 156
+            },
+            "v118": {
+              "rows": 1080,
+              "queries": 309
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 771,
+              "queries": 156
+            },
+            "v118": {
+              "rows": 1080,
+              "queries": 309
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 772,
+              "queries": 156
+            },
+            "v118": {
+              "rows": 1082,
+              "queries": 310
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 772,
+              "queries": 156
+            },
+            "v118": {
+              "rows": 1084,
+              "queries": 311
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 772,
+              "queries": 156
+            },
+            "v118": {
+              "rows": 1084,
+              "queries": 311
+            }
+          }
+        }
+      },
+      {
+        "kept": 7710,
+        "swaps": 2482,
+        "cancelled": 566,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 836,
+              "queries": 159
+            },
+            "v118": {
+              "rows": 1501,
+              "queries": 322
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 842,
+              "queries": 159
+            },
+            "v118": {
+              "rows": 1510,
+              "queries": 322
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 843,
+              "queries": 159
+            },
+            "v118": {
+              "rows": 1511,
+              "queries": 322
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 843,
+              "queries": 159
+            },
+            "v118": {
+              "rows": 1511,
+              "queries": 322
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 843,
+              "queries": 159
+            },
+            "v118": {
+              "rows": 1511,
+              "queries": 322
+            }
+          }
+        }
+      },
+      {
+        "kept": 7655,
+        "swaps": 2482,
+        "cancelled": 576,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 603,
+              "queries": 143
+            },
+            "v118": {
+              "rows": 913,
+              "queries": 316
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 606,
+              "queries": 143
+            },
+            "v118": {
+              "rows": 916,
+              "queries": 316
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 608,
+              "queries": 143
+            },
+            "v118": {
+              "rows": 918,
+              "queries": 316
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 608,
+              "queries": 143
+            },
+            "v118": {
+              "rows": 918,
+              "queries": 316
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 608,
+              "queries": 143
+            },
+            "v118": {
+              "rows": 918,
+              "queries": 316
+            }
+          }
+        }
+      },
+      {
+        "kept": 7640,
+        "swaps": 2482,
+        "cancelled": 570,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 626,
+              "queries": 136
+            },
+            "v118": {
+              "rows": 1052,
+              "queries": 289
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 632,
+              "queries": 136
+            },
+            "v118": {
+              "rows": 1059,
+              "queries": 289
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 633,
+              "queries": 136
+            },
+            "v118": {
+              "rows": 1060,
+              "queries": 289
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 633,
+              "queries": 136
+            },
+            "v118": {
+              "rows": 1060,
+              "queries": 289
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 633,
+              "queries": 136
+            },
+            "v118": {
+              "rows": 1060,
+              "queries": 289
+            }
+          }
+        }
+      },
+      {
+        "kept": 7681,
+        "swaps": 2482,
+        "cancelled": 566,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 681,
+              "queries": 136
+            },
+            "v118": {
+              "rows": 989,
+              "queries": 276
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 682,
+              "queries": 136
+            },
+            "v118": {
+              "rows": 990,
+              "queries": 276
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 688,
+              "queries": 136
+            },
+            "v118": {
+              "rows": 996,
+              "queries": 276
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 688,
+              "queries": 136
+            },
+            "v118": {
+              "rows": 997,
+              "queries": 277
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 688,
+              "queries": 136
+            },
+            "v118": {
+              "rows": 997,
+              "queries": 277
+            }
+          }
+        }
+      },
+      {
+        "kept": 7700,
+        "swaps": 2482,
+        "cancelled": 557,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 723,
+              "queries": 139
+            },
+            "v118": {
+              "rows": 1179,
+              "queries": 292
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 724,
+              "queries": 139
+            },
+            "v118": {
+              "rows": 1181,
+              "queries": 292
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 729,
+              "queries": 139
+            },
+            "v118": {
+              "rows": 1187,
+              "queries": 292
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 729,
+              "queries": 139
+            },
+            "v118": {
+              "rows": 1187,
+              "queries": 292
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 729,
+              "queries": 139
+            },
+            "v118": {
+              "rows": 1187,
+              "queries": 292
+            }
+          }
+        }
+      }
+    ],
+    "4": [
+      {
+        "kept": 19084,
+        "swaps": 2453,
+        "cancelled": 635,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 1592,
+              "queries": 340
+            },
+            "v118": {
+              "rows": 2680,
+              "queries": 729
+            }
+          }
+        }
+      },
+      {
+        "kept": 7973,
+        "swaps": 2453,
+        "cancelled": 607,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 700,
+              "queries": 151
+            },
+            "v118": {
+              "rows": 1152,
+              "queries": 318
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 704,
+              "queries": 151
+            },
+            "v118": {
+              "rows": 1157,
+              "queries": 318
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 708,
+              "queries": 151
+            },
+            "v118": {
+              "rows": 1162,
+              "queries": 318
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 708,
+              "queries": 151
+            },
+            "v118": {
+              "rows": 1165,
+              "queries": 318
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 711,
+              "queries": 151
+            },
+            "v118": {
+              "rows": 1168,
+              "queries": 318
+            }
+          }
+        }
+      },
+      {
+        "kept": 7987,
+        "swaps": 2453,
+        "cancelled": 622,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 698,
+              "queries": 172
+            },
+            "v118": {
+              "rows": 1080,
+              "queries": 315
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 699,
+              "queries": 172
+            },
+            "v118": {
+              "rows": 1081,
+              "queries": 315
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 702,
+              "queries": 173
+            },
+            "v118": {
+              "rows": 1085,
+              "queries": 316
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 702,
+              "queries": 173
+            },
+            "v118": {
+              "rows": 1085,
+              "queries": 316
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 706,
+              "queries": 173
+            },
+            "v118": {
+              "rows": 1089,
+              "queries": 316
+            }
+          }
+        }
+      },
+      {
+        "kept": 8125,
+        "swaps": 2453,
+        "cancelled": 610,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 593,
+              "queries": 159
+            },
+            "v118": {
+              "rows": 973,
+              "queries": 318
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 593,
+              "queries": 159
+            },
+            "v118": {
+              "rows": 973,
+              "queries": 318
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 593,
+              "queries": 159
+            },
+            "v118": {
+              "rows": 976,
+              "queries": 318
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 593,
+              "queries": 159
+            },
+            "v118": {
+              "rows": 976,
+              "queries": 318
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 594,
+              "queries": 159
+            },
+            "v118": {
+              "rows": 977,
+              "queries": 318
+            }
+          }
+        }
+      },
+      {
+        "kept": 7861,
+        "swaps": 2453,
+        "cancelled": 616,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 791,
+              "queries": 169
+            },
+            "v118": {
+              "rows": 1123,
+              "queries": 314
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 797,
+              "queries": 169
+            },
+            "v118": {
+              "rows": 1130,
+              "queries": 314
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 800,
+              "queries": 169
+            },
+            "v118": {
+              "rows": 1135,
+              "queries": 314
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 800,
+              "queries": 169
+            },
+            "v118": {
+              "rows": 1135,
+              "queries": 314
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 801,
+              "queries": 169
+            },
+            "v118": {
+              "rows": 1136,
+              "queries": 314
+            }
+          }
+        }
+      },
+      {
+        "kept": 8078,
+        "swaps": 2453,
+        "cancelled": 623,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 626,
+              "queries": 158
+            },
+            "v118": {
+              "rows": 1029,
+              "queries": 310
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 627,
+              "queries": 158
+            },
+            "v118": {
+              "rows": 1031,
+              "queries": 310
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 631,
+              "queries": 158
+            },
+            "v118": {
+              "rows": 1035,
+              "queries": 310
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 631,
+              "queries": 158
+            },
+            "v118": {
+              "rows": 1035,
+              "queries": 310
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 631,
+              "queries": 158
+            },
+            "v118": {
+              "rows": 1035,
+              "queries": 310
+            }
+          }
+        }
+      },
+      {
+        "kept": 8009,
+        "swaps": 2453,
+        "cancelled": 608,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 619,
+              "queries": 173
+            },
+            "v118": {
+              "rows": 1160,
+              "queries": 348
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 619,
+              "queries": 173
+            },
+            "v118": {
+              "rows": 1161,
+              "queries": 348
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 623,
+              "queries": 173
+            },
+            "v118": {
+              "rows": 1166,
+              "queries": 348
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 624,
+              "queries": 173
+            },
+            "v118": {
+              "rows": 1167,
+              "queries": 348
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 625,
+              "queries": 173
+            },
+            "v118": {
+              "rows": 1168,
+              "queries": 348
+            }
+          }
+        }
+      },
+      {
+        "kept": 8057,
+        "swaps": 2453,
+        "cancelled": 606,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 633,
+              "queries": 162
+            },
+            "v118": {
+              "rows": 1014,
+              "queries": 298
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 636,
+              "queries": 162
+            },
+            "v118": {
+              "rows": 1017,
+              "queries": 298
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 642,
+              "queries": 162
+            },
+            "v118": {
+              "rows": 1026,
+              "queries": 298
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 642,
+              "queries": 162
+            },
+            "v118": {
+              "rows": 1026,
+              "queries": 298
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 642,
+              "queries": 162
+            },
+            "v118": {
+              "rows": 1026,
+              "queries": 298
+            }
+          }
+        }
+      },
+      {
+        "kept": 7903,
+        "swaps": 2453,
+        "cancelled": 606,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 635,
+              "queries": 152
+            },
+            "v118": {
+              "rows": 1036,
+              "queries": 328
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 635,
+              "queries": 152
+            },
+            "v118": {
+              "rows": 1036,
+              "queries": 328
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 641,
+              "queries": 152
+            },
+            "v118": {
+              "rows": 1047,
+              "queries": 328
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 643,
+              "queries": 152
+            },
+            "v118": {
+              "rows": 1051,
+              "queries": 328
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 645,
+              "queries": 152
+            },
+            "v118": {
+              "rows": 1053,
+              "queries": 328
+            }
+          }
+        }
+      },
+      {
+        "kept": 7975,
+        "swaps": 2453,
+        "cancelled": 620,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 741,
+              "queries": 144
+            },
+            "v118": {
+              "rows": 1207,
+              "queries": 320
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 749,
+              "queries": 144
+            },
+            "v118": {
+              "rows": 1215,
+              "queries": 320
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 751,
+              "queries": 144
+            },
+            "v118": {
+              "rows": 1220,
+              "queries": 320
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 751,
+              "queries": 144
+            },
+            "v118": {
+              "rows": 1220,
+              "queries": 320
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 751,
+              "queries": 144
+            },
+            "v118": {
+              "rows": 1220,
+              "queries": 320
+            }
+          }
+        }
+      },
+      {
+        "kept": 8077,
+        "swaps": 2453,
+        "cancelled": 618,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 751,
+              "queries": 160
+            },
+            "v118": {
+              "rows": 1279,
+              "queries": 344
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 756,
+              "queries": 160
+            },
+            "v118": {
+              "rows": 1287,
+              "queries": 344
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 759,
+              "queries": 161
+            },
+            "v118": {
+              "rows": 1294,
+              "queries": 345
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 759,
+              "queries": 161
+            },
+            "v118": {
+              "rows": 1295,
+              "queries": 345
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 761,
+              "queries": 161
+            },
+            "v118": {
+              "rows": 1297,
+              "queries": 345
+            }
+          }
+        }
+      },
+      {
+        "kept": 8023,
+        "swaps": 2453,
+        "cancelled": 614,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 764,
+              "queries": 169
+            },
+            "v118": {
+              "rows": 1298,
+              "queries": 316
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 764,
+              "queries": 169
+            },
+            "v118": {
+              "rows": 1299,
+              "queries": 316
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 771,
+              "queries": 169
+            },
+            "v118": {
+              "rows": 1309,
+              "queries": 316
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 772,
+              "queries": 169
+            },
+            "v118": {
+              "rows": 1310,
+              "queries": 316
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 774,
+              "queries": 169
+            },
+            "v118": {
+              "rows": 1312,
+              "queries": 316
+            }
+          }
+        }
+      },
+      {
+        "kept": 8093,
+        "swaps": 2453,
+        "cancelled": 609,
+        "active": {
+          "0": {
+            "triad": {
+              "rows": 768,
+              "queries": 187
+            },
+            "v118": {
+              "rows": 1234,
+              "queries": 347
+            }
+          },
+          "24": {
+            "triad": {
+              "rows": 772,
+              "queries": 187
+            },
+            "v118": {
+              "rows": 1240,
+              "queries": 347
+            }
+          },
+          "48": {
+            "triad": {
+              "rows": 778,
+              "queries": 188
+            },
+            "v118": {
+              "rows": 1249,
+              "queries": 348
+            }
+          },
+          "72": {
+            "triad": {
+              "rows": 778,
+              "queries": 188
+            },
+            "v118": {
+              "rows": 1250,
+              "queries": 348
+            }
+          },
+          "96": {
+            "triad": {
+              "rows": 782,
+              "queries": 188
+            },
+            "v118": {
+              "rows": 1254,
+              "queries": 348
+            }
+          }
+        }
+      }
+    ]
+  },
+  "source_sha256": {
+    "v126/fan.py": "8138c292ff9b5b1abe74e03d3cbdedaa10f639dd0b01db04fc64aa6dcd6c5f6e",
+    "v126/stress.py": "822bf965ce686f731b566c734fbe0dda310938ab19e3cec44584e81679c33fc9",
+    "v118/trajectory.py": "0d8e0677309876a7fa8f1a12ee37c97bd4ee616e88cc0a4bd31c6b5128d7c777",
+    "v118/skip.py": "9cf0e62bf053e94080fa2a41b3a5648d0252f28e27cdd71004b7419051eba8a9",
+    "v118/stress.py": "ed729cb55e07824836347e8c3bd47d186272c40e678bbae82edd7ea498c954b7",
+    "v109/stress.py": "164689d6f9eab1c68b6cba0d1f8f6c5f578382fc4ee71ebc160ed3b2e1df4ccf"
+  },
+  "checks": "Recompute V109, V118 and V126 under each matched mask and horizon. Verify all V118 and V109 daily means, V118 counts at all cutoffs and V109 swap and retention counts. Check item and contact direct decomposition query by query. Slot deltas are net numbers, averaged over masks. Gain deltas use full IDCG and equal query weights.",
+  "peak_mib": 2530.31640625
+}

@@ -1,0 +1,14 @@
+{
+  "double": {
+    "rows": 810,
+    "queries": 176
+  },
+  "triad": {
+    "rows": 176,
+    "queries": 56
+  },
+  "outside": {
+    "rows": 634,
+    "queries": 145
+  }
+}

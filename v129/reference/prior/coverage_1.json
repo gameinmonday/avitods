@@ -1,0 +1,14 @@
+{
+  "joint": {
+    "rows": 5478,
+    "queries": 372
+  },
+  "word": {
+    "rows": 2563,
+    "queries": 348
+  },
+  "budget": {
+    "rows": 3665,
+    "queries": 109
+  }
+}

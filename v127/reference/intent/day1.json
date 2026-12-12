@@ -1,0 +1,20 @@
+{
+  "relative": {
+    "dates": [],
+    "threshold": null,
+    "active": 0,
+    "queries": 19048
+  },
+  "absolute": {
+    "dates": [],
+    "threshold": null,
+    "active": 0,
+    "queries": 19048
+  },
+  "leaders": {
+    "dates": [],
+    "threshold": null,
+    "active": 0,
+    "queries": 19048
+  }
+}

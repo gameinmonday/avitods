@@ -1,0 +1,8 @@
+{
+  "primary": "joint",
+  "anchor": "V109 veto",
+  "motivation": "V40 and V81 find tastes from viewed items which are present in the current slate. Use the missing evidence from viewed alternatives in a single earlier, corroborated, same-day slate.",
+  "rule": "Require a V118 link and positive history. A viewed item must be missing from the current slate. Match category view count, median price, location, and lag-adjusted hours since the category view to within 90 seconds. These are anonymous context proxies. A shared extra title word not already supported by V40 gives +0.10 scaled for rarity. A missing recent price uses the V81 kernel at .10 scale, only in the absence of any visible recent source. Controls use one signal at a time. Only pre-show views.",
+  "gate": "Positive early days pooled, D3 with >=3 parts, D4, late and full, reweighted late and full relative to V109. Then stress and gap. Historical data reused.",
+  "sha256": "920f24624df75a014e1189db6865a4e6071848a25c682a300d0baa8c60452bec"
+}

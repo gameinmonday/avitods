@@ -1,0 +1,8 @@
+{
+  "gradient_error": 1.7240844862875804e-10,
+  "diagonal_hessian_error": 3.6509099077264295e-08,
+  "queries": 4,
+  "zero_gain": true,
+  "singleton": true,
+  "shift_invariant": true
+}

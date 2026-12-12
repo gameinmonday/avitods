@@ -1,0 +1,10 @@
+{
+  "primary": "relative",
+  "anchor": "V109 veto",
+  "source": "V125 context",
+  "network": "V112 expected and normalized heads",
+  "rule": "Run V125 on complete slates only above upper quartile of OOF query contact tendency from allowed historical dates. Primary: sum of P(contact) / sum of P(action). Controls: absolute sum of P(contact), or share in V109 top 10. No modification on dates 0 and 1.",
+  "motivation": "The V125 context variant helped the direct contact contribution on all three active dates, hurt clicks on D3. Use forecasts, never actual contacts, to identify slates for the adjustment.",
+  "gate": "Positive D2, D3 with >=3 positive parts, D4, all, late and weighted late and all, positive direct contact effect and contact-stratum gain versus V109. Then stress/gap. Validation dates have been reused.",
+  "sha256": "7c733c540e5ec1b4b3aa40a88a12f1843d851f700d1a2fcd88f01b718da959b1"
+}

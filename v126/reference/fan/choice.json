@@ -1,0 +1,8 @@
+{
+  "primary": "double",
+  "anchor": "V109 veto",
+  "hypothesis": "V118 requires B to share listings with an older slate A even if A and B were different pages. Search for two different corroborated older sets visible from the current C directly, with a real minimum time separation. Require the returning item to have been absent from B.",
+  "rule": "Take the most recent supported B as in V118. A contributes at least two other-or-own prior pointers into C, each with lag 2..1800s, total span at most 20s and minimum delay at least 20s longer than B. Require same location and prior view counts, unviewed item and no occurrence in B. Same magnitude as V118. Triad requires A also to be the prior of B. Outside considers only A that is not the prior of B.",
+  "gate": "All development dates pooled, D3 and >=3 D3 parts, D4, all, late, weighted all and late positive vs V109 then stress and gap. Reuses all dates previously inspected.",
+  "sha256": "8138c292ff9b5b1abe74e03d3cbdedaa10f639dd0b01db04fc64aa6dcd6c5f6e"
+}

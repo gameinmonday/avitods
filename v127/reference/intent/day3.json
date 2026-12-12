@@ -1,0 +1,29 @@
+{
+  "relative": {
+    "dates": [
+      0,
+      1
+    ],
+    "threshold": 0.028004407723451773,
+    "active": 3395,
+    "queries": 18301
+  },
+  "absolute": {
+    "dates": [
+      0,
+      1
+    ],
+    "threshold": 0.023605235981444674,
+    "active": 2412,
+    "queries": 18301
+  },
+  "leaders": {
+    "dates": [
+      0,
+      1
+    ],
+    "threshold": 0.028645387551677656,
+    "active": 4713,
+    "queries": 18301
+  }
+}
