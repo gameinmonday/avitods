@@ -1,0 +1,14 @@
+{
+  "pred_test.npy": {
+    "exact": false,
+    "changed": 979631,
+    "mae": 0.001594189575456524,
+    "max_abs": 0.11818498373031616
+  },
+  "probs_test.npy": {
+    "exact": false,
+    "changed": 2938869,
+    "mae": 0.001003304965449297,
+    "max_abs": 0.09140431880950928
+  }
+}

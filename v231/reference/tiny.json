@@ -1,0 +1,27 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "positions": 287393,
+  "input_order": [
+    "V3",
+    "V6 frozen",
+    "V6 retrained"
+  ],
+  "sha256": [
+    "3c21abb4ad973c2e0236d8d0a2682f2e6f0699593b599037d728eb07fed970e2",
+    "cc16ce18c95b882e4b4ff0f669b83b10ce658578f245927ef8b8b6763b6c70f2",
+    "2720131e6a296fac2b2e6bd2da38c735a1663bbb6cc189685efb61096f3f83e1"
+  ],
+  "only_tiny": {
+    "changed_winners": 3856,
+    "changed_positions": 142606,
+    "changed_order_or_set": 27306,
+    "changed_set": 16722
+  },
+  "blend99": {
+    "changed_winners": 42,
+    "changed_positions": 3788,
+    "changed_order_or_set": 1979,
+    "changed_set": 299
+  }
+}

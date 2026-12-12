@@ -1,0 +1,28 @@
+{
+  "settings": {
+    "seed": 20262,
+    "epochs": 3,
+    "batch_rows": 4096,
+    "lr": 0.0012,
+    "threads": 1
+  },
+  "tensors": 23,
+  "identical_tensors": 23,
+  "identical_calibration": true,
+  "pred_test.npy": {
+    "sha256": [
+      "d5273afd750c3ebcd3108b3a41a52e496116c1a97f82fa354f0ddd88e3ce7f2e",
+      "d5273afd750c3ebcd3108b3a41a52e496116c1a97f82fa354f0ddd88e3ce7f2e"
+    ],
+    "mae": 0.0,
+    "changed": 0
+  },
+  "probs_test.npy": {
+    "sha256": [
+      "f03217ebbbb121a640280c01b6e9110c6abf1cf9e0f44ba9a76e8aa624c52ef2",
+      "f03217ebbbb121a640280c01b6e9110c6abf1cf9e0f44ba9a76e8aa624c52ef2"
+    ],
+    "mae": 0.0,
+    "changed": 0
+  }
+}
