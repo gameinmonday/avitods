@@ -1,0 +1,10 @@
+{
+  "primary": "increment",
+  "anchor": "V150 both",
+  "source": "71a2a0a8c9d145708606152c4d99b7709cbb055b4562206044c3587611069c63",
+  "hypothesis": "V20 rejects neighbors with different historical counts. A small synchronous increase in category and overall activity may mean a linked display was missed.",
+  "rule": "Look back to the closest strictly younger exposure to each item. Require at least three matching items with matching location, positive previous total views, increase by 1..5 in both total and category views, unviewed item, elapsed time 10s..1h coherent to 20s. Penalize unviewed repeats by up to .32 with attenuation for a nearly identical slate. Controls require category recency compatible with elapsed time or allow up to 6h. Shared context cannot establish common identity.",
+  "gate": "Positive early, D3 3/5 parts, D4, late, all and weighted late and all relative to V150. Then contacts, stress and temporal gap.",
+  "sha256": "117f27e517ec564c5235ef8fea6083a4ced4b80645257cd73a85ab4bd9189fc5",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

@@ -1,0 +1,11 @@
+{
+  "primary": "quantity",
+  "anchor": "V150 both",
+  "parser": "c60781d75d0a35ba9814f49c2ca25baad3ad75a0dd45e91e2c313dbbd28d0b34",
+  "hypothesis": "A unit fee for goods advertised in multiples can be mistaken for a low total price. Use customer intent for size, bundle, lot and wholesale. Distinct from the V29 catalogue label or V5 generic number/unit overlap.",
+  "rule": "Unseen items only. Add .10 for an explicit matching count, or a matching set, mixed lot or wholesale term when no count requested. Subtract .20 for a different explicit count or single offer for a set, if an exact alternative exists. Also subtract .20 for a cheap unit quote on a bundle or a cheap wholesale offer without an explicit retail option, a request for one item or wholesale. Require price positive and at most half the median of >=3 other positive-price offers without those pricing cues. Penalty takes priority.",
+  "controls": "Use the same positive component only or the same negative component only.",
+  "gate": "Positive early, D3 with three or more parts, D4, total and late, weighted late and total relative to V150 both. Nonnegative direct contact change. Require stress and temporal checks separately. Reused dates.",
+  "sha256": "a92085b5f91aec77bd20cfe4a27ae5aa31d7b54495200b2666d469e75ba38b72",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

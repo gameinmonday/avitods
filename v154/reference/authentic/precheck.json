@@ -1,0 +1,16 @@
+{
+  "primary": "selective",
+  "anchor": "V150 both",
+  "patterns": [
+    "оригинал(?:ы|ьн(?:ый|ая|ое|ые))?|original|подлинни(?:к|ки)|аутентичн\\w*",
+    "реплик[аиу]|копи[яию]|подделк[аиу]|аналог(?:и)?|имитаци[яию]|муляж\\w*|неоригинал\\w*|не оригинал\\w*|репродукци[ияю]|макет(?:ы)?|replica",
+    "пробник\\w*|отливант\\w*|распив\\w*|на разлив|на розлив|отлив\\b|пробн(?:ый|ая) (?:образец|версия)|тестер(?:ы)?|миниатюр[ауы]|декант\\w*",
+    "пуст(?:ая|ой|ые|ое) (?:короб\\w*|упаков\\w*|флакон\\w*|банк\\w*|бутыл\\w*)|только (?:короб\\w*|упаков\\w*|флакон\\w*)|(?:коробк[аиу]|упаковк[аиу]) от"
+  ],
+  "base": "4a0d28e156012e22a5fb43dde33cc806cb68dce1d02b542b8fb4304f1f5eadcd",
+  "hypothesis": "A low price for packaging, a sample or a replica may draw a good score even when the buyer asks for an original product. Require a plausible ordinary offer in the same slate.",
+  "rule": "Ignore previously viewed items, ambiguous or negated terms. Lower such an offer by .20 when its price is <=1/4 the ordinary median and it is rare, or when original is explicit. Explicit-only and all-mentions controls. A matching requested format is never penalized.",
+  "gate": "Early D3 3/5 D4 all late weighted late and all positive vs V150. Review direct contacts and robustness tests, reused dates.",
+  "sha256": "292203e669a9dc7e3f9d0e6031bda583b48a570c15abbe6e0896075132509b6d",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

@@ -1,0 +1,11 @@
+{
+  "primary": "podium",
+  "anchor": "V150 both",
+  "network": "6d3c6838586e5f741c7053ee2945c37770e810b52b4aa06d07cd5c92e2a2de76",
+  "base": "4a0d28e156012e22a5fb43dde33cc806cb68dce1d02b542b8fb4304f1f5eadcd",
+  "hypothesis": "Many small gains were outweighed by fewer large losses in V151. Keeping the original leaders may better preserve the first-place discount.",
+  "rule": "Start from V151 context, score only remaining items after locking top 3, top 9 or top 1 by V150. Ensure all locked items stay in front with no ties. The training process is unchanged.",
+  "gate": "Positive D2,D3 (3/5),D4,all,late,weighted all and late vs V150. Review actions and stress. Reused dates.",
+  "sha256": "5d57d8275d17a2b0078b4df9da42a6c8c024b5aa556c29ffeeb3906865fbc35a",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

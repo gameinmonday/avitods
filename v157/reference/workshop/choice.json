@@ -1,0 +1,14 @@
+{
+  "primary": "workshop",
+  "anchor": "V150 both",
+  "source": {
+    "v157/workshop.py": "abc83d6114240ae6e898b5721c16c1239701c31a1959f250177722d684cd8a7a",
+    "v151/context.py": "4a0d28e156012e22a5fb43dde33cc806cb68dce1d02b542b8fb4304f1f5eadcd"
+  },
+  "hypothesis": "A repair fee or the price of a damaged donor can be misread as a bargain price for an ordinary product. Both are more likely to be off-intent in a slate dominated by intact goods.",
+  "rule": "At least three ordinary offers with positive price and at least 75 percent of all listings marked ordinary. No explicit service, parts or damage request, skip already viewed listings and business category 116. Subtract .24 for a service-only title. For damaged or dismantled offers also require a price greater than zero and at most half the ordinary median. No weights fit after inspecting the labels.",
+  "controls": "Apply service-only and donor-only deductions separately.",
+  "gate": "Positive early, D3 with 3/5 parts, D4, late, all, weighted late and all vs V150. Direct contact contribution must not decrease. Stress and gap required before release. Dates reused.",
+  "sha256": "597a6a4c7b7af55e7e543a2bf18c5200337432b0cf792c55355844ba1a0fcfa1",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

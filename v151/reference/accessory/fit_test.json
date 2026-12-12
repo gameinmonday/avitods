@@ -1,0 +1,39 @@
+{
+  "days": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "nets": {
+    "context": [
+      {
+        "training_slates": 3581,
+        "positions": 7866,
+        "loss_change": -15.53948974609375,
+        "parameters": 153
+      },
+      {
+        "training_slates": 3581,
+        "positions": 7866,
+        "loss_change": -15.511520385742188,
+        "parameters": 153
+      },
+      {
+        "training_slates": 3581,
+        "positions": 7866,
+        "loss_change": -15.550506591796875,
+        "parameters": 153
+      }
+    ],
+    "linear": [
+      {
+        "training_slates": 3581,
+        "positions": 7866,
+        "loss_change": -15.67409896850586,
+        "parameters": 18
+      }
+    ]
+  }
+}

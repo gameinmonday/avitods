@@ -1,0 +1,17 @@
+{
+  "quantity": {
+    "rows": 6360,
+    "queries": 814,
+    "eligible": 221
+  },
+  "match": {
+    "rows": 5094,
+    "queries": 263,
+    "eligible": 115
+  },
+  "penalty": {
+    "rows": 1266,
+    "queries": 562,
+    "eligible": 113
+  }
+}

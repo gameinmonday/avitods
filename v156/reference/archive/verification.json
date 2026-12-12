@@ -1,0 +1,14 @@
+{
+  "train": {
+    "rows": 3241272,
+    "flags": "0273c1ca98528b762e26000b4157aaa6e0a50cb4e904168f166498dbc5fc8d64",
+    "delta": "066412844e3e3348f9331be2ebe55638db1b663eb47c612ca5e39c8a4cfef3eb",
+    "changed": 6991
+  },
+  "test": {
+    "rows": 979632,
+    "flags": "71999a009415e1a43debb49d011cd4c542224445947809efb2b6f3de9e08eebb",
+    "delta": "0ebc2c0593c3c73af8fcee9af2ffb54212be8c22bc64712e6b59d9f3f85fed40",
+    "changed": 8012
+  }
+}

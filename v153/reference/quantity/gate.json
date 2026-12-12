@@ -1,0 +1,47 @@
+{
+  "quantity": {
+    "fold_wins": 3,
+    "checks": {
+      "early": false,
+      "3": true,
+      "4": false,
+      "late": false,
+      "all": false,
+      "all_shift": false,
+      "late_shift": false,
+      "folds": true,
+      "direct_contact": true
+    },
+    "passed": false
+  },
+  "match": {
+    "fold_wins": 1,
+    "checks": {
+      "early": false,
+      "3": true,
+      "4": false,
+      "late": false,
+      "all": false,
+      "all_shift": false,
+      "late_shift": false,
+      "folds": false,
+      "direct_contact": true
+    },
+    "passed": false
+  },
+  "penalty": {
+    "fold_wins": 2,
+    "checks": {
+      "early": false,
+      "3": true,
+      "4": false,
+      "late": false,
+      "all": false,
+      "all_shift": false,
+      "late_shift": true,
+      "folds": false,
+      "direct_contact": true
+    },
+    "passed": false
+  }
+}

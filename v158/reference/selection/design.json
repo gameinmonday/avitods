@@ -1,0 +1,19 @@
+{
+  "all": {
+    "n": 31292,
+    "clusters": 17865,
+    "columns": 168,
+    "pairs": 14025,
+    "critical": 4.214858942892894
+  },
+  "late": {
+    "n": 12335,
+    "clusters": 7045,
+    "columns": 168,
+    "pairs": 14023,
+    "critical": 4.183036513117857
+  },
+  "seed": 158031,
+  "replicates": 20000,
+  "scope": "Pointwise by time window, simultaneous across every distinct pair from V109 through V156 plus V3 and 99/1. Gaussian cluster multiplier with common weights for all models. Fixed formulas, same historical slates. Does not account for attempts outside this family, adaptive development or future drift."
+}

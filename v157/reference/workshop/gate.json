@@ -1,0 +1,47 @@
+{
+  "workshop": {
+    "criteria": {
+      "early": true,
+      "3": false,
+      "4": false,
+      "late": false,
+      "all": false,
+      "all_weighted": false,
+      "late_weighted": false,
+      "folds": false,
+      "contacts": true
+    },
+    "fold_wins": 2,
+    "passed": false
+  },
+  "service": {
+    "criteria": {
+      "early": false,
+      "3": false,
+      "4": false,
+      "late": false,
+      "all": false,
+      "all_weighted": false,
+      "late_weighted": false,
+      "folds": false,
+      "contacts": false
+    },
+    "fold_wins": 0,
+    "passed": false
+  },
+  "donor": {
+    "criteria": {
+      "early": true,
+      "3": false,
+      "4": true,
+      "late": false,
+      "all": false,
+      "all_weighted": false,
+      "late_weighted": false,
+      "folds": false,
+      "contacts": true
+    },
+    "fold_wins": 2,
+    "passed": false
+  }
+}

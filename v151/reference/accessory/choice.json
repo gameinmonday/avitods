@@ -1,0 +1,33 @@
+{
+  "primary": "context",
+  "anchor": "V150 both",
+  "base": "4a0d28e156012e22a5fb43dde33cc806cb68dce1d02b542b8fb4304f1f5eadcd",
+  "schedule": {
+    "0": [],
+    "1": [],
+    "2": [
+      0
+    ],
+    "3": [
+      0,
+      1
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "hypothesis": "A title can mention the product in genitive because it sells a related item. A small neural correction should infer whether this is a substitute using features of competing titles, token coverage and price.",
+  "rule": "Apply bounded residual exclusively to genitive and prepositional candidates with direct heads and no prior views. Neural 17->8->1, tanh, linear control. Full-slate conditional log likelihood inside the first 16 weighted by target/IDCG and frozen V150 logits times .55. L2 to initialize near zero. Three fixed seeds averaged, no early stopping. Narrow control predicts only for genitive alternatives.",
+  "gate": "Need positive D2,D3 with 3/5 parts,D4,all,late and reweighted all/late vs V150. Review contacts and stress before export. Reused dates.",
+  "sha256": "6d3c6838586e5f741c7053ee2945c37770e810b52b4aa06d07cd5c92e2a2de76",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

@@ -1,0 +1,42 @@
+{
+  "8": {
+    "known": 25296,
+    "edited": 508,
+    "repriced": 3649,
+    "refresh": 0,
+    "same_price_edit": 208,
+    "same_title_refresh": 0
+  },
+  "9": {
+    "known": 24394,
+    "edited": 597,
+    "repriced": 3784,
+    "refresh": 0,
+    "same_price_edit": 245,
+    "same_title_refresh": 0
+  },
+  "10": {
+    "known": 20486,
+    "edited": 565,
+    "repriced": 3159,
+    "refresh": 0,
+    "same_price_edit": 247,
+    "same_title_refresh": 0
+  },
+  "11": {
+    "known": 22504,
+    "edited": 652,
+    "repriced": 3648,
+    "refresh": 0,
+    "same_price_edit": 277,
+    "same_title_refresh": 0
+  },
+  "12": {
+    "known": 19943,
+    "edited": 623,
+    "repriced": 3392,
+    "refresh": 0,
+    "same_price_edit": 255,
+    "same_title_refresh": 0
+  }
+}

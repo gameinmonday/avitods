@@ -1,0 +1,14 @@
+{
+  "workshop": {
+    "rows": 1345,
+    "queries": 1022
+  },
+  "service": {
+    "rows": 171,
+    "queries": 144
+  },
+  "donor": {
+    "rows": 1174,
+    "queries": 889
+  }
+}

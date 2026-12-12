@@ -1,0 +1,72 @@
+{
+  "8": {
+    "workshop": {
+      "rows": 404,
+      "queries": 292
+    },
+    "service": {
+      "rows": 50,
+      "queries": 44
+    },
+    "donor": {
+      "rows": 354,
+      "queries": 251
+    }
+  },
+  "9": {
+    "workshop": {
+      "rows": 397,
+      "queries": 295
+    },
+    "service": {
+      "rows": 64,
+      "queries": 48
+    },
+    "donor": {
+      "rows": 333,
+      "queries": 252
+    }
+  },
+  "10": {
+    "workshop": {
+      "rows": 353,
+      "queries": 262
+    },
+    "service": {
+      "rows": 52,
+      "queries": 40
+    },
+    "donor": {
+      "rows": 301,
+      "queries": 228
+    }
+  },
+  "11": {
+    "workshop": {
+      "rows": 410,
+      "queries": 297
+    },
+    "service": {
+      "rows": 47,
+      "queries": 36
+    },
+    "donor": {
+      "rows": 363,
+      "queries": 262
+    }
+  },
+  "12": {
+    "workshop": {
+      "rows": 377,
+      "queries": 283
+    },
+    "service": {
+      "rows": 30,
+      "queries": 24
+    },
+    "donor": {
+      "rows": 347,
+      "queries": 261
+    }
+  }
+}

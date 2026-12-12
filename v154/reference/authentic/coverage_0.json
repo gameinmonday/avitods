@@ -1,0 +1,14 @@
+{
+  "selective": {
+    "rows": 694,
+    "slates": 434
+  },
+  "explicit": {
+    "rows": 6,
+    "slates": 3
+  },
+  "all_mentions": {
+    "rows": 2148,
+    "slates": 1001
+  }
+}
