@@ -1,0 +1,101 @@
+{
+  "history": {
+    "fit": {
+      "dates": [
+        0
+      ],
+      "rows": 696351,
+      "pairs": 92107,
+      "multi": 1982,
+      "slates": 597,
+      "parameters_per_network": 216,
+      "seeds": [
+        16801,
+        16802,
+        16803,
+        16804,
+        16805,
+        16806,
+        16807
+      ],
+      "weights_sha256": [
+        "5f898d7f27cded42f90863ae85aa441ef9df42be901aacb1903903af24d8b3f7",
+        "5c7522bc89df90f6d7f6c903f4319a5d88afeb2e2ace621834c950adedf03544",
+        "c8d8a0c4fd709fad7c7654022190e2c3b2ec039b1d10f5072866cc76b62b4a50",
+        "59d08d5bc28f105e9e8f744a2f94ab90a97a147d51b39a9bc53b3e9f0de5e8b2",
+        "753122bdedd7a34b43a6d2e7c44cc588d7e5b4295c7cd4ff190115e07df7a5ad",
+        "2acfbe80e4be2dd4dc23a2bcfccb0bd8da34d5f6a907f4a4ec91ca81d2628cd2",
+        "24ec7acb863b6c28ccaa76417824ddf1955f38ec0aa5a186b0704b6e409dd7ce"
+      ],
+      "verified_first_weights": true
+    },
+    "prediction_days": [
+      4
+    ],
+    "counts": {
+      "0": {
+        "anchors": 3025,
+        "pairs": 97609,
+        "average": 48012,
+        "short": 27173,
+        "fade": 48012
+      },
+      "24": {
+        "anchors": 2216,
+        "pairs": 71954,
+        "average": 37889,
+        "short": 15222,
+        "fade": 37889
+      },
+      "48": {
+        "anchors": 1464,
+        "pairs": 47900,
+        "average": 27277,
+        "short": 0,
+        "fade": 27277
+      },
+      "72": {
+        "anchors": 935,
+        "pairs": 30293,
+        "average": 19706,
+        "short": 0,
+        "fade": 19706
+      },
+      "96": {
+        "anchors": 662,
+        "pairs": 22022,
+        "average": 15500,
+        "short": 0,
+        "fade": 15500
+      }
+    },
+    "modifiers_sha256": "294dbe6c9f0baf14696bcc84b083e7fb1f47e0dd7fc26c389fd6fcda5cbd6c2a",
+    "inputs": {
+      "cache/X_train.npy": "24a1e9cb13e462d2613be1b18ab6e7d554a84537b972acc250b78646355bf77a",
+      "cache/g_train.npy": "f6797202aea5528bc1b34f8d46a228347813e1a47f67d0eeff0db3f3b1d17679",
+      "cache/X_test.npy": "37159eeabbd9902a1147645ba197653591373cd4fa42e520de68ef3585340ce0",
+      "cache/g_test.npy": "27e575695c8147816cc97f8a0809c5d51cbb1e10c4286ad6f5cba01c3149f5a2",
+      "shift161/adjustments.npz": "23e89b41c3c468aa1ab6aaa6e777526ea54a7b0c174a7f945591e62581286d55"
+    },
+    "source": {
+      "v161/vintage.py": "d502ddc8fdb6ea90768b41c058c21a9a44eacc4ff96df9ec56751dba3ada1fde",
+      "v168/recover.py": "f3f07707bc15ed8d26b91c3746225d9390889c67ac4007f8ba1d61acfff43695",
+      "v31/intent.py": "4852a666b1558f5e8d1afba896c0b7c31ace3fad0acbd823dc759bf3fba52043",
+      "v171/contrast.py": "46196ee2b7659303cf96029584c3167c47cc694004d7a5baea4532362f720173",
+      "v169/seeds.py": "d6cedafe4df7c61787fc4c8528190930a304e5937d18f4a74b771307c0ecca08",
+      "v172/seeds.py": "0cf980ddc4763d58b7756911b850859a0c504e0538b177a4b7fdba9313abd767",
+      "v172/gap.py": "53b0377777713fa335cd44b58b3ab065b82394543bb23f5ed29741516df21958"
+    },
+    "adjustments": "f2c9cdbb2c58244a056360f9e0f7c49630f5f04571ed3e5426d9827d3a446026",
+    "v171_adjustments": "775d15706f4b53668790072e40a132c148e25ffb3176b00aad00362a649acf97",
+    "first_seed_matched_every_cutoff": true
+  },
+  "primary": "average",
+  "eligible": 6397,
+  "eligible_with_contact": 281,
+  "design": "V172 compared against frozen V161 full D0-to-D4 scores from V171. All seven D0 networks verified against V169. No masked simulation when all three full-history gains are nonpositive. Historical dates reused.",
+  "v161_full": "351125d394559dc579a40c2aec5d272af7b16b8ae521b673bed8964b9ea25a49",
+  "matched_v171_metrics": true,
+  "run_masked": false,
+  "intervals": "Paired 95% cluster intervals by full-history repeat graph. Individual action deltas use the same full IDCG. In and out count changes at each rank."
+}

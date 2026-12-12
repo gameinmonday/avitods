@@ -1,0 +1,21 @@
+{
+  "anchors": 2675,
+  "pairs": 89270,
+  "multi": 1858,
+  "slates": 553,
+  "dates": [
+    0,
+    1,
+    2
+  ],
+  "affinity": {
+    "slate_loss": 3.0072529315948486,
+    "without_pair": 3.106069803237915,
+    "parameters": 216
+  },
+  "linear": {
+    "slate_loss": 3.006119966506958,
+    "without_pair": 3.0970776081085205,
+    "parameters": 102
+  }
+}

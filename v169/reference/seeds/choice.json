@@ -1,0 +1,19 @@
+{
+  "primary": "average",
+  "anchor": "V161 repeated",
+  "source": "f3f07707bc15ed8d26b91c3746225d9390889c67ac4007f8ba1d61acfff43695",
+  "seeds": [
+    16801,
+    16802,
+    16803,
+    16804,
+    16805,
+    16806,
+    16807
+  ],
+  "hypothesis": "A gain from affinity should be visible for many initializations, also when averaging score adjustments before ranking.",
+  "controls": "7 seeds across 4 past-only folds. Full and recent averages plus an equal mean of the two. Individual seeds logged as sensitivity only. No choice among seeds.",
+  "gate": "Require positive early, D3 with at least 3/5 parts, D4, all, late and weighted. Check actual contact and click changes. Review stability under partial history and embargo before adoption. Dates already studied.",
+  "sha256": "d6cedafe4df7c61787fc4c8528190930a304e5937d18f4a74b771307c0ecca08",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

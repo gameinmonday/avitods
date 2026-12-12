@@ -1,0 +1,19 @@
+{
+  "training": {
+    "dates": [
+      0
+    ],
+    "rows": 696351,
+    "pairs": 92107,
+    "multi": 1982,
+    "slates": 597,
+    "parameters": 216,
+    "weights_sha256": "5f898d7f27cded42f90863ae85aa441ef9df42be901aacb1903903af24d8b3f7"
+  },
+  "base_full_sha256": "351125d394559dc579a40c2aec5d272af7b16b8ae521b673bed8964b9ea25a49",
+  "source": "dbcadf130968dab1bf830c6c0b8ed7b62ea2028813f9598b4c32a33a988a596e",
+  "max_delta_vs_v171": 3.755753270884288e-09,
+  "schedule": "D0-only recovery network without targets. V161 prior scores from the V171 full embargo replay. Lexical item order checked.",
+  "verified_v161_top10": true,
+  "selected_for_masks": []
+}

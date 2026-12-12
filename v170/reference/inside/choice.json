@@ -1,0 +1,10 @@
+{
+  "primary": "inside",
+  "anchor": "V161 repeated",
+  "model": "f3f07707bc15ed8d26b91c3746225d9390889c67ac4007f8ba1d61acfff43695",
+  "hypothesis": "V168 gained on the five days, but lost on D0→4 due primarily to entries and exits. Keep original top-ten membership, allow new offers within it to trade positions.",
+  "rule": "Sort only the V161 top ten by V168 affinity. Controls use V168 recent instead, or protect top three and sort positions 4 to 10 with affinity. Exact ties still resolve by ascending item ID. No retraining on the validation period.",
+  "gate": "Positive early, D3 with 3/5 parts, D4, all, late, weighted both vs V161. The initial motivation used the gap results so the same-day and gap checks are both exploratory.",
+  "sha256": "c9ec639b46331c892415369dea81e33d61801928ee67d688e2002c284f622919",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

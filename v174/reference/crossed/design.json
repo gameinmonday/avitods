@@ -1,0 +1,5 @@
+{
+  "sha256": "6a32897c4111373fe386b5e4fa7a9df8f61cfb58b65967e7549a6ee9bbe6dd64",
+  "gap_score_sha256": "351125d394559dc579a40c2aec5d272af7b16b8ae521b673bed8964b9ea25a49",
+  "definition": "Same complete D4 slates, V161 ordinary vs D0-only score, V168 retrieval training days varied independently. Compare deltas relative to corresponding base. Average marginal changes over the two switch orders. Descriptive counterfactual, not independent dates."
+}

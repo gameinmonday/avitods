@@ -1,0 +1,39 @@
+{
+  "data": {
+    "0": {
+      "slates": 597,
+      "anchors": 1982
+    },
+    "1": {
+      "slates": 708,
+      "anchors": 3069
+    },
+    "2": {
+      "slates": 608,
+      "anchors": 2085
+    },
+    "3": {
+      "slates": 553,
+      "anchors": 1858
+    },
+    "4": {
+      "slates": 581,
+      "anchors": 2072
+    }
+  },
+  "version": "2.15.0+cpu",
+  "parameters": 216,
+  "pair_parameters": 128,
+  "sources": {
+    "v168/recover.py": "f3f07707bc15ed8d26b91c3746225d9390889c67ac4007f8ba1d61acfff43695",
+    "v168/train.py": "65c518393d8f327624704f759d0ad80ac941889735251b03feb98fe80ba5a10d",
+    "v31/intent.py": "4852a666b1558f5e8d1afba896c0b7c31ace3fad0acbd823dc759bf3fba52043"
+  },
+  "weight_sha256": "728e4858d0b61d120965213f1bf1d4d1ad3ae63b7a0bdf1943af7c4406d98974",
+  "input_sha256": {
+    "train_modifiers.npy": "294dbe6c9f0baf14696bcc84b083e7fb1f47e0dd7fc26c389fd6fcda5cbd6c2a",
+    "day_train.npy": "94d269896dd92bff31c45351a6b94933c67aac5480b3284beb353bdd6420ae71",
+    "g_train.npy": "242aa1713715f4449090758b5850f0e7581d39c8e78c8c4e910f6331c883abf5",
+    "X_train.npy": "75331f12b5e46b66f39c607ef4b5fd415dd5b5b40be26a1eb89bab5251c7997d"
+  }
+}

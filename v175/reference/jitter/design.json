@@ -1,0 +1,12 @@
+{
+  "sha256": "ac20d58445b9d732c33172945121bddd53726c060e4a555736b13371bd87a2d1",
+  "scales": [
+    0.0,
+    0.03,
+    0.1,
+    0.25
+  ],
+  "nodes": 28,
+  "day4_max_abs_change_with_56_nodes": 3.003853617625783e-08,
+  "design": "Hold prior-view offsets fixed and add iid Gaussian noise to each baseline row. Expected NDCG change conditional on each historical slate, integrated analytically over rivals and by Gauss-Hermite quadrature over own score. Arbitrary score units for sensitivity, not a confidence interval or leaderboard estimate. Day 0 unchanged."
+}

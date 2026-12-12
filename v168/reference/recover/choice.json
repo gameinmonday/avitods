@@ -1,0 +1,19 @@
+{
+  "primary": "affinity",
+  "anchor": "V161 repeated",
+  "sources": {
+    "v31/intent.py": "4852a666b1558f5e8d1afba896c0b7c31ace3fad0acbd823dc759bf3fba52043",
+    "v164/context.py": "69cd1f5a240093227f1ee79187492f1d4293a40b61c9c5d0ead43c992c62c02b"
+  },
+  "hypothesis": "Recover a second previously viewed listing given a first one and its slate. Transfer only the pair-matching head to new offers. Compare with a linear pair head. Previous item views are the only labels. No contest targets or ranking labels in the fit.",
+  "fit": "Train on previous dates, freeze after D2 for D3 and D4. Day 0 unchanged. One softmax for each prior anchor against all other offers. Uniform positive mass over remaining previously viewed listings. Each training slate receives equal weight. Nonpersonalized main effects, plus price, age, extra title term and pCTR alignment. No candidate history as input.",
+  "seed": 16801,
+  "epochs": 10,
+  "batch": 192,
+  "lr": 0.012,
+  "decay": 0.02,
+  "rule": "For each unseen listing compute the average centered pair logit over previous views weighted by age and repeated viewing. Apply .09 times affinity clipped to ±1.25. Controls use recent views under 48 h, or linear affinity.",
+  "gate": "Positive early, D3 with 3/5 parts, D4, all and late, positive weighted all and late vs V161. Review contacts, temporal and missing history checks.",
+  "sha256": "f3f07707bc15ed8d26b91c3746225d9390889c67ac4007f8ba1d61acfff43695",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

@@ -1,0 +1,76 @@
+{
+  "rows": 979632,
+  "queries": 29368,
+  "top_indices": 287393,
+  "queries_with_changed_top1_vs_v15": 1164,
+  "queries_with_changed_top10_order_vs_v15": 17956,
+  "test_fingerprint": "e67d5baccf816b64fcfcd41adbb07da8ddbd851b570cc7ddff737dcf96ea066c",
+  "csv_sha256": "275567c300fe48a2d34ec00b19aa7977e92d874356cabb1407550529c335aeff",
+  "csv_gz_sha256": "c2641e35b0fe5cb48ef3bf7d85b7be1dd373df8033a9a54a4e1b571cd38d3110",
+  "packed_bytes": 262187,
+  "packed_sha256": "1ea50e7ef390559790be264378f2b6a00bb2ce92bd6d602b1c5292be92569f01",
+  "v15_packed_sha256": "2a303b51da154dcca94b37bc4a93e14094e16881c75c2db1431546224cf276ac",
+  "identical_to_v15_packed": false,
+  "choice_sha256": "c621c706463ac4d1296409432713450f32476655d917ef5944a3d4b83ea8873e",
+  "accepted": [
+    "specific"
+  ],
+  "vs_v15": {
+    "changed_top1": 1164,
+    "changed_top9_positions": 53934,
+    "changed_top10_order": 17956,
+    "changed_top10_set": 8543,
+    "changed_positions": 64374
+  },
+  "vs_blend99": {
+    "changed_top1": 1260,
+    "changed_top9_positions": 58204,
+    "changed_top10_order": 19169,
+    "changed_top10_set": 9290,
+    "changed_positions": 69503
+  },
+  "source": "V161 and a self-supervised model for co-view affinity with control anchors.",
+  "n_changed_scores": 979632,
+  "n_queries_changed": 29368,
+  "score_vector_sha256": "a5450fb493fe5af6020630e18461bfc9358c5236abba1c08f860ab1aa85888d4",
+  "vs_v161": {
+    "prior_packed_sha256": "cac3eb6b386a175722d9d8c69492b87b1b74957a9787d5d95837bfa70915ec41",
+    "prior_scores_sha256": "9e9659ac8fb81008cd3681366eaa57a10c10e306da2329eaad75ad5b3b277898",
+    "affected_searches": 1637,
+    "changed_scores": 52031,
+    "by_day": {
+      "8": {
+        "queries": 555,
+        "rows": 17207,
+        "anchors": 1578
+      },
+      "9": {
+        "queries": 350,
+        "rows": 11280,
+        "anchors": 563
+      },
+      "10": {
+        "queries": 332,
+        "rows": 10932,
+        "anchors": 576
+      },
+      "11": {
+        "queries": 230,
+        "rows": 7209,
+        "anchors": 392
+      },
+      "12": {
+        "queries": 170,
+        "rows": 5403,
+        "anchors": 285
+      }
+    },
+    "weights": "728e4858d0b61d120965213f1bf1d4d1ad3ae63b7a0bdf1943af7c4406d98974",
+    "modifiers": "4606ad1f5765e63f719097d5b8d5019ce528718841b04a1586d03149c43fbc45",
+    "changed_top1": 3,
+    "changed_top9_positions": 1506,
+    "changed_top10_order": 768,
+    "changed_top10_set": 193,
+    "changed_positions": 1833
+  }
+}

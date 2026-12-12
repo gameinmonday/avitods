@@ -1,0 +1,47 @@
+{
+  "average": {
+    "criteria": {
+      "early": true,
+      "3": true,
+      "4": true,
+      "late": true,
+      "all": true,
+      "all_weighted": true,
+      "late_weighted": true,
+      "folds": true
+    },
+    "fold_wins": 4,
+    "ordinary_gate": true,
+    "direct_contacts": 1.3150013878107123e-05
+  },
+  "short": {
+    "criteria": {
+      "early": true,
+      "3": true,
+      "4": true,
+      "late": true,
+      "all": true,
+      "all_weighted": true,
+      "late_weighted": true,
+      "folds": true
+    },
+    "fold_wins": 4,
+    "ordinary_gate": true,
+    "direct_contacts": 1.6301133208249863e-05
+  },
+  "fade": {
+    "criteria": {
+      "early": true,
+      "3": true,
+      "4": true,
+      "late": true,
+      "all": true,
+      "all_weighted": true,
+      "late_weighted": true,
+      "folds": true
+    },
+    "fold_wins": 4,
+    "ordinary_gate": true,
+    "direct_contacts": 7.5732615412006e-06
+  }
+}

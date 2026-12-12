@@ -1,0 +1,13 @@
+{
+  "primary": "all_items",
+  "anchor": "V161 repeated",
+  "sources": {
+    "v168/recover.py": "f3f07707bc15ed8d26b91c3746225d9390889c67ac4007f8ba1d61acfff43695",
+    "v171/contrast.py": "46196ee2b7659303cf96029584c3167c47cc694004d7a5baea4532362f720173"
+  },
+  "hypothesis": "Subtract the expected pair logit from a uniform random anchor other than the candidate itself. Check that lexical order and the eight chosen controls in V171 are unimportant.",
+  "rule": "All anchors in each slate with prior views, blocked to limit memory. Controls use only recent actual views or exclude every one of the eight control items from the control average when possible. No change to training.",
+  "gate": "Early, D3 with 3/5 parts, D4, all, late, weighted all and late positive vs V161. Check contacts, embargo and missing history. Historical dates reused.",
+  "sha256": "dbcadf130968dab1bf830c6c0b8ed7b62ea2028813f9598b4c32a33a988a596e",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

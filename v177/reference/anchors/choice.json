@@ -1,0 +1,13 @@
+{
+  "primary": "fixed",
+  "anchor": "V161 repeated",
+  "sources": {
+    "v171/contrast.py": "46196ee2b7659303cf96029584c3167c47cc694004d7a5baea4532362f720173",
+    "v168/recover.py": "f3f07707bc15ed8d26b91c3746225d9390889c67ac4007f8ba1d61acfff43695"
+  },
+  "motivation": "Viewed listings get no direct affinity offset, but their positions may change. Avoid competing with a viewed item purely by virtue of being similar to it.",
+  "rules": "Sort unseen offers by V171 within the full display. Fill only slots previously assigned to unseen offers. Alternative preserves the side of every viewed item on which each unseen item appeared, or pins only the viewed items at position 1. Use lexical tie breaking.",
+  "gate": "Early, D3 with at least 3 parts, D4, all and late, weighted all and late positive. Check direct contacts and missing history. Reused periods.",
+  "sha256": "12e7c825482339af34f5b50122f0a914702e6db8534dfd8964e4b85650655357",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

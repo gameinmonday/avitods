@@ -1,0 +1,10 @@
+{
+  "primary": "specific",
+  "anchor": "V161 repeated",
+  "source": "f3f07707bc15ed8d26b91c3746225d9390889c67ac4007f8ba1d61acfff43695",
+  "hypothesis": "The retrieval head can prefer typical offers similar to any arbitrary listing in the slate. Estimate a candidate-specific control with evenly spaced anchors in lexical item ID order and retain only the contrast.",
+  "rule": "Train V168 unchanged. For every slate with prior views use up to eight control anchors, each with unit weight. Subtract their mean centered retrieval logits from the viewed-anchor logits before clipping. Controls keep positive lift only, or only previous views 0–48h.",
+  "gate": "Early, D3 (3/5 parts), D4, all, late, weighted all and late positive vs V161. Check contact effects and robustness separately. Dates reused.",
+  "sha256": "46196ee2b7659303cf96029584c3167c47cc694004d7a5baea4532362f720173",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

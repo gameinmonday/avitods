@@ -1,0 +1,45 @@
+{
+  "primary": "average",
+  "anchor": "V161 repeated",
+  "seeds": [
+    16801,
+    16802,
+    16803,
+    16804,
+    16805,
+    16806,
+    16807
+  ],
+  "source": {
+    "v164/context.py": "69cd1f5a240093227f1ee79187492f1d4293a40b61c9c5d0ead43c992c62c02b",
+    "v168/recover.py": "f3f07707bc15ed8d26b91c3746225d9390889c67ac4007f8ba1d61acfff43695",
+    "v169/seeds.py": "d6cedafe4df7c61787fc4c8528190930a304e5937d18f4a74b771307c0ecca08",
+    "v171/contrast.py": "46196ee2b7659303cf96029584c3167c47cc694004d7a5baea4532362f720173"
+  },
+  "schedule": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      0,
+      1,
+      2
+    ],
+    "4": [
+      0,
+      1,
+      2
+    ]
+  },
+  "hypothesis": "Subtracting the centered retrieval response of other possible anchors from that of actually viewed anchors should help over many initializations.",
+  "rule": "Use the same seven V169 initializations. For each seed evaluate V171 specific and recent after their original clipping and view weighting. Before sorting, average the seven corrections separately. Also evaluate the half-sum of those averages. Keep V161 on D0 and reuse the frozen D3 models on D4.",
+  "checks": "Unseen items only. Check seed 16801 against V171 for every eligible query, including its diagnostic positive setting. No ranking or selection among seeds.",
+  "gate": "Positive early, D3 with 3/5 parts, D4, all, late and weighted all/late vs V161. Review direct contacts plus gap and stress before adoption. Reused dates.",
+  "sha256": "0cf980ddc4763d58b7756911b850859a0c504e0538b177a4b7fdba9313abd767",
+  "manifest": "0aae3cf73ffdb2ee8683101bafd41eb00b3c1f3e39ce44220bb508ba167f3515"
+}

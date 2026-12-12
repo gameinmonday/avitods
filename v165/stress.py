@@ -83,9 +83,8 @@ def paired(samples,summary):
     data=pd.DataFrame(samples)
     dr=data.pivot(index=keys,columns='model',values='vs_v109')
     assert len(dr)==REPS*len(DAYS) and dr.notna().all().all()
-    v150=read(parent.parent.OUT,'replicates').query("model=='both'").set_index(keys)
     v161=read(parent.OUT,'replicates').query("model=='repeated'").set_index(keys)
-    np.testing.assert_allclose(dr.v150,v150.loc[dr.index,'vs_v109'],rtol=0,atol=2e-15)
+    np.testing.assert_allclose(dr.v161,v161.loc[dr.index,'vs_v109'],rtol=0,atol=2e-15)
     np.testing.assert_allclose(dr.v161-dr.v150,v161.loc[dr.index,'vs_v150'],rtol=0,atol=2e-15)
     daily=data[data.model=='once'].set_index(keys)[['model','n','vs_v109']].copy()
     for k in REFS:daily['vs_'+k]=dr['once']-dr[k]
